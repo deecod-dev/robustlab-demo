@@ -1,0 +1,1556 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robustness Lab — Capability Dashboard</title>
+<style>
+body{font-family:Inter,system-ui,sans-serif;margin:0;background:#f4f6f8;color:#15202b}.wrap{max-width:1280px;margin:auto;padding:28px}.hero{background:#102a43;color:white;padding:24px;border-radius:14px}.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#b54708;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}.card{background:white;border-radius:12px;padding:16px;box-shadow:0 2px 8px #102a4314}.value{font-size:25px;font-weight:750}.muted{color:#627d98;font-size:13px}table{width:100%;border-collapse:collapse;background:white;margin-bottom:22px}th,td{text-align:left;padding:9px;border-bottom:1px solid #d9e2ec;font-size:13px}th{background:#eaf0f6}details{background:white;padding:14px;border-radius:10px;margin:14px 0}pre{white-space:pre-wrap;overflow:auto}.blocked{color:#9b2c2c}svg{background:white;border-radius:12px;width:100%;height:300px}.axis{stroke:#9fb3c8;stroke-width:1}.curve{fill:none;stroke-width:3}</style></head>
+<body><div class="wrap"><section class="hero"><span class="badge">blocked</span><h1>Capability Dashboard</h1><p>4 trials · schema 1.0</p><p>Cross-engine evidence: <strong>blocked</strong></p></section>
+<div class="grid"><div class="card"><div class="muted">fake</div><div class="value">1</div><div class="muted">completed · 0 failed · 0 skipped · 0 errors</div></div><div class="card"><div class="muted">isaacgym</div><div class="value">0</div><div class="muted">completed · 0 failed · 1 skipped · 0 errors</div></div><div class="card"><div class="muted">isaaclab</div><div class="value">0</div><div class="muted">completed · 0 failed · 1 skipped · 0 errors</div></div><div class="card"><div class="muted">mujoco</div><div class="value">1</div><div class="muted">completed · 0 failed · 0 skipped · 0 errors</div></div></div>
+<h2>Robustness curves</h2><div class="card">No severity-tagged repeated trials are present yet.</div>
+<h2>Capability thresholds</h2><table><thead><tr><th>Backend</th><th>AUC</th><th>C50</th><th>Conservative C90</th><th>Points</th></tr></thead><tbody></tbody></table>
+<h2>Selected metrics with 95% intervals</h2><table><thead><tr><th>Backend</th><th>Metric</th><th>Mean</th><th>95% interval</th><th>n</th></tr></thead><tbody><tr><td>fake</td><td>absolute_mechanical_cot</td><td>0.15641</td><td>0.15641 – 0.15641</td><td>1</td></tr><tr><td>fake</td><td>completion_time</td><td>4.78</td><td>4.78 – 4.78</td><td>1</td></tr><tr><td>fake</td><td>inference_latency_p95</td><td>0.0011802</td><td>0.0011802 – 0.0011802</td><td>1</td></tr><tr><td>fake</td><td>progress_fraction</td><td>0.96303</td><td>0.96303 – 0.96303</td><td>1</td></tr><tr><td>fake</td><td>real_time_factor</td><td>1035.2</td><td>1035.2 – 1035.2</td><td>1</td></tr><tr><td>fake</td><td>recovery_time_mean</td><td>0.96</td><td>0.96 – 0.96</td><td>1</td></tr><tr><td>fake</td><td>slip_ratio</td><td>0.16512</td><td>0.16512 – 0.16512</td><td>1</td></tr><tr><td>fake</td><td>success</td><td>1</td><td>0.20655 – 1</td><td>1</td></tr><tr><td>fake</td><td>velocity_tracking_rmse</td><td>0.14151</td><td>0.14151 – 0.14151</td><td>1</td></tr><tr><td>mujoco</td><td>absolute_mechanical_cot</td><td>0.56967</td><td>0.56967 – 0.56967</td><td>1</td></tr><tr><td>mujoco</td><td>completion_time</td><td>2</td><td>2 – 2</td><td>1</td></tr><tr><td>mujoco</td><td>inference_latency_p95</td><td>0</td><td>0 – 0</td><td>1</td></tr><tr><td>mujoco</td><td>progress_fraction</td><td>0</td><td>0 – 0</td><td>1</td></tr><tr><td>mujoco</td><td>real_time_factor</td><td>26.662</td><td>26.662 – 26.662</td><td>1</td></tr><tr><td>mujoco</td><td>recovery_time_mean</td><td>1.12</td><td>1.12 – 1.12</td><td>1</td></tr><tr><td>mujoco</td><td>slip_ratio</td><td>0</td><td>0 – 0</td><td>1</td></tr><tr><td>mujoco</td><td>success</td><td>0</td><td>0 – 0.79345</td><td>1</td></tr><tr><td>mujoco</td><td>velocity_tracking_rmse</td><td>0.06774</td><td>0.06774 – 0.06774</td><td>1</td></tr></tbody></table>
+<h2>Cross-engine diagnostics</h2><table><thead><tr><th>Pair</th><th>Matched trials</th><th>Success disagreement</th><th>Event divergence</th><th>Fidelity mismatches</th><th>Valid comparison</th></tr></thead><tbody><tr><td>fake ↔ isaacgym</td><td>0</td><td>N/A</td><td>N/A</td><td>0</td><td class="blocked">False</td></tr><tr><td>fake ↔ isaaclab</td><td>0</td><td>N/A</td><td>N/A</td><td>0</td><td class="blocked">False</td></tr><tr><td>fake ↔ mujoco</td><td>0</td><td>N/A</td><td>N/A</td><td>0</td><td class="blocked">False</td></tr><tr><td>isaacgym ↔ isaaclab</td><td>0</td><td>N/A</td><td>N/A</td><td>0</td><td class="blocked">False</td></tr><tr><td>isaacgym ↔ mujoco</td><td>0</td><td>N/A</td><td>N/A</td><td>0</td><td class="blocked">False</td></tr><tr><td>isaaclab ↔ mujoco</td><td>0</td><td>N/A</td><td>N/A</td><td>0</td><td class="blocked">False</td></tr></tbody></table>
+<details><summary>Comparability reasons</summary><pre>{
+  &#34;reasons&#34;: [
+    &#34;robot conformance failed&#34;,
+    &#34;backend calibration incomplete&#34;,
+    &#34;calibration evidence missing for: isaacgym, isaaclab&#34;
+  ],
+  &#34;status&#34;: &#34;blocked&#34;
+}</pre></details><details><summary>Aggregate evidence JSON</summary><pre>{
+  &#34;backend_summaries&#34;: {
+    &#34;fake&#34;: {
+      &#34;absolute_mechanical_cot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.1564128312555614,
+        &#34;mean&#34;: 0.1564128312555614,
+        &#34;upper_ci&#34;: 0.1564128312555614
+      },
+      &#34;absolute_mechanical_work&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 58.914970928041136,
+        &#34;mean&#34;: 58.914970928041136,
+        &#34;upper_ci&#34;: 58.914970928041136
+      },
+      &#34;angular_rate_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.10035182691676629,
+        &#34;mean&#34;: 0.10035182691676629,
+        &#34;upper_ci&#34;: 0.10035182691676629
+      },
+      &#34;angular_velocity_tracking_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;body_contact_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;body_height_range&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.01999901489245476,
+        &#34;mean&#34;: 0.01999901489245476,
+        &#34;upper_ci&#34;: 0.01999901489245476
+      },
+      &#34;completion_time&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 4.78,
+        &#34;mean&#34;: 4.78,
+        &#34;upper_ci&#34;: 4.78
+      },
+      &#34;contact_force_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 45.3421592408134,
+        &#34;mean&#34;: 45.3421592408134,
+        &#34;upper_ci&#34;: 45.3421592408134
+      },
+      &#34;contact_impulse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 444.341738085506,
+        &#34;mean&#34;: 444.341738085506,
+        &#34;upper_ci&#34;: 444.341738085506
+      },
+      &#34;contact_transition_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 49.0,
+        &#34;mean&#34;: 49.0,
+        &#34;upper_ci&#34;: 49.0
+      },
+      &#34;cross_track_max&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.029999999994940338,
+        &#34;mean&#34;: 0.029999999994940338,
+        &#34;upper_ci&#34;: 0.029999999994940338
+      },
+      &#34;cross_track_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.021543700861896973,
+        &#34;mean&#34;: 0.021543700861896973,
+        &#34;upper_ci&#34;: 0.021543700861896973
+      },
+      &#34;deadline_miss_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;displacement&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.3875779147286846,
+        &#34;mean&#34;: 2.3875779147286846,
+        &#34;upper_ci&#34;: 2.3875779147286846
+      },
+      &#34;duty_factor.FL_foot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.5648535564853556,
+        &#34;mean&#34;: 0.5648535564853556,
+        &#34;upper_ci&#34;: 0.5648535564853556
+      },
+      &#34;duty_factor.FR_foot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.5690376569037657,
+        &#34;mean&#34;: 0.5690376569037657,
+        &#34;upper_ci&#34;: 0.5690376569037657
+      },
+      &#34;duty_factor.RL_foot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.5648535564853556,
+        &#34;mean&#34;: 0.5648535564853556,
+        &#34;upper_ci&#34;: 0.5648535564853556
+      },
+      &#34;duty_factor.RR_foot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.5564853556485355,
+        &#34;mean&#34;: 0.5564853556485355,
+        &#34;upper_ci&#34;: 0.5564853556485355
+      },
+      &#34;fall&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;goal_distance&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.09654524027765148,
+        &#34;mean&#34;: 0.09654524027765148,
+        &#34;upper_ci&#34;: 0.09654524027765148
+      },
+      &#34;heading_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.2479295155527033e-20,
+        &#34;mean&#34;: 1.2479295155527031e-20,
+        &#34;upper_ci&#34;: 1.2479295155527033e-20
+      },
+      &#34;inference_latency_p50&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0009976344776711043,
+        &#34;mean&#34;: 0.0009976344776711043,
+        &#34;upper_ci&#34;: 0.0009976344776711043
+      },
+      &#34;inference_latency_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0011802266900996692,
+        &#34;mean&#34;: 0.0011802266900996692,
+        &#34;upper_ci&#34;: 0.0011802266900996692
+      },
+      &#34;inference_latency_p99&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0011941087180376744,
+        &#34;mean&#34;: 0.0011941087180376744,
+        &#34;upper_ci&#34;: 0.0011941087180376744
+      },
+      &#34;intervention_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;joint_effort_utilization_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.104906920792595,
+        &#34;mean&#34;: 0.104906920792595,
+        &#34;upper_ci&#34;: 0.104906920792595
+      },
+      &#34;joint_velocity_utilization_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.049676355348939105,
+        &#34;mean&#34;: 0.049676355348939105,
+        &#34;upper_ci&#34;: 0.049676355348939105
+      },
+      &#34;loading_rate_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 47.2771472285209,
+        &#34;mean&#34;: 47.2771472285209,
+        &#34;upper_ci&#34;: 47.2771472285209
+      },
+      &#34;mandatory_region_completion&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;minimum_joint_limit_margin&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.2812605110995259,
+        &#34;mean&#34;: 0.2812605110995259,
+        &#34;upper_ci&#34;: 0.2812605110995259
+      },
+      &#34;observation_age_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;observation_dropout_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;obstacle_success.challenge&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;obstacle_success.gap-00&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;obstacle_success.gap-01&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;obstacle_success.gap-02&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;obstacle_success.gap-03&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;obstacle_success.gap-04&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;obstacle_success.gap-05&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;orientation_max&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.02499999810867828,
+        &#34;mean&#34;: 0.02499999810867828,
+        &#34;upper_ci&#34;: 0.02499999810867828
+      },
+      &#34;path_distance&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.393928866960301,
+        &#34;mean&#34;: 2.393928866960301,
+        &#34;upper_ci&#34;: 2.393928866960301
+      },
+      &#34;path_efficiency&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.997347058920894,
+        &#34;mean&#34;: 0.997347058920894,
+        &#34;upper_ci&#34;: 0.997347058920894
+      },
+      &#34;peak_contact_force&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 45.37107126783716,
+        &#34;mean&#34;: 45.37107126783716,
+        &#34;upper_ci&#34;: 45.37107126783716
+      },
+      &#34;pitch_rms&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.01795112356923345,
+        &#34;mean&#34;: 0.01795112356923345,
+        &#34;upper_ci&#34;: 0.01795112356923345
+      },
+      &#34;positive_mechanical_work&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 30.116582150457816,
+        &#34;mean&#34;: 30.116582150457816,
+        &#34;upper_ci&#34;: 30.116582150457816
+      },
+      &#34;positive_work_cot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.07995624554660939,
+        &#34;mean&#34;: 0.07995624554660939,
+        &#34;upper_ci&#34;: 0.07995624554660939
+      },
+      &#34;power_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.6407541918500803,
+        &#34;mean&#34;: 1.6407541918500803,
+        &#34;upper_ci&#34;: 1.6407541918500803
+      },
+      &#34;process_cpu_utilization&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 4.3360057958953435,
+        &#34;mean&#34;: 4.3360057958953435,
+        &#34;upper_ci&#34;: 4.3360057958953435
+      },
+      &#34;process_peak_rss&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 28.4375,
+        &#34;mean&#34;: 28.4375,
+        &#34;upper_ci&#34;: 28.4375
+      },
+      &#34;process_system_cpu_time&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0011000000000000003,
+        &#34;mean&#34;: 0.0011000000000000003,
+        &#34;upper_ci&#34;: 0.0011000000000000003
+      },
+      &#34;process_user_cpu_time&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.004455999999999995,
+        &#34;mean&#34;: 0.004455999999999995,
+        &#34;upper_ci&#34;: 0.004455999999999995
+      },
+      &#34;progress_fraction&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.9630266004755033,
+        &#34;mean&#34;: 0.9630266004755033,
+        &#34;upper_ci&#34;: 0.9630266004755033
+      },
+      &#34;real_time_factor&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1035.1823115790326,
+        &#34;mean&#34;: 1035.1823115790326,
+        &#34;upper_ci&#34;: 1035.1823115790326
+      },
+      &#34;recovery_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;recovery_time_mean&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.9600000000000004,
+        &#34;mean&#34;: 0.9600000000000004,
+        &#34;upper_ci&#34;: 0.9600000000000004
+      },
+      &#34;reset_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;retry_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;roll_rms&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.012267178906913746,
+        &#34;mean&#34;: 0.012267178906913746,
+        &#34;upper_ci&#34;: 0.012267178906913746
+      },
+      &#34;simulator_step_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0002948330965811685,
+        &#34;mean&#34;: 0.0002948330965811685,
+        &#34;upper_ci&#34;: 0.0002948330965811685
+      },
+      &#34;skip_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;slip_distance&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.21360000000000037,
+        &#34;mean&#34;: 0.21360000000000037,
+        &#34;upper_ci&#34;: 0.21360000000000037
+      },
+      &#34;slip_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.16512059369202448,
+        &#34;mean&#34;: 0.16512059369202448,
+        &#34;upper_ci&#34;: 0.16512059369202448
+      },
+      &#34;speed_overshoot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.023357542224806127,
+        &#34;mean&#34;: 0.023357542224806127,
+        &#34;upper_ci&#34;: 0.023357542224806127
+      },
+      &#34;steady_state_speed_error&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: -0.04608164405197763,
+        &#34;mean&#34;: -0.04608164405197763,
+        &#34;upper_ci&#34;: -0.04608164405197763
+      },
+      &#34;stuck&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;success&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.20654931437723745,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;thermal_proxy&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 236.82374742937486,
+        &#34;mean&#34;: 236.82374742937486,
+        &#34;upper_ci&#34;: 236.82374742937486
+      },
+      &#34;torque_peak&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.4999511292739878,
+        &#34;mean&#34;: 2.4999511292739878,
+        &#34;upper_ci&#34;: 2.4999511292739878
+      },
+      &#34;torque_rms&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.0319267751618164,
+        &#34;mean&#34;: 2.0319267751618164,
+        &#34;upper_ci&#34;: 2.0319267751618164
+      },
+      &#34;torque_saturation_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;velocity_tracking_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.2584384241150778,
+        &#34;mean&#34;: 0.2584384241150778,
+        &#34;upper_ci&#34;: 0.2584384241150778
+      },
+      &#34;velocity_tracking_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.1415129417050933,
+        &#34;mean&#34;: 0.1415129417050933,
+        &#34;upper_ci&#34;: 0.1415129417050933
+      },
+      &#34;waypoint_completion&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      }
+    },
+    &#34;mujoco&#34;: {
+      &#34;absolute_mechanical_cot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.5696655475885438,
+        &#34;mean&#34;: 0.5696655475885438,
+        &#34;upper_ci&#34;: 0.5696655475885438
+      },
+      &#34;absolute_mechanical_work&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 7.211083109768461,
+        &#34;mean&#34;: 7.211083109768461,
+        &#34;upper_ci&#34;: 7.211083109768461
+      },
+      &#34;angular_rate_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.2535114826812736,
+        &#34;mean&#34;: 0.2535114826812736,
+        &#34;upper_ci&#34;: 0.2535114826812736
+      },
+      &#34;angular_velocity_tracking_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 3.751074413837681e-06,
+        &#34;mean&#34;: 3.751074413837681e-06,
+        &#34;upper_ci&#34;: 3.751074413837681e-06
+      },
+      &#34;body_contact_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;body_height_range&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.062462136952156466,
+        &#34;mean&#34;: 0.062462136952156466,
+        &#34;upper_ci&#34;: 0.062462136952156466
+      },
+      &#34;completion_time&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.0000000000000013,
+        &#34;mean&#34;: 2.0000000000000013,
+        &#34;upper_ci&#34;: 2.0000000000000013
+      },
+      &#34;contact_force_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 53.75872943275881,
+        &#34;mean&#34;: 53.75872943275881,
+        &#34;upper_ci&#34;: 53.75872943275881
+      },
+      &#34;contact_impulse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 314.2992560965488,
+        &#34;mean&#34;: 314.2992560965488,
+        &#34;upper_ci&#34;: 314.2992560965488
+      },
+      &#34;contact_transition_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;cross_track_max&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.08488544539645076,
+        &#34;mean&#34;: 0.08488544539645076,
+        &#34;upper_ci&#34;: 0.08488544539645076
+      },
+      &#34;cross_track_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.07079954802939765,
+        &#34;mean&#34;: 0.07079954802939765,
+        &#34;upper_ci&#34;: 0.07079954802939765
+      },
+      &#34;deadline_miss_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;displacement&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.08488544539645076,
+        &#34;mean&#34;: 0.08488544539645076,
+        &#34;upper_ci&#34;: 0.08488544539645076
+      },
+      &#34;duty_factor.FL_calf&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;duty_factor.FR_calf&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;duty_factor.RL_calf&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;duty_factor.RR_calf&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;fall&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;goal_distance&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.3420854453964486,
+        &#34;mean&#34;: 2.3420854453964486,
+        &#34;upper_ci&#34;: 2.3420854453964486
+      },
+      &#34;heading_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;inference_latency_p50&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;inference_latency_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;inference_latency_p99&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;intervention_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;joint_effort_utilization_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.21279801194296608,
+        &#34;mean&#34;: 0.21279801194296608,
+        &#34;upper_ci&#34;: 0.21279801194296608
+      },
+      &#34;loading_rate_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 129.56650947187683,
+        &#34;mean&#34;: 129.56650947187683,
+        &#34;upper_ci&#34;: 129.56650947187683
+      },
+      &#34;mandatory_region_completion&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;minimum_joint_limit_margin&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.263022704600694,
+        &#34;mean&#34;: 0.263022704600694,
+        &#34;upper_ci&#34;: 0.263022704600694
+      },
+      &#34;observation_age_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;obstacle_success.calibration&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;orientation_max&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.10083079692028134,
+        &#34;mean&#34;: 0.10083079692028134,
+        &#34;upper_ci&#34;: 0.10083079692028134
+      },
+      &#34;path_distance&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.08488544542740666,
+        &#34;mean&#34;: 0.08488544542740666,
+        &#34;upper_ci&#34;: 0.08488544542740666
+      },
+      &#34;path_efficiency&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.9999999996353216,
+        &#34;mean&#34;: 0.9999999996353216,
+        &#34;upper_ci&#34;: 0.9999999996353216
+      },
+      &#34;peak_contact_force&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 53.98011224071648,
+        &#34;mean&#34;: 53.98011224071648,
+        &#34;upper_ci&#34;: 53.98011224071648
+      },
+      &#34;pitch_rms&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.07616705547518018,
+        &#34;mean&#34;: 0.07616705547518018,
+        &#34;upper_ci&#34;: 0.07616705547518018
+      },
+      &#34;positive_mechanical_work&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.4520266176816383,
+        &#34;mean&#34;: 0.4520266176816383,
+        &#34;upper_ci&#34;: 0.4520266176816383
+      },
+      &#34;positive_work_cot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.03570947481348276,
+        &#34;mean&#34;: 0.03570947481348276,
+        &#34;upper_ci&#34;: 0.03570947481348276
+      },
+      &#34;power_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 2.320386583564665,
+        &#34;mean&#34;: 2.320386583564665,
+        &#34;upper_ci&#34;: 2.320386583564665
+      },
+      &#34;process_cpu_utilization&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 763.4964807368203,
+        &#34;mean&#34;: 763.4964807368203,
+        &#34;upper_ci&#34;: 763.4964807368203
+      },
+      &#34;process_peak_rss&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 283.03515625,
+        &#34;mean&#34;: 283.03515625,
+        &#34;upper_ci&#34;: 283.03515625
+      },
+      &#34;process_system_cpu_time&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 3.171752,
+        &#34;mean&#34;: 3.171752,
+        &#34;upper_ci&#34;: 3.171752
+      },
+      &#34;process_user_cpu_time&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.308165,
+        &#34;mean&#34;: 1.308165,
+        &#34;upper_ci&#34;: 1.308165
+      },
+      &#34;progress_fraction&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;real_time_factor&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 26.662446928290166,
+        &#34;mean&#34;: 26.662446928290166,
+        &#34;upper_ci&#34;: 26.662446928290166
+      },
+      &#34;recovery_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.0,
+        &#34;mean&#34;: 1.0,
+        &#34;upper_ci&#34;: 1.0
+      },
+      &#34;recovery_time_mean&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.1200000000000008,
+        &#34;mean&#34;: 1.1200000000000008,
+        &#34;upper_ci&#34;: 1.1200000000000008
+      },
+      &#34;reset_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;retry_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;roll_rms&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 1.38848130812592e-06,
+        &#34;mean&#34;: 1.38848130812592e-06,
+        &#34;upper_ci&#34;: 1.38848130812592e-06
+      },
+      &#34;simulator_step_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 7.682200521230698e-05,
+        &#34;mean&#34;: 7.682200521230698e-05,
+        &#34;upper_ci&#34;: 7.682200521230698e-05
+      },
+      &#34;skip_count&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;slip_distance&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;slip_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;speed_overshoot&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.16725138909739776,
+        &#34;mean&#34;: 0.16725138909739776,
+        &#34;upper_ci&#34;: 0.16725138909739776
+      },
+      &#34;steady_state_speed_error&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.005097939376235219,
+        &#34;mean&#34;: 0.005097939376235219,
+        &#34;upper_ci&#34;: 0.005097939376235219
+      },
+      &#34;stuck&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;success&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.7934506856227626
+      },
+      &#34;support_bbox_margin_min&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.01957238624235702,
+        &#34;mean&#34;: 0.01957238624235702,
+        &#34;upper_ci&#34;: 0.01957238624235702
+      },
+      &#34;thermal_proxy&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 461.31781067843815,
+        &#34;mean&#34;: 461.3178106784381,
+        &#34;upper_ci&#34;: 461.31781067843815
+      },
+      &#34;torque_peak&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 9.929745211419005,
+        &#34;mean&#34;: 9.929745211419005,
+        &#34;upper_ci&#34;: 9.929745211419005
+      },
+      &#34;torque_rms&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 4.384241718351635,
+        &#34;mean&#34;: 4.384241718351635,
+        &#34;upper_ci&#34;: 4.384241718351635
+      },
+      &#34;torque_saturation_ratio&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.0,
+        &#34;mean&#34;: 0.0,
+        &#34;upper_ci&#34;: 0.0
+      },
+      &#34;velocity_tracking_p95&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.1604569781249723,
+        &#34;mean&#34;: 0.1604569781249723,
+        &#34;upper_ci&#34;: 0.1604569781249723
+      },
+      &#34;velocity_tracking_rmse&#34;: {
+        &#34;aggregation_unit&#34;: &#34;episode&#34;,
+        &#34;count&#34;: 1,
+        &#34;episode_count&#34;: 1,
+        &#34;lower_ci&#34;: 0.06773954464882125,
+        &#34;mean&#34;: 0.06773954464882125,
+        &#34;upper_ci&#34;: 0.06773954464882125
+      }
+    }
+  },
+  &#34;capability_curves&#34;: {},
+  &#34;comparability&#34;: {
+    &#34;reasons&#34;: [
+      &#34;robot conformance failed&#34;,
+      &#34;backend calibration incomplete&#34;,
+      &#34;calibration evidence missing for: isaacgym, isaaclab&#34;
+    ],
+    &#34;status&#34;: &#34;blocked&#34;
+  },
+  &#34;cross_backend&#34;: [
+    {
+      &#34;capability_threshold_delta&#34;: {},
+      &#34;distribution_distance&#34;: {},
+      &#34;fidelity_mismatches&#34;: [],
+      &#34;left&#34;: &#34;fake&#34;,
+      &#34;matched_trials&#34;: 0,
+      &#34;mean_event_sequence_divergence&#34;: null,
+      &#34;metric_delta_ci&#34;: {},
+      &#34;right&#34;: &#34;isaacgym&#34;,
+      &#34;success_disagreement_rate&#34;: null,
+      &#34;valid_comparison&#34;: false
+    },
+    {
+      &#34;capability_threshold_delta&#34;: {},
+      &#34;distribution_distance&#34;: {},
+      &#34;fidelity_mismatches&#34;: [],
+      &#34;left&#34;: &#34;fake&#34;,
+      &#34;matched_trials&#34;: 0,
+      &#34;mean_event_sequence_divergence&#34;: null,
+      &#34;metric_delta_ci&#34;: {},
+      &#34;right&#34;: &#34;isaaclab&#34;,
+      &#34;success_disagreement_rate&#34;: null,
+      &#34;valid_comparison&#34;: false
+    },
+    {
+      &#34;capability_threshold_delta&#34;: {},
+      &#34;distribution_distance&#34;: {
+        &#34;absolute_mechanical_cot&#34;: 0.41325271633298327,
+        &#34;absolute_mechanical_work&#34;: 51.70388781827268,
+        &#34;angular_rate_p95&#34;: 0.15315965576450763,
+        &#34;angular_velocity_tracking_rmse&#34;: 3.751074413837689e-06,
+        &#34;body_contact_count&#34;: 0.0,
+        &#34;body_height_range&#34;: 0.042463122059701625,
+        &#34;completion_time&#34;: 2.779999999999998,
+        &#34;contact_force_p95&#34;: 8.416570191945423,
+        &#34;contact_impulse&#34;: 130.04248198895752,
+        &#34;contact_transition_count&#34;: 49.0,
+        &#34;cross_track_max&#34;: 0.05488544540151054,
+        &#34;cross_track_rmse&#34;: 0.049255847167500734,
+        &#34;deadline_miss_ratio&#34;: 0.0,
+        &#34;displacement&#34;: 2.302692469332237,
+        &#34;fall&#34;: 0.0,
+        &#34;goal_distance&#34;: 2.2455402051188,
+        &#34;heading_rmse&#34;: 1.2479295155527046e-20,
+        &#34;inference_latency_p50&#34;: 0.000997634477671105,
+        &#34;inference_latency_p95&#34;: 0.0011802266900996672,
+        &#34;inference_latency_p99&#34;: 0.001194108718037673,
+        &#34;intervention_count&#34;: 0.0,
+        &#34;joint_effort_utilization_p95&#34;: 0.10789109115037117,
+        &#34;loading_rate_p95&#34;: 82.28936224335581,
+        &#34;mandatory_region_completion&#34;: 0.0,
+        &#34;minimum_joint_limit_margin&#34;: 0.01823780649883184,
+        &#34;observation_age_p95&#34;: 0.0,
+        &#34;orientation_max&#34;: 0.07583079881160319,
+        &#34;path_distance&#34;: 2.3090434215328917,
+        &#34;path_efficiency&#34;: 0.002652940714427565,
+        &#34;peak_contact_force&#34;: 8.609040972879338,
+        &#34;pitch_rms&#34;: 0.058215931905946754,
+        &#34;positive_mechanical_work&#34;: 29.664555532776223,
+        &#34;positive_work_cot&#34;: 0.044246770733126536,
+        &#34;power_p95&#34;: 0.6796323917145848,
+        &#34;process_cpu_utilization&#34;: 759.1604749409248,
+        &#34;process_peak_rss&#34;: 254.59765625,
+        &#34;process_system_cpu_time&#34;: 3.170652,
+        &#34;process_user_cpu_time&#34;: 1.3037089999999987,
+        &#34;progress_fraction&#34;: 0.9630266004755018,
+        &#34;real_time_factor&#34;: 1008.5198646507441,
+        &#34;recovery_count&#34;: 0.0,
+        &#34;recovery_time_mean&#34;: 0.16000000000000017,
+        &#34;reset_count&#34;: 0.0,
+        &#34;retry_count&#34;: 0.0,
+        &#34;roll_rms&#34;: 0.012265790425605607,
+        &#34;simulator_step_p95&#34;: 0.00021801109136886123,
+        &#34;skip_count&#34;: 0.0,
+        &#34;slip_distance&#34;: 0.21359999999999987,
+        &#34;slip_ratio&#34;: 0.16512059369202475,
+        &#34;speed_overshoot&#34;: 0.14389384687259177,
+        &#34;steady_state_speed_error&#34;: 0.051179583428212785,
+        &#34;stuck&#34;: 0.0,
+        &#34;success&#34;: 1.0,
+        &#34;thermal_proxy&#34;: 224.4940632490629,
+        &#34;torque_peak&#34;: 7.429794082145011,
+        &#34;torque_rms&#34;: 2.3523149431898163,
+        &#34;torque_saturation_ratio&#34;: 0.0,
+        &#34;velocity_tracking_p95&#34;: 0.09798144599010547,
+        &#34;velocity_tracking_rmse&#34;: 0.07377339705627217
+      },
+      &#34;fidelity_mismatches&#34;: [],
+      &#34;left&#34;: &#34;fake&#34;,
+      &#34;matched_trials&#34;: 0,
+      &#34;mean_event_sequence_divergence&#34;: null,
+      &#34;metric_delta_ci&#34;: {},
+      &#34;right&#34;: &#34;mujoco&#34;,
+      &#34;success_disagreement_rate&#34;: null,
+      &#34;valid_comparison&#34;: false
+    },
+    {
+      &#34;capability_threshold_delta&#34;: {},
+      &#34;distribution_distance&#34;: {},
+      &#34;fidelity_mismatches&#34;: [],
+      &#34;left&#34;: &#34;isaacgym&#34;,
+      &#34;matched_trials&#34;: 0,
+      &#34;mean_event_sequence_divergence&#34;: null,
+      &#34;metric_delta_ci&#34;: {},
+      &#34;right&#34;: &#34;isaaclab&#34;,
+      &#34;success_disagreement_rate&#34;: null,
+      &#34;valid_comparison&#34;: false
+    },
+    {
+      &#34;capability_threshold_delta&#34;: {},
+      &#34;distribution_distance&#34;: {},
+      &#34;fidelity_mismatches&#34;: [],
+      &#34;left&#34;: &#34;isaacgym&#34;,
+      &#34;matched_trials&#34;: 0,
+      &#34;mean_event_sequence_divergence&#34;: null,
+      &#34;metric_delta_ci&#34;: {},
+      &#34;right&#34;: &#34;mujoco&#34;,
+      &#34;success_disagreement_rate&#34;: null,
+      &#34;valid_comparison&#34;: false
+    },
+    {
+      &#34;capability_threshold_delta&#34;: {},
+      &#34;distribution_distance&#34;: {},
+      &#34;fidelity_mismatches&#34;: [],
+      &#34;left&#34;: &#34;isaaclab&#34;,
+      &#34;matched_trials&#34;: 0,
+      &#34;mean_event_sequence_divergence&#34;: null,
+      &#34;metric_delta_ci&#34;: {},
+      &#34;right&#34;: &#34;mujoco&#34;,
+      &#34;success_disagreement_rate&#34;: null,
+      &#34;valid_comparison&#34;: false
+    }
+  ],
+  &#34;run_count&#34;: 4,
+  &#34;runs&#34;: [
+    {
+      &#34;backend&#34;: &#34;fake&#34;,
+      &#34;condition_id&#34;: &#34;go2-rs8-world&#34;,
+      &#34;controller_training_seed&#34;: null,
+      &#34;event_sequence&#34;: [
+        &#34;region_enter&#34;,
+        &#34;region_enter&#34;,
+        &#34;region_exit&#34;,
+        &#34;transition&#34;,
+        &#34;region_enter&#34;,
+        &#34;transition&#34;,
+        &#34;region_exit&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_end&#34;,
+        &#34;region_enter&#34;,
+        &#34;transition&#34;,
+        &#34;slip_end&#34;,
+        &#34;slip_end&#34;,
+        &#34;region_exit&#34;,
+        &#34;region_enter&#34;,
+        &#34;transition&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_start&#34;,
+        &#34;region_exit&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_end&#34;,
+        &#34;slip_end&#34;,
+        &#34;slip_end&#34;,
+        &#34;region_enter&#34;,
+        &#34;transition&#34;,
+        &#34;region_exit&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_start&#34;,
+        &#34;region_enter&#34;,
+        &#34;slip_start&#34;,
+        &#34;transition&#34;,
+        &#34;slip_end&#34;,
+        &#34;slip_end&#34;,
+        &#34;slip_end&#34;,
+        &#34;region_exit&#34;,
+        &#34;region_enter&#34;,
+        &#34;transition&#34;,
+        &#34;region_exit&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_start&#34;,
+        &#34;slip_end&#34;,
+        &#34;region_enter&#34;,
+        &#34;region_exit&#34;,
+        &#34;slip_end&#34;,
+        &#34;slip_end&#34;,
+        &#34;recovered&#34;,
+        &#34;route_complete&#34;
+      ],
+      &#34;fidelity_tier&#34;: &#34;analytical_proxy&#34;,
+      &#34;metrics&#34;: {
+        &#34;absolute_mechanical_cot&#34;: 0.1564128312555614,
+        &#34;absolute_mechanical_work&#34;: 58.914970928041136,
+        &#34;angular_rate_p95&#34;: 0.10035182691676629,
+        &#34;angular_velocity_tracking_rmse&#34;: 0.0,
+        &#34;body_contact_count&#34;: 0.0,
+        &#34;body_height_range&#34;: 0.01999901489245476,
+        &#34;completion_time&#34;: 4.78,
+        &#34;contact_force_p95&#34;: 45.3421592408134,
+        &#34;contact_impulse&#34;: 444.341738085506,
+        &#34;contact_transition_count&#34;: 49.0,
+        &#34;cross_track_max&#34;: 0.029999999994940338,
+        &#34;cross_track_rmse&#34;: 0.021543700861896973,
+        &#34;deadline_miss_ratio&#34;: 0.0,
+        &#34;displacement&#34;: 2.3875779147286846,
+        &#34;duty_factor.FL_foot&#34;: 0.5648535564853556,
+        &#34;duty_factor.FR_foot&#34;: 0.5690376569037657,
+        &#34;duty_factor.RL_foot&#34;: 0.5648535564853556,
+        &#34;duty_factor.RR_foot&#34;: 0.5564853556485355,
+        &#34;fall&#34;: 0.0,
+        &#34;goal_distance&#34;: 0.09654524027765148,
+        &#34;heading_rmse&#34;: 1.2479295155527031e-20,
+        &#34;inference_latency_p50&#34;: 0.0009976344776711043,
+        &#34;inference_latency_p95&#34;: 0.0011802266900996692,
+        &#34;inference_latency_p99&#34;: 0.0011941087180376744,
+        &#34;intervention_count&#34;: 0.0,
+        &#34;joint_effort_utilization_p95&#34;: 0.104906920792595,
+        &#34;joint_velocity_utilization_p95&#34;: 0.049676355348939105,
+        &#34;loading_rate_p95&#34;: 47.2771472285209,
+        &#34;mandatory_region_completion&#34;: 1.0,
+        &#34;minimum_joint_limit_margin&#34;: 0.2812605110995259,
+        &#34;observation_age_p95&#34;: 0.0,
+        &#34;observation_dropout_ratio&#34;: 0.0,
+        &#34;obstacle_success.challenge&#34;: 1.0,
+        &#34;obstacle_success.gap-00&#34;: 1.0,
+        &#34;obstacle_success.gap-01&#34;: 1.0,
+        &#34;obstacle_success.gap-02&#34;: 1.0,
+        &#34;obstacle_success.gap-03&#34;: 1.0,
+        &#34;obstacle_success.gap-04&#34;: 1.0,
+        &#34;obstacle_success.gap-05&#34;: 1.0,
+        &#34;orientation_max&#34;: 0.02499999810867828,
+        &#34;path_distance&#34;: 2.393928866960301,
+        &#34;path_efficiency&#34;: 0.997347058920894,
+        &#34;peak_contact_force&#34;: 45.37107126783716,
+        &#34;pitch_rms&#34;: 0.01795112356923345,
+        &#34;positive_mechanical_work&#34;: 30.116582150457816,
+        &#34;positive_work_cot&#34;: 0.07995624554660939,
+        &#34;power_p95&#34;: 1.6407541918500803,
+        &#34;process_cpu_utilization&#34;: 4.3360057958953435,
+        &#34;process_peak_rss&#34;: 28.4375,
+        &#34;process_system_cpu_time&#34;: 0.0011000000000000003,
+        &#34;process_user_cpu_time&#34;: 0.004455999999999995,
+        &#34;progress_fraction&#34;: 0.9630266004755033,
+        &#34;real_time_factor&#34;: 1035.1823115790326,
+        &#34;recovery_count&#34;: 1.0,
+        &#34;recovery_time_mean&#34;: 0.9600000000000004,
+        &#34;reset_count&#34;: 0.0,
+        &#34;retry_count&#34;: 0.0,
+        &#34;roll_rms&#34;: 0.012267178906913746,
+        &#34;simulator_step_p95&#34;: 0.0002948330965811685,
+        &#34;skip_count&#34;: 0.0,
+        &#34;slip_distance&#34;: 0.21360000000000037,
+        &#34;slip_ratio&#34;: 0.16512059369202448,
+        &#34;speed_overshoot&#34;: 0.023357542224806127,
+        &#34;steady_state_speed_error&#34;: -0.04608164405197763,
+        &#34;stuck&#34;: 0.0,
+        &#34;success&#34;: 1.0,
+        &#34;thermal_proxy&#34;: 236.82374742937486,
+        &#34;torque_peak&#34;: 2.4999511292739878,
+        &#34;torque_rms&#34;: 2.0319267751618164,
+        &#34;torque_saturation_ratio&#34;: 0.0,
+        &#34;velocity_tracking_p95&#34;: 0.2584384241150778,
+        &#34;velocity_tracking_rmse&#34;: 0.1415129417050933,
+        &#34;waypoint_completion&#34;: 1.0
+      },
+      &#34;run_dir&#34;: &#34;/home/abdul/world models/benchmarking_automation/runs/fake-smoke&#34;,
+      &#34;seed&#34;: 42,
+      &#34;severity&#34;: null,
+      &#34;status&#34;: &#34;completed&#34;,
+      &#34;terminal_reason&#34;: &#34;goal&#34;
+    },
+    {
+      &#34;backend&#34;: &#34;mujoco&#34;,
+      &#34;condition_id&#34;: &#34;actuator_step&#34;,
+      &#34;controller_training_seed&#34;: null,
+      &#34;event_sequence&#34;: [
+        &#34;region_enter&#34;,
+        &#34;transition&#34;,
+        &#34;recovered&#34;,
+        &#34;route_complete&#34;
+      ],
+      &#34;fidelity_tier&#34;: &#34;rigid_contact&#34;,
+      &#34;metrics&#34;: {
+        &#34;absolute_mechanical_cot&#34;: 0.5696655475885438,
+        &#34;absolute_mechanical_work&#34;: 7.211083109768461,
+        &#34;angular_rate_p95&#34;: 0.2535114826812736,
+        &#34;angular_velocity_tracking_rmse&#34;: 3.751074413837681e-06,
+        &#34;body_contact_count&#34;: 0.0,
+        &#34;body_height_range&#34;: 0.062462136952156466,
+        &#34;completion_time&#34;: 2.0000000000000013,
+        &#34;contact_force_p95&#34;: 53.75872943275881,
+        &#34;contact_impulse&#34;: 314.2992560965488,
+        &#34;contact_transition_count&#34;: 0.0,
+        &#34;cross_track_max&#34;: 0.08488544539645076,
+        &#34;cross_track_rmse&#34;: 0.07079954802939765,
+        &#34;deadline_miss_ratio&#34;: 0.0,
+        &#34;displacement&#34;: 0.08488544539645076,
+        &#34;duty_factor.FL_calf&#34;: 1.0,
+        &#34;duty_factor.FR_calf&#34;: 1.0,
+        &#34;duty_factor.RL_calf&#34;: 1.0,
+        &#34;duty_factor.RR_calf&#34;: 1.0,
+        &#34;fall&#34;: 0.0,
+        &#34;goal_distance&#34;: 2.3420854453964486,
+        &#34;heading_rmse&#34;: 0.0,
+        &#34;inference_latency_p50&#34;: 0.0,
+        &#34;inference_latency_p95&#34;: 0.0,
+        &#34;inference_latency_p99&#34;: 0.0,
+        &#34;intervention_count&#34;: 0.0,
+        &#34;joint_effort_utilization_p95&#34;: 0.21279801194296608,
+        &#34;loading_rate_p95&#34;: 129.56650947187683,
+        &#34;mandatory_region_completion&#34;: 1.0,
+        &#34;minimum_joint_limit_margin&#34;: 0.263022704600694,
+        &#34;observation_age_p95&#34;: 0.0,
+        &#34;obstacle_success.calibration&#34;: 1.0,
+        &#34;orientation_max&#34;: 0.10083079692028134,
+        &#34;path_distance&#34;: 0.08488544542740666,
+        &#34;path_efficiency&#34;: 0.9999999996353216,
+        &#34;peak_contact_force&#34;: 53.98011224071648,
+        &#34;pitch_rms&#34;: 0.07616705547518018,
+        &#34;positive_mechanical_work&#34;: 0.4520266176816383,
+        &#34;positive_work_cot&#34;: 0.03570947481348276,
+        &#34;power_p95&#34;: 2.320386583564665,
+        &#34;process_cpu_utilization&#34;: 763.4964807368203,
+        &#34;process_peak_rss&#34;: 283.03515625,
+        &#34;process_system_cpu_time&#34;: 3.171752,
+        &#34;process_user_cpu_time&#34;: 1.308165,
+        &#34;progress_fraction&#34;: 0.0,
+        &#34;real_time_factor&#34;: 26.662446928290166,
+        &#34;recovery_count&#34;: 1.0,
+        &#34;recovery_time_mean&#34;: 1.1200000000000008,
+        &#34;reset_count&#34;: 0.0,
+        &#34;retry_count&#34;: 0.0,
+        &#34;roll_rms&#34;: 1.38848130812592e-06,
+        &#34;simulator_step_p95&#34;: 7.682200521230698e-05,
+        &#34;skip_count&#34;: 0.0,
+        &#34;slip_distance&#34;: 0.0,
+        &#34;slip_ratio&#34;: 0.0,
+        &#34;speed_overshoot&#34;: 0.16725138909739776,
+        &#34;steady_state_speed_error&#34;: 0.005097939376235219,
+        &#34;stuck&#34;: 0.0,
+        &#34;success&#34;: 0.0,
+        &#34;support_bbox_margin_min&#34;: 0.01957238624235702,
+        &#34;thermal_proxy&#34;: 461.3178106784381,
+        &#34;torque_peak&#34;: 9.929745211419005,
+        &#34;torque_rms&#34;: 4.384241718351635,
+        &#34;torque_saturation_ratio&#34;: 0.0,
+        &#34;velocity_tracking_p95&#34;: 0.1604569781249723,
+        &#34;velocity_tracking_rmse&#34;: 0.06773954464882125
+      },
+      &#34;run_dir&#34;: &#34;/home/abdul/world models/benchmarking_automation/runs/mujoco-go2-hold&#34;,
+      &#34;seed&#34;: 43,
+      &#34;severity&#34;: null,
+      &#34;status&#34;: &#34;completed&#34;,
+      &#34;terminal_reason&#34;: &#34;calibration_complete&#34;
+    },
+    {
+      &#34;backend&#34;: &#34;isaacgym&#34;,
+      &#34;condition_id&#34;: &#34;go2-rs8-world&#34;,
+      &#34;controller_training_seed&#34;: null,
+      &#34;event_sequence&#34;: [],
+      &#34;fidelity_tier&#34;: null,
+      &#34;metrics&#34;: {},
+      &#34;run_dir&#34;: &#34;/home/abdul/world models/benchmarking_automation/runs/isaacgym-go2-smoke&#34;,
+      &#34;seed&#34;: 44,
+      &#34;severity&#34;: null,
+      &#34;status&#34;: &#34;skipped&#34;,
+      &#34;terminal_reason&#34;: &#34;backend_unavailable&#34;
+    },
+    {
+      &#34;backend&#34;: &#34;isaaclab&#34;,
+      &#34;condition_id&#34;: &#34;go2-rs8-world&#34;,
+      &#34;controller_training_seed&#34;: null,
+      &#34;event_sequence&#34;: [],
+      &#34;fidelity_tier&#34;: null,
+      &#34;metrics&#34;: {},
+      &#34;run_dir&#34;: &#34;/home/abdul/world models/benchmarking_automation/runs/isaaclab-go2-smoke&#34;,
+      &#34;seed&#34;: 45,
+      &#34;severity&#34;: null,
+      &#34;status&#34;: &#34;skipped&#34;,
+      &#34;terminal_reason&#34;: &#34;backend_unavailable&#34;
+    }
+  ],
+  &#34;schema_version&#34;: &#34;1.0&#34;,
+  &#34;status_counts&#34;: {
+    &#34;fake&#34;: {
+      &#34;completed&#34;: 1
+    },
+    &#34;isaacgym&#34;: {
+      &#34;skipped&#34;: 1
+    },
+    &#34;isaaclab&#34;: {
+      &#34;skipped&#34;: 1
+    },
+    &#34;mujoco&#34;: {
+      &#34;completed&#34;: 1
+    }
+  },
+  &#34;survival_curves&#34;: {
+    &#34;fake&#34;: [
+      {
+        &#34;at_risk&#34;: 1.0,
+        &#34;survival&#34;: 1.0,
+        &#34;time_s&#34;: 0.0
+      }
+    ],
+    &#34;mujoco&#34;: [
+      {
+        &#34;at_risk&#34;: 1.0,
+        &#34;survival&#34;: 1.0,
+        &#34;time_s&#34;: 0.0
+      }
+    ]
+  }
+}</pre></details>
+<p class="muted">Confidence intervals from one trial are not evidence of repeatability. Use quick (10) or standard (30) repetitions before drawing conclusions.</p></div></body></html>

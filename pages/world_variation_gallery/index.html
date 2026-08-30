@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go2 Robustness World Variation Catalogue</title><style>
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+body { margin: 0; background: #0b1017; color: #e8eef7; }
+header { padding: 28px clamp(18px,4vw,60px); background: #111a25; border-bottom: 1px solid #263548; }
+h1 { margin: 0 0 8px; } header p { margin: 0; color: #aebed1; }
+main { display: grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap: 18px; padding: 24px; }
+.card { overflow: hidden; border: 1px solid #29394d; border-radius: 12px; background: #121c28; box-shadow: 0 8px 24px #0005; }
+.card img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #000; }
+.body { padding: 16px; } h2 { margin: 0; font-size: 1.08rem; }
+.type { color: #83c5ff; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; }
+p { color: #b9c7d7; } a { color: #76c7ff; } details { color: #cdd8e5; }
+pre { white-space: pre-wrap; font-size: .75rem; background: #091019; padding: 10px; border-radius: 8px; max-height: 220px; overflow: auto; }
+.error { border-color: #a33; padding: 18px; }
+</style></head><body><header><h1>Go2 Robustness World Variation Catalogue</h1><p>24 deterministic morphology-scaled MuJoCo world variations. Click any render for the full PNG.</p></header>
+<main><article class="card">
+<a href="images/rs1-low-friction.png"><img loading="lazy" src="images/rs1-low-friction.png" alt="RS1 — Low-friction transition"></a>
+<div class="body"><h2>RS1 — Low-friction transition</h2><p class="type">rs1</p>
+<p>3.49 × 1.00 m · difficulty 0.30 · seed 101</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;length_m&#x27;: 1.8, &#x27;friction&#x27;: 0.1328}</pre></details>
+<p class="links"><a href="worlds/rs1-low-friction.json">World JSON</a> · <a href="scenes/rs1-low-friction.xml">MuJoCo XML</a> · <a href="images/rs1-low-friction.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs2-rough-flat.png"><img loading="lazy" src="images/rs2-rough-flat.png" alt="RS2 — Strong roughness on low friction"></a>
+<div class="body"><h2>RS2 — Strong roughness on low friction</h2><p class="type">rs2</p>
+<p>4.09 × 1.00 m · difficulty 0.80 · seed 202</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;length_m&#x27;: 2.4, &#x27;roughness_amplitude_m&#x27;: 0.06}</pre></details>
+<p class="links"><a href="worlds/rs2-rough-flat.json">World JSON</a> · <a href="scenes/rs2-rough-flat.xml">MuJoCo XML</a> · <a href="images/rs2-rough-flat.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs3-gentle-slope.png"><img loading="lazy" src="images/rs3-gentle-slope.png" alt="RS3 — Gentle 10° low-friction slope"></a>
+<div class="body"><h2>RS3 — Gentle 10° low-friction slope</h2><p class="type">rs3</p>
+<p>3.69 × 1.00 m · difficulty 0.30 · seed 303</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;run_m&#x27;: 2.0, &#x27;slope_rad&#x27;: 0.174533, &#x27;rise_m&#x27;: 0.35265411566934546}</pre></details>
+<p class="links"><a href="worlds/rs3-gentle-slope.json">World JSON</a> · <a href="scenes/rs3-gentle-slope.xml">MuJoCo XML</a> · <a href="images/rs3-gentle-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs3-steep-slope.png"><img loading="lazy" src="images/rs3-steep-slope.png" alt="RS3 — Steep 30° low-friction slope"></a>
+<div class="body"><h2>RS3 — Steep 30° low-friction slope</h2><p class="type">rs3</p>
+<p>3.49 × 1.00 m · difficulty 0.90 · seed 304</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;run_m&#x27;: 1.8, &#x27;slope_rad&#x27;: 0.523599, &#x27;rise_m&#x27;: 1.039231023105479}</pre></details>
+<p class="links"><a href="worlds/rs3-steep-slope.json">World JSON</a> · <a href="scenes/rs3-steep-slope.xml">MuJoCo XML</a> · <a href="images/rs3-steep-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs4-rough-slope.png"><img loading="lazy" src="images/rs4-rough-slope.png" alt="RS4 — Large rough 20° slope"></a>
+<div class="body"><h2>RS4 — Large rough 20° slope</h2><p class="type">rs4</p>
+<p>3.99 × 1.00 m · difficulty 0.85 · seed 404</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;run_m&#x27;: 2.3, &#x27;slope_rad&#x27;: 0.349066, &#x27;roughness_amplitude_m&#x27;: 0.06, &#x27;rise_m&#x27;: 0.8371319284770085}</pre></details>
+<p class="links"><a href="worlds/rs4-rough-slope.json">World JSON</a> · <a href="scenes/rs4-rough-slope.xml">MuJoCo XML</a> · <a href="images/rs4-rough-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs5-stairs.png"><img loading="lazy" src="images/rs5-stairs.png" alt="RS5 — Five low-friction stairs"></a>
+<div class="body"><h2>RS5 — Five low-friction stairs</h2><p class="type">rs5</p>
+<p>2.59 × 1.00 m · difficulty 0.65 · seed 505</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;step_count&#x27;: 5, &#x27;step_rise_m&#x27;: 0.08, &#x27;step_tread_m&#x27;: 0.18, &#x27;total_rise_m&#x27;: 0.4}</pre></details>
+<p class="links"><a href="worlds/rs5-stairs.json">World JSON</a> · <a href="scenes/rs5-stairs.xml">MuJoCo XML</a> · <a href="images/rs5-stairs.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs6-wave.png"><img loading="lazy" src="images/rs6-wave.png" alt="RS6 — Repeated up/down waveform"></a>
+<div class="body"><h2>RS6 — Repeated up/down waveform</h2><p class="type">rs6</p>
+<p>4.69 × 1.00 m · difficulty 0.75 · seed 606</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;length_m&#x27;: 3.0, &#x27;amplitude_m&#x27;: 0.24, &#x27;segments&#x27;: 24}</pre></details>
+<p class="links"><a href="worlds/rs6-wave.json">World JSON</a> · <a href="scenes/rs6-wave.xml">MuJoCo XML</a> · <a href="images/rs6-wave.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs7-curved-slope.png"><img loading="lazy" src="images/rs7-curved-slope.png" alt="RS7 — Broad curved slope"></a>
+<div class="body"><h2>RS7 — Broad curved slope</h2><p class="type">rs7</p>
+<p>4.89 × 1.00 m · difficulty 0.80 · seed 707</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;length_m&#x27;: 3.2, &#x27;amplitude_m&#x27;: 0.34, &#x27;segments&#x27;: 24}</pre></details>
+<p class="links"><a href="worlds/rs7-curved-slope.json">World JSON</a> · <a href="scenes/rs7-curved-slope.xml">MuJoCo XML</a> · <a href="images/rs7-curved-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs8-small-gaps.png"><img loading="lazy" src="images/rs8-small-gaps.png" alt="RS8 — Seven repeated foothold gaps"></a>
+<div class="body"><h2>RS8 — Seven repeated foothold gaps</h2><p class="type">rs8</p>
+<p>3.36 × 1.00 m · difficulty 0.70 · seed 808</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;gap_count&#x27;: 7, &#x27;gap_m&#x27;: 0.09, &#x27;platform_m&#x27;: 0.13}</pre></details>
+<p class="links"><a href="worlds/rs8-small-gaps.json">World JSON</a> · <a href="scenes/rs8-small-gaps.xml">MuJoCo XML</a> · <a href="images/rs8-small-gaps.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs9-large-gap.png"><img loading="lazy" src="images/rs9-large-gap.png" alt="RS9 — Large gap crossing"></a>
+<div class="body"><h2>RS9 — Large gap crossing</h2><p class="type">rs9</p>
+<p>3.65 × 1.00 m · difficulty 0.70 · seed 909</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;gap_m&#x27;: 0.35, &#x27;takeoff_m&#x27;: 0.85}</pre></details>
+<p class="links"><a href="worlds/rs9-large-gap.json">World JSON</a> · <a href="scenes/rs9-large-gap.xml">MuJoCo XML</a> · <a href="images/rs9-large-gap.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs10-high-step.png"><img loading="lazy" src="images/rs10-high-step.png" alt="RS10 — High-rise step-up"></a>
+<div class="body"><h2>RS10 — High-rise step-up</h2><p class="type">rs10</p>
+<p>2.89 × 1.00 m · difficulty 0.75 · seed 1010</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;rise_m&#x27;: 0.28, &#x27;platform_m&#x27;: 1.2}</pre></details>
+<p class="links"><a href="worlds/rs10-high-step.json">World JSON</a> · <a href="scenes/rs10-high-step.xml">MuJoCo XML</a> · <a href="images/rs10-high-step.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/rs11-mud.png"><img loading="lazy" src="images/rs11-mud.png" alt="RS11 — Extended compliant mud/marsh"></a>
+<div class="body"><h2>RS11 — Extended compliant mud/marsh</h2><p class="type">rs11</p>
+<p>4.69 × 1.00 m · difficulty 0.80 · seed 1111</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;length_m&#x27;: 3.0, &#x27;patch_m&#x27;: 0.22, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}</pre></details>
+<p class="links"><a href="worlds/rs11-mud.json">World JSON</a> · <a href="scenes/rs11-mud.xml">MuJoCo XML</a> · <a href="images/rs11-mud.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-mud-slope-compact.png"><img loading="lazy" src="images/ae-mud-slope-compact.png" alt="AE — Compact mud then rough slope"></a>
+<div class="body"><h2>AE — Compact mud then rough slope</h2><p class="type">ae</p>
+<p>4.45 × 1.69 m · difficulty 0.35 · seed 1201</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 4.450000000000001, &#x27;approach_m&#x27;: 0.8, &#x27;transition_length_m&#x27;: 0.4, &#x27;landing_m&#x27;: 0.75, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.35, &#x27;length_body_lengths&#x27;: 3.189792663476874}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 1.2, &#x27;patch_m&#x27;: 0.12, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.35, &#x27;run_body_lengths&#x27;: 2.3923444976076556, &#x27;slope_deg&#x27;: 12.000028061219961}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 0.9, &#x27;slope_rad&#x27;: 0.20944, &#x27;roughness_amplitude_m&#x27;: 0.02, &#x27;rise_m&#x27;: 0.19130136620245772}}}}</pre></details>
+<p class="links"><a href="worlds/ae-mud-slope-compact.json">World JSON</a> · <a href="scenes/ae-mud-slope-compact.xml">MuJoCo XML</a> · <a href="images/ae-mud-slope-compact.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-mud-slope-standard.png"><img loading="lazy" src="images/ae-mud-slope-standard.png" alt="AE — Standard mud then rough slope"></a>
+<div class="body"><h2>AE — Standard mud then rough slope</h2><p class="type">ae</p>
+<p>5.44 × 1.69 m · difficulty 0.60 · seed 1202</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 5.439159999999999, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.6, &#x27;length_body_lengths&#x27;: 4.2}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 1.58004, &#x27;patch_m&#x27;: 0.088, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.6, &#x27;run_body_lengths&#x27;: 3.1, &#x27;slope_deg&#x27;: 22.4}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 1.16622, &#x27;rise_m&#x27;: 0.48068119720426, &#x27;slope_rad&#x27;: 0.3909537524467298, &#x27;roughness_amplitude_m&#x27;: 0.013199999999999998}}}}</pre></details>
+<p class="links"><a href="worlds/ae-mud-slope-standard.json">World JSON</a> · <a href="scenes/ae-mud-slope-standard.xml">MuJoCo XML</a> · <a href="images/ae-mud-slope-standard.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-mud-slope-large.png"><img loading="lazy" src="images/ae-mud-slope-large.png" alt="AE — Large 25-body-length mud and slope course"></a>
+<div class="body"><h2>AE — Large 25-body-length mud and slope course</h2><p class="type">ae</p>
+<p>9.41 × 2.56 m · difficulty 0.80 · seed 1203</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 9.405000000000001, &#x27;approach_m&#x27;: 1.5048, &#x27;transition_length_m&#x27;: 0.7524, &#x27;landing_m&#x27;: 1.1286, &#x27;central_width_m&#x27;: 1.2, &#x27;bypass_width_m&#x27;: 0.6, &#x27;lane_gap_m&#x27;: 0.08, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.8, &#x27;length_body_lengths&#x27;: 8.0}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 3.0096, &#x27;patch_m&#x27;: 0.25, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.8, &#x27;run_body_lengths&#x27;: 6.000000000000001, &#x27;slope_deg&#x27;: 20.000008571513593}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 2.2572, &#x27;slope_rad&#x27;: 0.349066, &#x27;roughness_amplitude_m&#x27;: 0.06, &#x27;rise_m&#x27;: 0.8215539951992624}}}}</pre></details>
+<p class="links"><a href="worlds/ae-mud-slope-large.json">World JSON</a> · <a href="scenes/ae-mud-slope-large.xml">MuJoCo XML</a> · <a href="images/ae-mud-slope-large.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-slope-mud-swapped.png"><img loading="lazy" src="images/ae-slope-mud-swapped.png" alt="AE — Rough slope then mud (order swapped)"></a>
+<div class="body"><h2>AE — Rough slope then mud (order swapped)</h2><p class="type">ae</p>
+<p>6.59 × 1.69 m · difficulty 0.70 · seed 1301</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 6.5929, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.7, &#x27;run_body_lengths&#x27;: 4.518872939925572, &#x27;slope_deg&#x27;: 16.000018316366777}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 1.7, &#x27;slope_rad&#x27;: 0.279253, &#x27;roughness_amplitude_m&#x27;: 0.045, &#x27;rise_m&#x27;: 0.4874677439322337}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.7, &#x27;length_body_lengths&#x27;: 5.84795321637427}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.2, &#x27;patch_m&#x27;: 0.18, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}}}</pre></details>
+<p class="links"><a href="worlds/ae-slope-mud-swapped.json">World JSON</a> · <a href="scenes/ae-slope-mud-swapped.xml">MuJoCo XML</a> · <a href="images/ae-slope-mud-swapped.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-mud-slope-reversed.png"><img loading="lazy" src="images/ae-mud-slope-reversed.png" alt="AE — Mud and rough slope, reversed traversal"></a>
+<div class="body"><h2>AE — Mud and rough slope, reversed traversal</h2><p class="type">ae</p>
+<p>6.59 × 1.69 m · difficulty 0.70 · seed 1302</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 6.5929, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: True, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.7, &#x27;length_body_lengths&#x27;: 5.84795321637427}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.2, &#x27;patch_m&#x27;: 0.088, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.7, &#x27;run_body_lengths&#x27;: 4.518872939925572, &#x27;slope_deg&#x27;: 16.000018316366777}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 1.7, &#x27;slope_rad&#x27;: 0.279253, &#x27;roughness_amplitude_m&#x27;: 0.045, &#x27;rise_m&#x27;: 0.4874677439322337}}}}</pre></details>
+<p class="links"><a href="worlds/ae-mud-slope-reversed.json">World JSON</a> · <a href="scenes/ae-mud-slope-reversed.xml">MuJoCo XML</a> · <a href="images/ae-mud-slope-reversed.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-rough-stairs.png"><img loading="lazy" src="images/ae-rough-stairs.png" alt="AE — Rough flat surface then stairs"></a>
+<div class="body"><h2>AE — Rough flat surface then stairs</h2><p class="type">ae</p>
+<p>5.59 × 1.69 m · difficulty 0.70 · seed 1401</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 5.5929, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs2&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.7, &#x27;length_body_lengths&#x27;: 5.31632110579479, &#x27;amplitude_foot_lengths&#x27;: 1.1363636363636365}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.0, &#x27;roughness_amplitude_m&#x27;: 0.05}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs5&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.7, &#x27;rise_standing_heights&#x27;: 0.27777777777777773, &#x27;tread_foot_lengths&#x27;: 4.090909090909091}, &#x27;resolved&#x27;: {&#x27;step_count&#x27;: 5, &#x27;step_rise_m&#x27;: 0.075, &#x27;step_tread_m&#x27;: 0.18, &#x27;total_rise_m&#x27;: 0.375}}}}</pre></details>
+<p class="links"><a href="worlds/ae-rough-stairs.json">World JSON</a> · <a href="scenes/ae-rough-stairs.xml">MuJoCo XML</a> · <a href="images/ae-rough-stairs.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-wave-gap.png"><img loading="lazy" src="images/ae-wave-gap.png" alt="AE — Waveform then large gap"></a>
+<div class="body"><h2>AE — Waveform then large gap</h2><p class="type">ae</p>
+<p>7.27 × 1.69 m · difficulty 0.75 · seed 1402</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 7.2653, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs6&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.75, &#x27;length_body_lengths&#x27;: 7.177033492822967, &#x27;amplitude_standing_heights&#x27;: 0.8148148148148148}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.7, &#x27;amplitude_m&#x27;: 0.22, &#x27;segments&#x27;: 20}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs9&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.75, &#x27;gap_body_lengths&#x27;: 0.8506113769271665}, &#x27;resolved&#x27;: {&#x27;gap_m&#x27;: 0.32, &#x27;takeoff_m&#x27;: 0.8}}}}</pre></details>
+<p class="links"><a href="worlds/ae-wave-gap.json">World JSON</a> · <a href="scenes/ae-wave-gap.xml">MuJoCo XML</a> · <a href="images/ae-wave-gap.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-curve-step.png"><img loading="lazy" src="images/ae-curve-step.png" alt="AE — Curved slope then high step"></a>
+<div class="body"><h2>AE — Curved slope then high step</h2><p class="type">ae</p>
+<p>6.49 × 1.69 m · difficulty 0.75 · seed 1403</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 6.4929, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs7&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.75, &#x27;length_body_lengths&#x27;: 7.442849548112706, &#x27;amplitude_standing_heights&#x27;: 1.111111111111111}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.8, &#x27;amplitude_m&#x27;: 0.3, &#x27;segments&#x27;: 22}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs10&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.75, &#x27;rise_standing_heights&#x27;: 0.9259259259259258}, &#x27;resolved&#x27;: {&#x27;rise_m&#x27;: 0.25, &#x27;platform_m&#x27;: 1.0}}}}</pre></details>
+<p class="links"><a href="worlds/ae-curve-step.json">World JSON</a> · <a href="scenes/ae-curve-step.xml">MuJoCo XML</a> · <a href="images/ae-curve-step.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-double-rough-slope.png"><img loading="lazy" src="images/ae-double-rough-slope.png" alt="AE — Two independently seeded rough slopes"></a>
+<div class="body"><h2>AE — Two independently seeded rough slopes</h2><p class="type">ae</p>
+<p>6.09 × 1.69 m · difficulty 0.75 · seed 1404</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 6.092899999999999, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.75, &#x27;run_body_lengths&#x27;: 3.9872408293460926, &#x27;slope_deg&#x27;: 13.999994540903614}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 1.5, &#x27;slope_rad&#x27;: 0.244346, &#x27;roughness_amplitude_m&#x27;: 0.035, &#x27;rise_m&#x27;: 0.3739918524614958}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs4&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.75, &#x27;run_body_lengths&#x27;: 5.05050505050505, &#x27;slope_deg&#x27;: 21.999975051197243}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 1.9, &#x27;slope_rad&#x27;: 0.383972, &#x27;roughness_amplitude_m&#x27;: 0.055, &#x27;rise_m&#x27;: 0.7676488667017195}}}}</pre></details>
+<p class="links"><a href="worlds/ae-double-rough-slope.json">World JSON</a> · <a href="scenes/ae-double-rough-slope.xml">MuJoCo XML</a> · <a href="images/ae-double-rough-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-double-mud.png"><img loading="lazy" src="images/ae-double-mud.png" alt="AE — Two mud fields with different patch scales"></a>
+<div class="body"><h2>AE — Two mud fields with different patch scales</h2><p class="type">ae</p>
+<p>7.29 × 1.69 m · difficulty 0.80 · seed 1405</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 7.2928999999999995, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.8, &#x27;length_body_lengths&#x27;: 4.784688995215311}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 1.8, &#x27;patch_m&#x27;: 0.12, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs11&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.8, &#x27;length_body_lengths&#x27;: 7.442849548112706}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.8, &#x27;patch_m&#x27;: 0.3, &#x27;capability_tier&#x27;: &#x27;rigid_viscous&#x27;}}}}</pre></details>
+<p class="links"><a href="worlds/ae-double-mud.json">World JSON</a> · <a href="scenes/ae-double-mud.xml">MuJoCo XML</a> · <a href="images/ae-double-mud.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/ae-friction-slope.png"><img loading="lazy" src="images/ae-friction-slope.png" alt="AE — Low-friction flat then low-friction slope"></a>
+<div class="body"><h2>AE — Low-friction flat then low-friction slope</h2><p class="type">ae</p>
+<p>6.89 × 1.69 m · difficulty 0.85 · seed 1406</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;total_length_m&#x27;: 6.8929, &#x27;approach_m&#x27;: 0.9404999999999999, &#x27;transition_length_m&#x27;: 0.5, &#x27;landing_m&#x27;: 0.7524, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.45, &#x27;lane_gap_m&#x27;: 0.044, &#x27;reversed&#x27;: False, &#x27;slots&#x27;: {&#x27;purple&#x27;: {&#x27;terrain&#x27;: &#x27;rs1&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.85, &#x27;length_body_lengths&#x27;: 5.84795321637427}, &#x27;resolved&#x27;: {&#x27;length_m&#x27;: 2.2, &#x27;friction&#x27;: 0.05360000000000001}}, &#x27;brown&#x27;: {&#x27;terrain&#x27;: &#x27;rs3&#x27;, &#x27;normalized&#x27;: {&#x27;difficulty&#x27;: 0.85, &#x27;run_body_lengths&#x27;: 5.31632110579479, &#x27;slope_deg&#x27;: 20.000008571513593}, &#x27;resolved&#x27;: {&#x27;run_m&#x27;: 2.0, &#x27;slope_rad&#x27;: 0.349066, &#x27;rise_m&#x27;: 0.7279408073713117}}}}</pre></details>
+<p class="links"><a href="worlds/ae-friction-slope.json">World JSON</a> · <a href="scenes/ae-friction-slope.xml">MuJoCo XML</a> · <a href="images/ae-friction-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/aee-long-mixed.png"><img loading="lazy" src="images/aee-long-mixed.png" alt="AEE — Four-cell long-horizon mixed course"></a>
+<div class="body"><h2>AEE — Four-cell long-horizon mixed course</h2><p class="type">aee</p>
+<p>23.54 × 1.69 m · difficulty 0.65 · seed 1501</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [23.53879, 1.688, 3.0], &#x27;gap_m&#x27;: 0.5}</pre></details>
+<p class="links"><a href="worlds/aee-long-mixed.json">World JSON</a> · <a href="scenes/aee-long-mixed.xml">MuJoCo XML</a> · <a href="images/aee-long-mixed.png">PNG</a></p></div>
+</article></main></body></html>

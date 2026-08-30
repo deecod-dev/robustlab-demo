@@ -1,0 +1,121 @@
+{
+  "edge_mask_shape": [
+    201,
+    51
+  ],
+  "evidence_scope": "external native policy on canonical Robustness Lab geometry",
+  "foresight_root": "/home/abdul/world models/foresight_go2_parkour",
+  "forwarded_arguments": [
+    "--headless",
+    "--enable_cameras",
+    "--device",
+    "cuda:0",
+    "--num_envs",
+    "1",
+    "--seed",
+    "101",
+    "--hide_debug_markers"
+  ],
+  "geometry_count": 39,
+  "goal_heights_grid_units": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "goals": [
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      -6.3776214285714286,
+      0.0
+    ],
+    [
+      -5.680002857142857,
+      0.0
+    ],
+    [
+      -4.982384285714286,
+      0.0
+    ],
+    [
+      -4.284765714285714,
+      0.0
+    ],
+    [
+      -3.587147142857143,
+      0.0
+    ],
+    [
+      -2.8895285714285714,
+      0.0
+    ],
+    [
+      -2.568110000000001,
+      0.0
+    ]
+  ],
+  "limitations": [
+    "single global Isaac terrain material in the current FoReSight importer",
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented"
+  ],
+  "material_fidelity": {
+    "capability_claim_eligible": false,
+    "face_tags": {
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ],
+      "rough_low": [
+        38,
+        35,
+        32,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "nominal": 2,
+      "rough_low": 37
+    },
+    "mode": "single_global_material",
+    "per_region_equivalent": false
+  },
+  "origin": [
+    8.0,
+    2.0,
+    0.0
+  ],
+  "schema_version": "1.0",
+  "terrain_requirements": {
+    "num_goals": 8,
+    "route_length_m": 4.88333,
+    "size": [
+      16.0,
+      4.0
+    ],
+    "unshifted_bounds": [
+      [
+        -7.22572,
+        -0.844,
+        -0.1
+      ],
+      [
+        -2.3800100000000004,
+        0.844,
+        0.020529667369557903
+      ]
+    ]
+  },
+  "triangle_count": 468,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L3-chain-M-g025-b048-cf-rs8-to-rs2.json",
+  "world_sha256": "0807350b862c8b1555a8be9e75d0e1651785a34ad703d12230fc6521e4841deb"
+}

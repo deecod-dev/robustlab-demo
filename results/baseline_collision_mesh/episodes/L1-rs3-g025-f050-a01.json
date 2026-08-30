@@ -1,0 +1,118 @@
+{
+  "backend": "foresight_native",
+  "controller": {
+    "action_mode": "position",
+    "checkpoint": "/home/abdul/world models/foresight_go2_parkour/logs/rsl_rl/unitree_go2_parkour/2026-08-08_14-55-43_baseline_teacher_seed1_scaled/model_6300.pt",
+    "control_frequency_hz": 50.0,
+    "evaluation_steps": 1000,
+    "experimental_per_region_materials": true,
+    "gpu_index": 1,
+    "joint_order": [
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint"
+    ],
+    "navigation": {
+      "assistance": "benchmark_waypoints",
+      "lookahead": 2,
+      "mode": "waypoint_heading",
+      "representation": "current_and_next_heading_error",
+      "route_scope": "fixed_route"
+    },
+    "observation_tensors": [
+      {
+        "dtype": "float32",
+        "history": 1,
+        "name": "actor_observation",
+        "normalization": {},
+        "shape": [
+          753
+        ],
+        "sources": [
+          "route_waypoints",
+          "forward_velocity_command",
+          "native_actor_observation"
+        ]
+      }
+    ],
+    "record_video_each_trial": false,
+    "require_per_region_materials": true,
+    "sensor_requirements": [
+      {
+        "frame": "robot",
+        "kind": "waypoints",
+        "name": "route_waypoints",
+        "parameters": {
+          "representation": "current_and_next_heading_error",
+          "supplied_by": "canonical_world_route_bridge"
+        },
+        "rate_hz": 50,
+        "required": true,
+        "shape": [
+          2,
+          3
+        ]
+      },
+      {
+        "frame": "robot",
+        "kind": "command",
+        "name": "forward_velocity_command",
+        "parameters": {},
+        "rate_hz": 50,
+        "required": true,
+        "shape": [
+          3
+        ]
+      },
+      {
+        "frame": "robot",
+        "kind": "privileged_state",
+        "name": "native_actor_observation",
+        "parameters": {
+          "includes": [
+            "proprioception",
+            "height_scan",
+            "estimator_state",
+            "history"
+          ],
+          "supplied_by": "source_isaaclab_task"
+        },
+        "rate_hz": 50,
+        "required": true,
+        "shape": [
+          753
+        ]
+      }
+    ],
+    "sensor_track": "privileged",
+    "source_root": "/home/abdul/world models/foresight_go2_parkour",
+    "task": "Isaac-Extreme-Parkour-Teacher-Unitree-Go2-Play-v0",
+    "type": "native_rsl_rl",
+    "wall_timeout_s": 1800
+  },
+  "episode_id": "L1-rs3-g025-f050-a01",
+  "headless": true,
+  "metadata": {
+    "condition_id": "L1-rs3-g025-f050",
+    "examiner_id": "go2-paper-pilot-baseline",
+    "level": "L1"
+  },
+  "output_dir": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L1-rs3-g025-f050-a01",
+  "record_video": false,
+  "robot_asset": "/home/abdul/world models/benchmarking_automation/assets/cache/mujoco_menagerie/unitree_go2/go2.xml",
+  "robot_format": "mjcf",
+  "robot_profile": "/home/abdul/world models/benchmarking_automation/assets/cache/go2_mjcf_profile.json",
+  "seed": 49124,
+  "stressors": [],
+  "timeout_s": 20.0,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L1-rs3-g025-f050.json"
+}

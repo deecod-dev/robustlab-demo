@@ -1,0 +1,4936 @@
+{
+  "checkpoints": [
+    [
+      0.844,
+      0.844,
+      0.0
+    ],
+    [
+      7.956264999999999,
+      0.844,
+      0.0
+    ],
+    [
+      0.844,
+      7.956264999999999,
+      0.0
+    ],
+    [
+      7.956264999999999,
+      7.956264999999999,
+      0.0
+    ]
+  ],
+  "clips": [
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "h-00-00.purple.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "h-00-00.brown.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "h-01-00.purple.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "h-01-00.brown.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "v-00-00.purple.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "v-00-00.brown.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "v-00-01.purple.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    },
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "v-00-01.brown.track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    }
+  ],
+  "dimensions_m": [
+    8.800265,
+    8.800265,
+    3.0
+  ],
+  "generator_version": "1.1",
+  "geometry": [
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "junction-n-00-00",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.844,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "junction",
+      "shape": "box",
+      "size": [
+        1.688,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "junction-n-00-01",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "junction",
+      "shape": "box",
+      "size": [
+        1.688,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "junction-n-01-00",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.844,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "junction",
+      "shape": "box",
+      "size": [
+        1.688,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "junction-n-01-01",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "junction",
+      "shape": "box",
+      "size": [
+        1.688,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-00-00-source-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.745025,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        0.1140500000000002,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-00-00-target-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.055239999999999,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        0.1140500000000002,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-00-00-approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.2723,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-entry-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.7750500000000002,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-entry-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.87505,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-entry-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.97505,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-entry-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.07505,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-entry-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.17505,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "edge-h-00-00-purple-takeoff-platform",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "challenge"
+      },
+      "pose": {
+        "position": [
+          3.49255,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "takeoff",
+      "shape": "box",
+      "size": [
+        0.5,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "edge-h-00-00-purple-landing-platform",
+      "parameters": {},
+      "pose": {
+        "position": [
+          4.335065,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "landing",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "low_friction",
+      "name": "edge-h-00-00-brown-low-friction-zone",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "low_friction"
+      },
+      "pose": {
+        "position": [
+          5.22854,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "low_friction",
+      "shape": "box",
+      "size": [
+        1.0345499999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-exit-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.778315,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-exit-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.878315,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-exit-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.978314999999999,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-exit-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          6.078315,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-exit-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          6.178315,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-00-00-exit",
+      "parameters": {},
+      "pose": {
+        "position": [
+          6.622014999999999,
+          0.844,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-upper-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          4.4941825,
+          1.463,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        3.503264999999999,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-00-00-lower-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          4.4941825,
+          0.22499999999999998,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        3.503264999999999,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-01-00-source-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.87966375,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        0.38332750000000004,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-01-00-target-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          6.920601249999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        0.38332750000000004,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-01-00-approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.5415775,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-entry-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.0443274999999996,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-entry-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.1443274999999997,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-entry-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.2443275,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-entry-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.3443274999999995,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-entry-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          3.4443275,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-purple-gap-platform-00",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          3.5682574999999996,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-purple-gap-platform-01",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          3.7317174999999994,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-purple-gap-platform-02",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          3.8951774999999995,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-purple-gap-platform-03",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          4.0586375,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-purple-gap-platform-04",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          4.222097499999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-purple-gap-platform-05",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          4.385557499999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "low_friction",
+      "name": "edge-h-01-00-brown-slope",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "low_friction"
+      },
+      "pose": {
+        "position": [
+          4.9592624999999995,
+          7.956264999999999,
+          0.06897114267070628
+        ],
+        "rpy": [
+          0.0,
+          -0.24434609527920614,
+          0.0
+        ]
+      },
+      "semantic": "slope",
+      "shape": "box",
+      "size": [
+        1.066221330243937,
+        1.0,
+        0.12
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-exit-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.5090375,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-exit-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.6090374999999995,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-exit-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.709037499999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-exit-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.809037499999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-exit-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          5.909037499999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-h-01-00-exit",
+      "parameters": {},
+      "pose": {
+        "position": [
+          6.352737499999999,
+          7.956264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-upper-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          4.494182499999999,
+          8.575265,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        2.9647099999999993,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-h-01-00-lower-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          4.494182499999999,
+          7.3372649999999995,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        2.9647099999999993,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-00-source-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.844,
+          1.698,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        1.688,
+        0.020000000000000018,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-00-target-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.844,
+          7.102264999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        1.688,
+        0.020000000000000018,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-00-approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.844,
+          2.17825,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-entry-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          2.681,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-entry-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          2.7809999999999997,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-entry-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          2.881,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-entry-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          2.981,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-entry-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          3.081,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "edge-v-00-00-purple-takeoff-platform",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "challenge"
+      },
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          3.3985,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "takeoff",
+      "shape": "box",
+      "size": [
+        0.5,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "edge-v-00-00-purple-landing-platform",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000001,
+          4.241015,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "landing",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-rough-low-base",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.8440000000000002,
+          5.22854,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "rough_low_friction",
+      "shape": "box",
+      "size": [
+        1.22265,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-000",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.7982411827683535,
+          4.651177499999999,
+          0.004581528978129708
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.009163057956259416
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-001",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.7536933937234853,
+          4.7191025,
+          0.010066756521502365
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.02013351304300473
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-002",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.5894667829297833,
+          4.7870275,
+          0.010675488920442136
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.021350977840884272
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-003",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          1.1099584342055144,
+          4.8549525,
+          0.006030409996123325
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01206081999224665
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-004",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.9565607098379405,
+          4.922877499999999,
+          0.004952683127770193
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.009905366255540386
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-005",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.9170117913926291,
+          4.9908025,
+          0.005240654683909784
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.010481309367819568
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-006",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.7437239331635588,
+          5.0587275,
+          0.004819104522633161
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.009638209045266322
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-007",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.6589111607684626,
+          5.1266525,
+          0.005131752783580129
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.010263505567160257
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-008",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.8691616803651224,
+          5.194577499999999,
+          0.00794119759759101
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01588239519518202
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-009",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          1.1800077316829793,
+          5.2625025,
+          0.008769181141661307
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.017538362283322614
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-010",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.9687761416984574,
+          5.3304275,
+          0.004912211210225037
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.009824422420450073
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-011",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.67734457126688,
+          5.3983525,
+          0.009347821110318639
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.018695642220637278
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-012",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.7851807547860596,
+          5.4662774999999995,
+          0.009497631729433423
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.018995263458866846
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-013",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.7439437483085137,
+          5.5342025,
+          0.009032110082637004
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01806422016527401
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-014",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.9314416318045609,
+          5.6021275,
+          0.006703042174413445
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01340608434882689
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-015",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          1.1457570092119103,
+          5.6700525,
+          0.00722982994467288
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01445965988934576
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-016",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.6717177587065029,
+          5.7379774999999995,
+          0.008376306140360702
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.016752612280721405
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-brown-roughness-017",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          0.893035789584552,
+          5.805902499999999,
+          0.009231517711185116
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01846303542237023
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-exit-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000002,
+          5.872364999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-exit-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000002,
+          5.972364999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-exit-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000002,
+          6.072365,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-exit-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000002,
+          6.172364999999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-exit-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000003,
+          6.272365,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-00-exit",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.8440000000000003,
+          6.7160649999999995,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-upper-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.2250000000000002,
+          4.4941825,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        3.6913649999999993,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-00-lower-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.463,
+          4.4941825,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        3.6913649999999993,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-01-source-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          1.8326387499999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        1.688,
+        0.28927749999999985,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-01-target-connector",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          6.967626249999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "connector",
+      "shape": "box",
+      "size": [
+        1.688,
+        0.28927749999999985,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-01-approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          2.4475274999999996,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-entry-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          2.9502774999999994,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-entry-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.0502775,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-entry-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.1502774999999996,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-entry-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.2502774999999997,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-entry-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.3502775,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-purple-gap-platform-00",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.4742074999999994,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-purple-gap-platform-01",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.6376674999999996,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-purple-gap-platform-02",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.8011274999999998,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-purple-gap-platform-03",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          3.9645874999999995,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-purple-gap-platform-04",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          4.128047499999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-purple-gap-platform-05",
+      "parameters": {
+        "display_material": "purple",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          4.291507499999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "gap_platform",
+      "shape": "box",
+      "size": [
+        0.11285999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-rough-low-base",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.956264999999999,
+          4.9592624999999995,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "rough_low_friction",
+      "shape": "box",
+      "size": [
+        1.22265,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-000",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.9658046683823915,
+          4.381899999999999,
+          0.0067617666816112134
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.013523533363222427
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-001",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.125479888699047,
+          4.449824999999999,
+          0.004976660737925886
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.009953321475851772
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-002",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.834838081405294,
+          4.5177499999999995,
+          0.006455936642872682
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.012911873285745364
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-003",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.214396363763989,
+          4.585674999999999,
+          0.006436187010397516
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.012872374020795031
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-004",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.159983627233192,
+          4.653599999999999,
+          0.007977579456541513
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.015955158913083026
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-005",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.62321817750973,
+          4.721524999999999,
+          0.00980655632009859
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01961311264019718
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-006",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.968449490183945,
+          4.7894499999999995,
+          0.00722119123957125
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.0144423824791425
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-007",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.969995731841817,
+          4.857374999999999,
+          0.004740686934168525
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.00948137386833705
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-008",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.851778532844137,
+          4.925299999999999,
+          0.005451160422993097
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.010902320845986194
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-009",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.990796726951967,
+          4.993224999999999,
+          0.010580328411016532
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.021160656822033063
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-010",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.839446116898471,
+          5.06115,
+          0.0068923590082710555
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.013784718016542111
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-011",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.870934663143647,
+          5.129074999999999,
+          0.010491091362651722
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.020982182725303444
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-012",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.100551188031567,
+          5.196999999999999,
+          0.003917377854058724
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.007834755708117447
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-013",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          7.89664204923288,
+          5.264924999999999,
+          0.006782903550293509
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.013565807100587019
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-014",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.229561908188627,
+          5.33285,
+          0.008430474804546905
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.01686094960909381
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-015",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.241830175398679,
+          5.400774999999999,
+          0.0074126423716489205
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.014825284743297841
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-016",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.083880040524393,
+          5.468699999999999,
+          0.009801988771623672
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.019603977543247345
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-brown-roughness-017",
+      "parameters": {
+        "display_material": "challenge",
+        "source_material": "rough_low"
+      },
+      "pose": {
+        "position": [
+          8.212475421011634,
+          5.536624999999999,
+          0.007691435476100353
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "roughness",
+      "shape": "box",
+      "size": [
+        0.036300000000000006,
+        0.25,
+        0.015382870952200705
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-exit-platform-0",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          5.6030875,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-exit-platform-1",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          5.7030875,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-exit-platform-2",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          5.8030875,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-exit-platform-3",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          5.9030875,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-exit-platform-4",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          6.0030874999999995,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "transition_gap",
+      "shape": "box",
+      "size": [
+        0.065,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "edge-v-00-01-exit",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.956264999999999,
+          6.446787499999999,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.688,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-upper-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          7.3372649999999995,
+          4.4941825,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        3.1528099999999997,
+        0.45,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "rough_low",
+      "name": "edge-v-00-01-lower-bypass",
+      "parameters": {},
+      "pose": {
+        "position": [
+          8.575265,
+          4.4941825,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          1.5707963267948966
+        ]
+      },
+      "semantic": "bypass",
+      "shape": "box",
+      "size": [
+        3.1528099999999997,
+        0.45,
+        0.1
+      ]
+    }
+  ],
+  "goal_pose": {
+    "position": [
+      7.956264999999999,
+      7.956264999999999,
+      0.27
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "materials": {
+    "challenge": {
+      "color": "#873e13",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.4,
+      "name": "challenge",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.5
+    },
+    "compliant": {
+      "color": "#4b5d3a",
+      "compliance": 0.02,
+      "damping": 4.0,
+      "dynamic_friction": 0.5,
+      "name": "compliant",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.6
+    },
+    "low_friction": {
+      "color": "#fff200",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.4,
+      "name": "low_friction",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.5
+    },
+    "nominal": {
+      "color": "#236b8e",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.8,
+      "name": "nominal",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.9
+    },
+    "purple": {
+      "color": "#7837aa",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.65,
+      "name": "purple",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "rough_low": {
+      "color": "#ffe600",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.4,
+      "name": "rough_low",
+      "restitution": 0.0,
+      "roughness": 0.625,
+      "static_friction": 0.5
+    }
+  },
+  "metadata": {
+    "bidirectional_edges": true,
+    "canonical_routes": [
+      "grid-east-then-north",
+      "grid-north-then-east"
+    ],
+    "cells": [
+      {
+        "edge": "h-00-00",
+        "index": 0,
+        "origin_m": [
+          1.8020500000000002,
+          0.844,
+          0.0
+        ],
+        "pair": [
+          "rs9",
+          "rs1"
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "edge": "h-01-00",
+        "index": 1,
+        "origin_m": [
+          2.0713274999999998,
+          7.956264999999999,
+          0.0
+        ],
+        "pair": [
+          "rs8",
+          "rs3"
+        ],
+        "yaw_rad": 0.0
+      },
+      {
+        "edge": "v-00-00",
+        "index": 2,
+        "origin_m": [
+          0.844,
+          1.708,
+          0.0
+        ],
+        "pair": [
+          "rs9",
+          "rs2"
+        ],
+        "yaw_rad": 1.5707963267948966
+      },
+      {
+        "edge": "v-00-01",
+        "index": 3,
+        "origin_m": [
+          7.956264999999999,
+          1.9772774999999998,
+          0.0
+        ],
+        "pair": [
+          "rs8",
+          "rs2"
+        ],
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "connected": true,
+    "friction_policy": "explicit_challenge_only",
+    "graph_edges": [
+      {
+        "bidirectional": true,
+        "cell_index": 0,
+        "cell_length_m": 5.196164999999999,
+        "cell_width_m": 1.688,
+        "column": 0,
+        "connector_length_m": 0.1140500000000002,
+        "id": "h-00-00",
+        "orientation": "east",
+        "origin_m": [
+          1.8020500000000002,
+          0.844,
+          0.0
+        ],
+        "pair": [
+          "rs9",
+          "rs1"
+        ],
+        "row": 0,
+        "source": "n-00-00",
+        "source_port": "east",
+        "target": "n-00-01",
+        "target_port": "west",
+        "yaw_rad": 0.0
+      },
+      {
+        "bidirectional": true,
+        "cell_index": 1,
+        "cell_length_m": 4.657609999999999,
+        "cell_width_m": 1.688,
+        "column": 0,
+        "connector_length_m": 0.38332750000000004,
+        "id": "h-01-00",
+        "orientation": "east",
+        "origin_m": [
+          2.0713274999999998,
+          7.956264999999999,
+          0.0
+        ],
+        "pair": [
+          "rs8",
+          "rs3"
+        ],
+        "row": 1,
+        "source": "n-01-00",
+        "source_port": "east",
+        "target": "n-01-01",
+        "target_port": "west",
+        "yaw_rad": 0.0
+      },
+      {
+        "bidirectional": true,
+        "cell_index": 2,
+        "cell_length_m": 5.384264999999999,
+        "cell_width_m": 1.688,
+        "column": 0,
+        "connector_length_m": 0.020000000000000018,
+        "id": "v-00-00",
+        "orientation": "north",
+        "origin_m": [
+          0.844,
+          1.708,
+          0.0
+        ],
+        "pair": [
+          "rs9",
+          "rs2"
+        ],
+        "row": 0,
+        "source": "n-00-00",
+        "source_port": "north",
+        "target": "n-01-00",
+        "target_port": "south",
+        "yaw_rad": 1.5707963267948966
+      },
+      {
+        "bidirectional": true,
+        "cell_index": 3,
+        "cell_length_m": 4.8457099999999995,
+        "cell_width_m": 1.688,
+        "column": 1,
+        "connector_length_m": 0.28927749999999985,
+        "id": "v-00-01",
+        "orientation": "north",
+        "origin_m": [
+          7.956264999999999,
+          1.9772774999999998,
+          0.0
+        ],
+        "pair": [
+          "rs8",
+          "rs2"
+        ],
+        "row": 0,
+        "source": "n-00-01",
+        "source_port": "north",
+        "target": "n-01-01",
+        "target_port": "south",
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "graph_nodes": [
+      {
+        "degree": 2,
+        "id": "n-00-00",
+        "ports": {
+          "east": "h-00-00",
+          "north": "v-00-00"
+        },
+        "position_m": [
+          0.844,
+          0.844,
+          0.0
+        ]
+      },
+      {
+        "degree": 2,
+        "id": "n-00-01",
+        "ports": {
+          "north": "v-00-01",
+          "west": "h-00-00"
+        },
+        "position_m": [
+          7.956264999999999,
+          0.844,
+          0.0
+        ]
+      },
+      {
+        "degree": 2,
+        "id": "n-01-00",
+        "ports": {
+          "east": "h-01-00",
+          "south": "v-00-00"
+        },
+        "position_m": [
+          0.844,
+          7.956264999999999,
+          0.0
+        ]
+      },
+      {
+        "degree": 2,
+        "id": "n-01-01",
+        "ports": {
+          "south": "v-00-01",
+          "west": "h-01-00"
+        },
+        "position_m": [
+          7.956264999999999,
+          7.956264999999999,
+          0.0
+        ]
+      }
+    ],
+    "independent_cells": false,
+    "pair_assignment_mode": "cycle",
+    "port_schema": [
+      "north",
+      "east",
+      "south",
+      "west"
+    ],
+    "topology": "grid"
+  },
+  "name": "AEE-grid-2x2-cycle-d0.250-s2234",
+  "normalized_parameters": {
+    "actual_body_lengths": 37.81108452950558,
+    "columns": 2,
+    "difficulty": 0.25,
+    "edge_count": 4,
+    "horizon_class": "M",
+    "layout": "graph",
+    "node_count": 4,
+    "pair_mode": "cycle",
+    "pitch_body_lengths": 18.90554226475279,
+    "requested_body_lengths": 25,
+    "rows": 2,
+    "topology": "grid"
+  },
+  "regions": [
+    {
+      "kind": "junction",
+      "mandatory": false,
+      "maximum": [
+        1.688,
+        1.688,
+        3.0
+      ],
+      "metadata": {
+        "column": 0,
+        "node": "n-00-00",
+        "row": 0
+      },
+      "minimum": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "name": "junction-n-00-00"
+    },
+    {
+      "kind": "junction",
+      "mandatory": false,
+      "maximum": [
+        8.800265,
+        1.688,
+        3.0
+      ],
+      "metadata": {
+        "column": 1,
+        "node": "n-00-01",
+        "row": 0
+      },
+      "minimum": [
+        7.112264999999999,
+        0.0,
+        -0.5
+      ],
+      "name": "junction-n-00-01"
+    },
+    {
+      "kind": "junction",
+      "mandatory": false,
+      "maximum": [
+        1.688,
+        8.800265,
+        3.0
+      ],
+      "metadata": {
+        "column": 0,
+        "node": "n-01-00",
+        "row": 1
+      },
+      "minimum": [
+        0.0,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "junction-n-01-00"
+    },
+    {
+      "kind": "junction",
+      "mandatory": false,
+      "maximum": [
+        8.800265,
+        8.800265,
+        3.0
+      ],
+      "metadata": {
+        "column": 1,
+        "node": "n-01-01",
+        "row": 1
+      },
+      "minimum": [
+        7.112264999999999,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "junction-n-01-01"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        1.8020500000000002,
+        1.688,
+        3.0
+      ],
+      "metadata": {
+        "edge": "h-00-00"
+      },
+      "minimum": [
+        1.688,
+        0.0,
+        -0.5
+      ],
+      "name": "edge-h-00-00-source-connector"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        7.112264999999999,
+        1.688,
+        3.0
+      ],
+      "metadata": {
+        "edge": "h-00-00"
+      },
+      "minimum": [
+        6.998214999999998,
+        0.0,
+        -0.5
+      ],
+      "name": "edge-h-00-00-target-connector"
+    },
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        2.74255,
+        1.688,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        1.8020500000000002,
+        0.0,
+        -0.5
+      ],
+      "name": "edge-h-00-00-approach"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        3.24255,
+        1.194,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        2.74255,
+        0.494,
+        -0.5
+      ],
+      "name": "edge-h-00-00-entry-transition"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        4.711265,
+        1.194,
+        3.0
+      ],
+      "metadata": {
+        "color": "purple",
+        "terrain": "rs9"
+      },
+      "minimum": [
+        3.24255,
+        0.494,
+        -0.5
+      ],
+      "name": "edge-h-00-00-purple-slot"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        5.7458149999999995,
+        1.194,
+        3.0
+      ],
+      "metadata": {
+        "color": "brown",
+        "terrain": "rs1"
+      },
+      "minimum": [
+        4.711265,
+        0.494,
+        -0.5
+      ],
+      "name": "edge-h-00-00-brown-slot"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        6.2458149999999995,
+        1.194,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        5.7458149999999995,
+        0.494,
+        -0.5
+      ],
+      "name": "edge-h-00-00-exit-transition"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        6.998214999999999,
+        1.688,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        6.2458149999999995,
+        0.0,
+        -0.5
+      ],
+      "name": "edge-h-00-00-goal"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        6.2458149999999995,
+        1.688,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        2.74255,
+        1.238,
+        -0.5
+      ],
+      "name": "edge-h-00-00-upper-bypass"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        6.2458149999999995,
+        0.44999999999999996,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        2.74255,
+        0.0,
+        -0.5
+      ],
+      "name": "edge-h-00-00-lower-bypass"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        2.0713274999999998,
+        8.800265,
+        3.0
+      ],
+      "metadata": {
+        "edge": "h-01-00"
+      },
+      "minimum": [
+        1.688,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "edge-h-01-00-source-connector"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        7.112264999999999,
+        8.800265,
+        3.0
+      ],
+      "metadata": {
+        "edge": "h-01-00"
+      },
+      "minimum": [
+        6.728937499999999,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "edge-h-01-00-target-connector"
+    },
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        3.0118275,
+        8.800265,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        2.0713274999999998,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "edge-h-01-00-approach"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        3.5118275,
+        8.306265,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        3.0118275,
+        7.606265,
+        -0.5
+      ],
+      "name": "edge-h-01-00-entry-transition"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        4.4419875,
+        8.306265,
+        3.0
+      ],
+      "metadata": {
+        "color": "purple",
+        "terrain": "rs8"
+      },
+      "minimum": [
+        3.5118275,
+        7.606265,
+        -0.5
+      ],
+      "name": "edge-h-01-00-purple-slot"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        5.476537499999999,
+        8.306265,
+        3.0
+      ],
+      "metadata": {
+        "color": "brown",
+        "terrain": "rs3"
+      },
+      "minimum": [
+        4.4419875,
+        7.606265,
+        -0.5
+      ],
+      "name": "edge-h-01-00-brown-slot"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        5.976537499999999,
+        8.306265,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        5.476537499999999,
+        7.606265,
+        -0.5
+      ],
+      "name": "edge-h-01-00-exit-transition"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        6.728937499999999,
+        8.800265,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        5.976537499999999,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "edge-h-01-00-goal"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        5.976537499999999,
+        8.800265,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        3.0118275,
+        8.350264999999998,
+        -0.5
+      ],
+      "name": "edge-h-01-00-upper-bypass"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        5.976537499999999,
+        7.562264999999999,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        3.0118275,
+        7.112264999999999,
+        -0.5
+      ],
+      "name": "edge-h-01-00-lower-bypass"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        1.688,
+        1.708,
+        3.0
+      ],
+      "metadata": {
+        "edge": "v-00-00"
+      },
+      "minimum": [
+        0.0,
+        1.688,
+        -0.5
+      ],
+      "name": "edge-v-00-00-source-connector"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        1.688,
+        7.112264999999999,
+        3.0
+      ],
+      "metadata": {
+        "edge": "v-00-00"
+      },
+      "minimum": [
+        0.0,
+        7.092264999999999,
+        -0.5
+      ],
+      "name": "edge-v-00-00-target-connector"
+    },
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        1.6880000000000002,
+        2.6485,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.0,
+        1.708,
+        -0.5
+      ],
+      "name": "edge-v-00-00-approach"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        1.194,
+        3.1485,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.4940000000000001,
+        2.6485,
+        -0.5
+      ],
+      "name": "edge-v-00-00-entry-transition"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        1.1940000000000002,
+        4.617215,
+        3.0
+      ],
+      "metadata": {
+        "color": "purple",
+        "terrain": "rs9"
+      },
+      "minimum": [
+        0.4940000000000001,
+        3.1485,
+        -0.5
+      ],
+      "name": "edge-v-00-00-purple-slot"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        1.1940000000000002,
+        5.839865,
+        3.0
+      ],
+      "metadata": {
+        "color": "brown",
+        "terrain": "rs2"
+      },
+      "minimum": [
+        0.4940000000000002,
+        4.617215,
+        -0.5
+      ],
+      "name": "edge-v-00-00-brown-slot"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        1.1940000000000004,
+        6.339865,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.4940000000000002,
+        5.839865,
+        -0.5
+      ],
+      "name": "edge-v-00-00-exit-transition"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        1.6880000000000002,
+        7.092264999999999,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        3.3306690738754696e-16,
+        6.339865,
+        -0.5
+      ],
+      "name": "edge-v-00-00-goal"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        0.4500000000000003,
+        6.339865,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        1.1102230246251565e-16,
+        2.6485,
+        -0.5
+      ],
+      "name": "edge-v-00-00-upper-bypass"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        1.6880000000000002,
+        6.339865,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        1.238,
+        2.6485,
+        -0.5
+      ],
+      "name": "edge-v-00-00-lower-bypass"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        8.800265,
+        1.9772774999999998,
+        3.0
+      ],
+      "metadata": {
+        "edge": "v-00-01"
+      },
+      "minimum": [
+        7.112264999999999,
+        1.688,
+        -0.5
+      ],
+      "name": "edge-v-00-01-source-connector"
+    },
+    {
+      "kind": "connector",
+      "mandatory": false,
+      "maximum": [
+        8.800265,
+        7.112264999999999,
+        3.0
+      ],
+      "metadata": {
+        "edge": "v-00-01"
+      },
+      "minimum": [
+        7.112264999999999,
+        6.822987499999998,
+        -0.5
+      ],
+      "name": "edge-v-00-01-target-connector"
+    },
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        8.800265,
+        2.9177774999999997,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        7.112264999999999,
+        1.9772774999999998,
+        -0.5
+      ],
+      "name": "edge-v-00-01-approach"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        8.306265,
+        3.4177774999999997,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        7.606265,
+        2.9177774999999997,
+        -0.5
+      ],
+      "name": "edge-v-00-01-entry-transition"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        8.306265,
+        4.3479375,
+        3.0
+      ],
+      "metadata": {
+        "color": "purple",
+        "terrain": "rs8"
+      },
+      "minimum": [
+        7.606265,
+        3.4177774999999997,
+        -0.5
+      ],
+      "name": "edge-v-00-01-purple-slot"
+    },
+    {
+      "kind": "challenge_slot",
+      "mandatory": true,
+      "maximum": [
+        8.306265,
+        5.570587499999999,
+        3.0
+      ],
+      "metadata": {
+        "color": "brown",
+        "terrain": "rs2"
+      },
+      "minimum": [
+        7.606265,
+        4.3479375,
+        -0.5
+      ],
+      "name": "edge-v-00-01-brown-slot"
+    },
+    {
+      "kind": "rough_friction_rs8",
+      "mandatory": true,
+      "maximum": [
+        8.306265,
+        6.070587499999999,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        7.606265,
+        5.570587499999999,
+        -0.5
+      ],
+      "name": "edge-v-00-01-exit-transition"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        8.800265,
+        6.822987499999999,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        7.112264999999999,
+        6.070587499999999,
+        -0.5
+      ],
+      "name": "edge-v-00-01-goal"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        7.562264999999999,
+        6.070587499999999,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        7.112264999999999,
+        2.9177774999999997,
+        -0.5
+      ],
+      "name": "edge-v-00-01-upper-bypass"
+    },
+    {
+      "kind": "bypass",
+      "mandatory": false,
+      "maximum": [
+        8.800265,
+        6.070587499999999,
+        3.0
+      ],
+      "metadata": {
+        "friction": "low",
+        "roughness": true
+      },
+      "minimum": [
+        8.350264999999998,
+        2.9177774999999997,
+        -0.5
+      ],
+      "name": "edge-v-00-01-lower-bypass"
+    }
+  ],
+  "resolved_parameters": {
+    "actual_length_m": 14.224529999999998,
+    "cell_overrides": {},
+    "connector_margin_m": 0.02,
+    "dimensions_m": [
+      8.800265,
+      8.800265,
+      3.0
+    ],
+    "explicit_challenge_friction": {
+      "dynamic": 0.4,
+      "materials": [
+        "challenge",
+        "low_friction",
+        "rough_low"
+      ],
+      "static": 0.5
+    },
+    "horizon_error_body_lengths": 12.811084529505578,
+    "junction_size_m": 1.688,
+    "pitch_m": 7.112264999999999,
+    "requested_length_m": 9.405
+  },
+  "robot_profile_sha256": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+  "routes": [
+    {
+      "name": "grid-east-then-north",
+      "region_names": [
+        "junction-n-00-00",
+        "edge-h-00-00-source-connector",
+        "edge-h-00-00-approach",
+        "edge-h-00-00-entry-transition",
+        "edge-h-00-00-purple-slot",
+        "edge-h-00-00-brown-slot",
+        "edge-h-00-00-exit-transition",
+        "edge-h-00-00-goal",
+        "edge-h-00-00-target-connector",
+        "junction-n-00-01",
+        "edge-v-00-01-source-connector",
+        "edge-v-00-01-approach",
+        "edge-v-00-01-entry-transition",
+        "edge-v-00-01-purple-slot",
+        "edge-v-00-01-brown-slot",
+        "edge-v-00-01-exit-transition",
+        "edge-v-00-01-goal",
+        "edge-v-00-01-target-connector",
+        "junction-n-01-01"
+      ],
+      "route_kind": "graph-route",
+      "waypoints": [
+        [
+          0.844,
+          0.844,
+          0.0
+        ],
+        [
+          1.745025,
+          0.844,
+          0.0
+        ],
+        [
+          1.99015,
+          0.844,
+          0.0
+        ],
+        [
+          2.74255,
+          0.844,
+          0.0
+        ],
+        [
+          6.2458149999999995,
+          0.844,
+          0.0
+        ],
+        [
+          6.998214999999999,
+          0.844,
+          0.0
+        ],
+        [
+          7.055239999999999,
+          0.844,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          0.844,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          1.8326387499999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          2.1653775,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          2.9177774999999997,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          6.070587499999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          6.822987499999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          6.967626249999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          7.956264999999999,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "grid-north-then-east",
+      "region_names": [
+        "junction-n-00-00",
+        "edge-v-00-00-source-connector",
+        "edge-v-00-00-approach",
+        "edge-v-00-00-entry-transition",
+        "edge-v-00-00-purple-slot",
+        "edge-v-00-00-brown-slot",
+        "edge-v-00-00-exit-transition",
+        "edge-v-00-00-goal",
+        "edge-v-00-00-target-connector",
+        "junction-n-01-00",
+        "edge-h-01-00-source-connector",
+        "edge-h-01-00-approach",
+        "edge-h-01-00-entry-transition",
+        "edge-h-01-00-purple-slot",
+        "edge-h-01-00-brown-slot",
+        "edge-h-01-00-exit-transition",
+        "edge-h-01-00-goal",
+        "edge-h-01-00-target-connector",
+        "junction-n-01-01"
+      ],
+      "route_kind": "graph-route",
+      "waypoints": [
+        [
+          0.844,
+          0.844,
+          0.0
+        ],
+        [
+          0.844,
+          1.698,
+          0.0
+        ],
+        [
+          0.844,
+          1.8961,
+          0.0
+        ],
+        [
+          0.8440000000000001,
+          2.6485,
+          0.0
+        ],
+        [
+          0.8440000000000003,
+          6.339865,
+          0.0
+        ],
+        [
+          0.8440000000000003,
+          7.092264999999999,
+          0.0
+        ],
+        [
+          0.844,
+          7.102264999999999,
+          0.0
+        ],
+        [
+          0.844,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          1.87966375,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          2.2594274999999997,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          3.0118275,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          5.976537499999999,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          6.728937499999999,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          6.920601249999999,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          7.956264999999999,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "edge-h-00-00-central",
+      "region_names": [
+        "junction-n-00-00",
+        "edge-h-00-00-source-connector",
+        "edge-h-00-00-approach",
+        "edge-h-00-00-entry-transition",
+        "edge-h-00-00-purple-slot",
+        "edge-h-00-00-brown-slot",
+        "edge-h-00-00-exit-transition",
+        "edge-h-00-00-goal",
+        "edge-h-00-00-target-connector",
+        "junction-n-00-01"
+      ],
+      "route_kind": "graph-edge",
+      "waypoints": [
+        [
+          0.844,
+          0.844,
+          0.0
+        ],
+        [
+          1.745025,
+          0.844,
+          0.0
+        ],
+        [
+          1.99015,
+          0.844,
+          0.0
+        ],
+        [
+          2.74255,
+          0.844,
+          0.0
+        ],
+        [
+          6.2458149999999995,
+          0.844,
+          0.0
+        ],
+        [
+          6.998214999999999,
+          0.844,
+          0.0
+        ],
+        [
+          7.055239999999999,
+          0.844,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          0.844,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "edge-h-01-00-central",
+      "region_names": [
+        "junction-n-01-00",
+        "edge-h-01-00-source-connector",
+        "edge-h-01-00-approach",
+        "edge-h-01-00-entry-transition",
+        "edge-h-01-00-purple-slot",
+        "edge-h-01-00-brown-slot",
+        "edge-h-01-00-exit-transition",
+        "edge-h-01-00-goal",
+        "edge-h-01-00-target-connector",
+        "junction-n-01-01"
+      ],
+      "route_kind": "graph-edge",
+      "waypoints": [
+        [
+          0.844,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          1.87966375,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          2.2594274999999997,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          3.0118275,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          5.976537499999999,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          6.728937499999999,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          6.920601249999999,
+          7.956264999999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          7.956264999999999,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "edge-v-00-00-central",
+      "region_names": [
+        "junction-n-00-00",
+        "edge-v-00-00-source-connector",
+        "edge-v-00-00-approach",
+        "edge-v-00-00-entry-transition",
+        "edge-v-00-00-purple-slot",
+        "edge-v-00-00-brown-slot",
+        "edge-v-00-00-exit-transition",
+        "edge-v-00-00-goal",
+        "edge-v-00-00-target-connector",
+        "junction-n-01-00"
+      ],
+      "route_kind": "graph-edge",
+      "waypoints": [
+        [
+          0.844,
+          0.844,
+          0.0
+        ],
+        [
+          0.844,
+          1.698,
+          0.0
+        ],
+        [
+          0.844,
+          1.8961,
+          0.0
+        ],
+        [
+          0.8440000000000001,
+          2.6485,
+          0.0
+        ],
+        [
+          0.8440000000000003,
+          6.339865,
+          0.0
+        ],
+        [
+          0.8440000000000003,
+          7.092264999999999,
+          0.0
+        ],
+        [
+          0.844,
+          7.102264999999999,
+          0.0
+        ],
+        [
+          0.844,
+          7.956264999999999,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "edge-v-00-01-central",
+      "region_names": [
+        "junction-n-00-01",
+        "edge-v-00-01-source-connector",
+        "edge-v-00-01-approach",
+        "edge-v-00-01-entry-transition",
+        "edge-v-00-01-purple-slot",
+        "edge-v-00-01-brown-slot",
+        "edge-v-00-01-exit-transition",
+        "edge-v-00-01-goal",
+        "edge-v-00-01-target-connector",
+        "junction-n-01-01"
+      ],
+      "route_kind": "graph-edge",
+      "waypoints": [
+        [
+          7.956264999999999,
+          0.844,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          1.8326387499999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          2.1653775,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          2.9177774999999997,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          6.070587499999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          6.822987499999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          6.967626249999999,
+          0.0
+        ],
+        [
+          7.956264999999999,
+          7.956264999999999,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "seed": 2234,
+  "spawn_pose": {
+    "position": [
+      0.844,
+      0.844,
+      0.27
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "terrain_type": "aee"
+}

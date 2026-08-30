@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connected AE Entity Networks — Go2</title><style>
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+body { margin: 0; background: #0b1017; color: #e8eef7; }
+header { padding: 28px clamp(18px,4vw,60px); background: #111a25; border-bottom: 1px solid #263548; }
+h1 { margin: 0 0 8px; } header p { margin: 0; color: #aebed1; }
+main { display: grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap: 18px; padding: 24px; }
+.card { overflow: hidden; border: 1px solid #29394d; border-radius: 12px; background: #121c28; box-shadow: 0 8px 24px #0005; }
+.card img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #000; }
+.body { padding: 16px; } h2 { margin: 0; font-size: 1.08rem; }
+.type { color: #83c5ff; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; }
+p { color: #b9c7d7; } a { color: #76c7ff; } details { color: #cdd8e5; }
+pre { white-space: pre-wrap; font-size: .75rem; background: #091019; padding: 10px; border-radius: 8px; max-height: 220px; overflow: auto; }
+.error { border-color: #a33; padding: 18px; }
+</style></head><body><header><h1>Connected AE Entity Networks — Go2</h1><p>6 deterministic morphology-scaled MuJoCo world variations. Click any render for the full PNG.</p></header>
+<main><article class="card">
+<a href="images/grid-2x2-repeat-mud-slope.png"><img loading="lazy" src="images/grid-2x2-repeat-mud-slope.png" alt="2×2 junctions — repeated mud+slope entities"></a>
+<div class="body"><h2>2×2 junctions — repeated mud+slope entities</h2><p class="type">aee</p>
+<p>8.26 × 8.26 m · difficulty 0.55 · seed 2101</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [8.26, 8.26, 3.0], &#x27;junction_size_m&#x27;: 1.48, &#x27;connector_margin_m&#x27;: 0.45, &#x27;pitch_m&#x27;: 6.779999999999999, &#x27;cell_overrides&#x27;: {&#x27;approach_m&#x27;: 0.7, &#x27;transition_length_m&#x27;: 0.35, &#x27;landing_m&#x27;: 0.7, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.35, &#x27;lane_gap_m&#x27;: 0.04, &#x27;purple_length_m&#x27;: 1.3, &#x27;purple_patch_m&#x27;: 0.14, &#x27;brown_run_m&#x27;: 1.0, &#x27;brown_slope_rad&#x27;: 0.20944, &#x27;brown_roughness_amplitude_m&#x27;: 0.025}}</pre></details>
+<p class="links"><a href="worlds/grid-2x2-repeat-mud-slope.json">World JSON</a> · <a href="scenes/grid-2x2-repeat-mud-slope.xml">MuJoCo XML</a> · <a href="images/grid-2x2-repeat-mud-slope.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/grid-2x3-cycle-mixed.png"><img loading="lazy" src="images/grid-2x3-cycle-mixed.png" alt="2×3 junctions — seven different AE edges"></a>
+<div class="body"><h2>2×3 junctions — seven different AE edges</h2><p class="type">aee</p>
+<p>16.36 × 8.92 m · difficulty 0.60 · seed 2201</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [16.360159999999997, 8.920079999999999, 3.0], &#x27;junction_size_m&#x27;: 1.48, &#x27;connector_margin_m&#x27;: 0.4, &#x27;pitch_m&#x27;: 7.440079999999999, &#x27;cell_overrides&#x27;: {&#x27;approach_m&#x27;: 0.65, &#x27;transition_length_m&#x27;: 0.35, &#x27;landing_m&#x27;: 0.65, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.35, &#x27;lane_gap_m&#x27;: 0.04}}</pre></details>
+<p class="links"><a href="worlds/grid-2x3-cycle-mixed.json">World JSON</a> · <a href="scenes/grid-2x3-cycle-mixed.xml">MuJoCo XML</a> · <a href="images/grid-2x3-cycle-mixed.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/grid-3x3-repeat-rough-stairs.png"><img loading="lazy" src="images/grid-3x3-repeat-rough-stairs.png" alt="3×3 junctions — repeated rough+stairs entities"></a>
+<div class="body"><h2>3×3 junctions — repeated rough+stairs entities</h2><p class="type">aee</p>
+<p>13.92 × 13.92 m · difficulty 0.65 · seed 2301</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [13.92, 13.92, 3.0], &#x27;junction_size_m&#x27;: 1.48, &#x27;connector_margin_m&#x27;: 0.4, &#x27;pitch_m&#x27;: 6.22, &#x27;cell_overrides&#x27;: {&#x27;approach_m&#x27;: 0.65, &#x27;transition_length_m&#x27;: 0.35, &#x27;landing_m&#x27;: 0.65, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.35, &#x27;lane_gap_m&#x27;: 0.04, &#x27;purple_length_m&#x27;: 1.3, &#x27;purple_roughness_amplitude_m&#x27;: 0.035, &#x27;brown_step_count&#x27;: 4, &#x27;brown_step_rise_m&#x27;: 0.055, &#x27;brown_step_tread_m&#x27;: 0.16}}</pre></details>
+<p class="links"><a href="worlds/grid-3x3-repeat-rough-stairs.json">World JSON</a> · <a href="scenes/grid-3x3-repeat-rough-stairs.xml">MuJoCo XML</a> · <a href="images/grid-3x3-repeat-rough-stairs.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/grid-3x3-random-mixed.png"><img loading="lazy" src="images/grid-3x3-random-mixed.png" alt="3×3 junctions — random seeded AE network"></a>
+<div class="body"><h2>3×3 junctions — random seeded AE network</h2><p class="type">aee</p>
+<p>16.66 × 16.66 m · difficulty 0.70 · seed 2401</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [16.66112, 16.66112, 3.0], &#x27;junction_size_m&#x27;: 1.48, &#x27;connector_margin_m&#x27;: 0.4, &#x27;pitch_m&#x27;: 7.590560000000001, &#x27;cell_overrides&#x27;: {&#x27;approach_m&#x27;: 0.65, &#x27;transition_length_m&#x27;: 0.35, &#x27;landing_m&#x27;: 0.65, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.35, &#x27;lane_gap_m&#x27;: 0.04}}</pre></details>
+<p class="links"><a href="worlds/grid-3x3-random-mixed.json">World JSON</a> · <a href="scenes/grid-3x3-random-mixed.xml">MuJoCo XML</a> · <a href="images/grid-3x3-random-mixed.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/grid-3x4-repeat-gap-step.png"><img loading="lazy" src="images/grid-3x4-repeat-gap-step.png" alt="3×4 junctions — repeated large-gap+step entities"></a>
+<div class="body"><h2>3×4 junctions — repeated large-gap+step entities</h2><p class="type">aee</p>
+<p>21.80 × 15.02 m · difficulty 0.72 · seed 2501</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [21.7972, 15.024799999999999, 3.0], &#x27;junction_size_m&#x27;: 1.48, &#x27;connector_margin_m&#x27;: 0.42, &#x27;pitch_m&#x27;: 6.772399999999999, &#x27;cell_overrides&#x27;: {&#x27;approach_m&#x27;: 0.65, &#x27;transition_length_m&#x27;: 0.35, &#x27;landing_m&#x27;: 0.65, &#x27;central_width_m&#x27;: 0.7, &#x27;bypass_width_m&#x27;: 0.35, &#x27;lane_gap_m&#x27;: 0.04, &#x27;purple_gap_m&#x27;: 0.25, &#x27;purple_takeoff_m&#x27;: 0.65, &#x27;brown_rise_m&#x27;: 0.2, &#x27;brown_platform_m&#x27;: 0.8}}</pre></details>
+<p class="links"><a href="worlds/grid-3x4-repeat-gap-step.json">World JSON</a> · <a href="scenes/grid-3x4-repeat-gap-step.xml">MuJoCo XML</a> · <a href="images/grid-3x4-repeat-gap-step.png">PNG</a></p></div>
+</article>
+<article class="card">
+<a href="images/grid-4x4-cycle-network.png"><img loading="lazy" src="images/grid-4x4-cycle-network.png" alt="4×4 junctions — 24-edge cyclic mixed network"></a>
+<div class="body"><h2>4×4 junctions — 24-edge cyclic mixed network</h2><p class="type">aee</p>
+<p>23.00 × 23.00 m · difficulty 0.65 · seed 2601</p>
+<details><summary>Resolved parameters</summary><pre>{&#x27;dimensions_m&#x27;: [22.995249999999995, 22.995249999999995, 3.0], &#x27;junction_size_m&#x27;: 1.3599999999999999, &#x27;connector_margin_m&#x27;: 0.38, &#x27;pitch_m&#x27;: 7.2117499999999986, &#x27;cell_overrides&#x27;: {&#x27;approach_m&#x27;: 0.6, &#x27;transition_length_m&#x27;: 0.3, &#x27;landing_m&#x27;: 0.6, &#x27;central_width_m&#x27;: 0.65, &#x27;bypass_width_m&#x27;: 0.32, &#x27;lane_gap_m&#x27;: 0.035}}</pre></details>
+<p class="links"><a href="worlds/grid-4x4-cycle-network.json">World JSON</a> · <a href="scenes/grid-4x4-cycle-network.xml">MuJoCo XML</a> · <a href="images/grid-4x4-cycle-network.png">PNG</a></p></div>
+</article></main></body></html>

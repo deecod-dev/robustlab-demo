@@ -1,0 +1,41 @@
+{
+  "cluster_count": 3,
+  "clusters": [
+    {
+      "classification": "behavioral/progress",
+      "common_factors": [],
+      "confidence": "repeated_descriptive",
+      "count": 1247,
+      "counterfactual_evidence": [],
+      "representative_run": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L1-rs3-g050-f075-a01",
+      "terminal_reasons": {
+        "route_incomplete": 1247
+      }
+    },
+    {
+      "classification": "infrastructure",
+      "common_factors": [],
+      "confidence": "repeated_descriptive",
+      "count": 24,
+      "counterfactual_evidence": [],
+      "representative_run": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L0-flat-a01",
+      "terminal_reasons": {
+        "native_batch_error": 14,
+        "native_batch_result_missing": 1,
+        "physics_material_fidelity_unverified": 9
+      }
+    },
+    {
+      "classification": "success",
+      "common_factors": [],
+      "confidence": "repeated_descriptive",
+      "count": 2641,
+      "counterfactual_evidence": [],
+      "representative_run": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L0-flat-a02",
+      "terminal_reasons": {
+        "goal": 2641
+      }
+    }
+  ],
+  "schema_version": "1.0"
+}

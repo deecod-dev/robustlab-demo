@@ -1,0 +1,343 @@
+{
+  "checkpoints": [
+    [
+      0.9404999999999999,
+      0.0,
+      0.0
+    ],
+    [
+      2.4092149999999997,
+      0.0,
+      0.0
+    ]
+  ],
+  "clips": [
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    }
+  ],
+  "dimensions_m": [
+    3.1616149999999994,
+    1.0,
+    2.0
+  ],
+  "generator_version": "1.1",
+  "geometry": [
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.47024999999999995,
+          0.0,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "takeoff-platform",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.1905,
+          0.0,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "takeoff",
+      "shape": "box",
+      "size": [
+        0.5,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "landing-platform",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.033015,
+          0.0,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "landing",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "landing",
+      "parameters": {},
+      "pose": {
+        "position": [
+          2.7854149999999995,
+          0.0,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.1
+      ]
+    }
+  ],
+  "goal_pose": {
+    "position": [
+      2.9735149999999995,
+      0.0,
+      0.27
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "materials": {
+    "challenge": {
+      "color": "#873e13",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.6,
+      "name": "challenge",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "compliant": {
+      "color": "#4b5d3a",
+      "compliance": 0.02,
+      "damping": 4.0,
+      "dynamic_friction": 0.5,
+      "name": "compliant",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.6
+    },
+    "low_friction": {
+      "color": "#fff200",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.13999999999999999,
+      "name": "low_friction",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.175
+    },
+    "nominal": {
+      "color": "#236b8e",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.8,
+      "name": "nominal",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.9
+    },
+    "purple": {
+      "color": "#7837aa",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.65,
+      "name": "purple",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "rough_low": {
+      "color": "#ffe600",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.13999999999999999,
+      "name": "rough_low",
+      "restitution": 0.0,
+      "roughness": 0.625,
+      "static_friction": 0.175
+    }
+  },
+  "metadata": {
+    "difficulty": 0.25,
+    "friction_policy": "explicit_challenge_only",
+    "overrides": {},
+    "source": "Robustness xTerra Plaksha.pdf"
+  },
+  "name": "RS9-d0.250-s1742",
+  "normalized_parameters": {
+    "difficulty": 0.25,
+    "gap_body_lengths": 0.575
+  },
+  "regions": [
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        0.9404999999999999,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.0,
+        -0.5,
+        -0.5
+      ],
+      "name": "approach"
+    },
+    {
+      "kind": "large_gap",
+      "mandatory": true,
+      "maximum": [
+        1.656815,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        1.4405,
+        -0.5,
+        -3.0
+      ],
+      "name": "challenge"
+    },
+    {
+      "kind": "takeoff",
+      "mandatory": false,
+      "maximum": [
+        1.4405,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.9404999999999999,
+        -0.5,
+        -0.5
+      ],
+      "name": "takeoff"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        3.1616149999999994,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        2.4092149999999997,
+        -0.5,
+        -0.5
+      ],
+      "name": "goal"
+    }
+  ],
+  "resolved_parameters": {
+    "explicit_challenge_friction": {
+      "dynamic": 0.6,
+      "materials": [
+        "challenge"
+      ],
+      "static": 0.75
+    },
+    "gap_m": 0.21631499999999998,
+    "takeoff_m": 0.5
+  },
+  "robot_profile_sha256": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+  "routes": [
+    {
+      "name": "central",
+      "region_names": [
+        "approach",
+        "challenge",
+        "takeoff",
+        "goal"
+      ],
+      "route_kind": "central",
+      "waypoints": [
+        [
+          0.22571999999999998,
+          0.0,
+          0.0
+        ],
+        [
+          0.9404999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          2.4092149999999997,
+          0.0,
+          0.0
+        ],
+        [
+          3.1616149999999994,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "seed": 1742,
+  "spawn_pose": {
+    "position": [
+      0.22571999999999998,
+      0.0,
+      0.27
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "terrain_type": "rs9"
+}

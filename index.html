@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RobustLab portable demo</title>
+  <style>
+    :root{color-scheme:light;--navy:#102a43;--blue:#2563eb;--muted:#52677d;--bg:#eef3f7}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font-family:Inter,system-ui,sans-serif}
+    main{max-width:1240px;margin:auto;padding:28px}.hero{background:var(--navy);color:#fff;border-radius:16px;padding:26px}
+    .hero p{color:#d9e2ec;margin-bottom:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px}
+    article{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px #102a4315;display:flex;flex-direction:column}
+    article img,.placeholder{width:100%;height:190px;object-fit:cover;background:#dce7f1}.placeholder{display:grid;place-items:center;font-size:42px;font-weight:800;color:#6c5ce7}
+    .content{padding:16px;display:flex;flex-direction:column;flex:1}h2{font-size:19px;margin:0 0 8px}.content p{color:var(--muted);line-height:1.45;flex:1}
+    a.open{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:9px;text-align:center}
+    .order{font-size:13px;color:var(--blue);font-weight:800;letter-spacing:.05em}.note{margin-top:22px;color:var(--muted)}
+  </style>
+</head>
+<body><main>
+  <section class="hero">
+    <h1>RobustLab portable demo</h1>
+    <p>All HTML pages, images, world files, and linked simulator artifacts are stored inside this folder. Open the demonstrations in the numbered order below.</p>
+  </section>
+  <section class="grid">
+    <article><img src="pages/rs_parameter_diagrams/contact-sheet.png" alt="RS parameter diagrams"><div class="content"><span class="order">01</span><h2>RS parameter diagrams</h2><p>The eleven terrain families and their adjustable physical properties.</p><a class="open" href="pages/rs_parameter_diagrams/index.html">Open page</a></div></article>
+    <article><img src="pages/world_variation_gallery/images/aee-long-mixed.png" alt="World variation gallery"><div class="content"><span class="order">02</span><h2>World variation gallery</h2><p>Individual terrains, two-terrain cells, and a long mixed course.</p><a class="open" href="pages/world_variation_gallery/index.html">Open page</a></div></article>
+    <article><img src="pages/curvature_camber_gallery/images/rs7-left-curve-left-low.png" alt="Curvature and camber"><div class="content"><span class="order">03</span><h2>Curvature and camber</h2><p>Left and right curves with sideways tilt for every terrain family.</p><a class="open" href="pages/curvature_camber_gallery/index.html">Open page</a></div></article>
+    <article><img src="pages/connected_entity_gallery/images/grid-4x4-cycle-network.png" alt="Connected entity network"><div class="content"><span class="order">04</span><h2>Connected-entity gallery</h2><p>Terrain cells connected into traversable networks of increasing size.</p><a class="open" href="pages/connected_entity_gallery/index.html">Open page</a></div></article>
+    <article><img src="tiered/smoke/previews/contact-sheet-l1.png" alt="Smoke benchmark previews"><div class="content"><span class="order">05</span><h2>Smoke preview catalogue</h2><p>The smallest complete generation and artifact check.</p><a class="open" href="tiered/smoke/previews/index.html">Open page</a></div></article>
+    <article><img src="tiered/quick/previews/contact-sheet-l2.png" alt="Quick benchmark previews"><div class="content"><span class="order">06</span><h2>Quick preview catalogue</h2><p>A broader set of individual terrains, pairs, and connected worlds.</p><a class="open" href="tiered/quick/previews/index.html">Open page</a></div></article>
+    <article><img src="tiered/standard/previews/contact-sheet-l3.png" alt="Standard benchmark previews"><div class="content"><span class="order">07</span><h2>Standard L0–L7 catalogue</h2><p>The complete level-separated world catalogue.</p><a class="open" href="tiered/standard/previews/index.html">Open page</a></div></article>
+    <article><img src="results/baseline_collision_mesh/dashboard/world_previews/L3-chain-M-g025-b000.png" alt="Completed benchmark result"><div class="content"><span class="order">08</span><h2>Completed benchmark results</h2><p>The actual 3,912-attempt policy run: plain-language outcome, L0–L7 progression, world previews, searchable conditions, and links to result files and runner logs.</p><a class="open" href="results/baseline_collision_mesh/index.html">Open results</a></div></article>
+    <article><div class="placeholder">DATA</div><div class="content"><span class="order">09</span><h2>Reference execution dashboard</h2><p>A small reference page for backend status and cross-simulator comparison checks; it is not the completed policy run.</p><a class="open" href="pages/reference-dashboard.html">Open page</a></div></article>
+  </section>
+  <p class="note">This bundle uses relative links only. It can be opened directly from disk or served by any ordinary static web server.</p>
+</main></body>
+</html>

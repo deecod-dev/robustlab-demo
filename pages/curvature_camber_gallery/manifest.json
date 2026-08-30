@@ -1,0 +1,1372 @@
+{
+  "config": "/home/abdul/world models/benchmarking_automation/configs/galleries/go2_curvature_camber.yaml",
+  "contact_sheet": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/contact-sheet.png",
+  "failed_count": 0,
+  "rendered_count": 22,
+  "robot_asset": "/home/abdul/world models/benchmarking_automation/assets/cache/mujoco_menagerie/unitree_go2/go2.xml",
+  "robot_profile": "/home/abdul/world models/benchmarking_automation/assets/cache/go2_mjcf_profile.json",
+  "title": "Universal Camber and Curvature \u2014 RS1\u2013RS11",
+  "variation_count": 22,
+  "variations": [
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.9534285037333894,
+        2.3086961546276066,
+        2.0
+      ],
+      "image": "images/rs1-left-curve-left-low.png",
+      "name": "rs1-left-curve-left-low",
+      "parameters": {
+        "friction": 0.08960000000000001,
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.752365841514138,
+          "curve_segments": 28,
+          "resolved_geometry_count": 29,
+          "source_geometry_count": 3
+        },
+        "length_m": 1.42956
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.318318075798284,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.2625217629386183,
+            0.7705894851440869,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 85,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs1-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs1-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs1",
+      "title": "RS1 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs1-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.9534285037333894,
+        2.3086961546276066,
+        2.0
+      ],
+      "image": "images/rs1-right-curve-right-low.png",
+      "name": "rs1-right-curve-right-low",
+      "parameters": {
+        "friction": 0.08960000000000001,
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.752365841514138,
+          "curve_segments": 28,
+          "resolved_geometry_count": 29,
+          "source_geometry_count": 3
+        },
+        "length_m": 1.42956
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.318318075798284,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.2625217629386183,
+            -0.7705894851440869,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 85,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs1-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs1-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs1",
+      "title": "RS1 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs1-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.103915998411847,
+        2.4040293610502395,
+        2.0
+      ],
+      "image": "images/rs2-left-curve-left-low.png",
+      "name": "rs2-left-curve-left-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.918171012689689,
+          "curve_segments": 28,
+          "resolved_geometry_count": 53,
+          "source_geometry_count": 27
+        },
+        "length_m": 1.6176599999999999,
+        "roughness_amplitude_m": 0.037399999999999996
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.480878656452126,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.3376700320426913,
+            0.8184974878848063,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 109,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs2-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs2-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs2",
+      "title": "RS2 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs2-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.103915998411847,
+        2.4040293610502395,
+        2.0
+      ],
+      "image": "images/rs2-right-curve-right-low.png",
+      "name": "rs2-right-curve-right-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.918171012689689,
+          "curve_segments": 28,
+          "resolved_geometry_count": 53,
+          "source_geometry_count": 27
+        },
+        "length_m": 1.6176599999999999,
+        "roughness_amplitude_m": 0.037399999999999996
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.480878656452126,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.3376700320426913,
+            -0.8184974878848063,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 109,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs2-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs2-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs2",
+      "title": "RS2 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs2-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.7431629446541934,
+        2.1742645762213373,
+        2.0
+      ],
+      "image": "images/rs3-left-curve-left-low.png",
+      "name": "rs3-left-curve-left-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.520238601868368,
+          "curve_segments": 28,
+          "resolved_geometry_count": 31,
+          "source_geometry_count": 3
+        },
+        "rise_m": 0.48068119720426,
+        "run_m": 1.16622,
+        "slope_rad": 0.3909537524467298
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.100858648715422,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.155432034191825,
+            0.7065736024579377,
+            0.189584467779135
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs3-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs3-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs3",
+      "title": "RS3 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs3-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.7431629446541934,
+        2.1742645762213373,
+        2.0
+      ],
+      "image": "images/rs3-right-curve-right-low.png",
+      "name": "rs3-right-curve-right-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.520238601868368,
+          "curve_segments": 28,
+          "resolved_geometry_count": 31,
+          "source_geometry_count": 3
+        },
+        "rise_m": 0.48068119720426,
+        "run_m": 1.16622,
+        "slope_rad": 0.3909537524467298
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.100858648715422,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.155432034191825,
+            -0.7065736024579377,
+            0.189584467779135
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs3-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs3-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs3",
+      "title": "RS3 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs3-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.7431629446541934,
+        2.1742645762213373,
+        2.0
+      ],
+      "image": "images/rs4-left-curve-left-low.png",
+      "name": "rs4-left-curve-left-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.520238601868368,
+          "curve_segments": 28,
+          "resolved_geometry_count": 44,
+          "source_geometry_count": 16
+        },
+        "rise_m": 0.48068119720426,
+        "roughness_amplitude_m": 0.013199999999999998,
+        "run_m": 1.16622,
+        "slope_rad": 0.3909537524467298
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.100858648715422,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.155432034191825,
+            0.7065736024579377,
+            0.189584467779135
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 100,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs4-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs4-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs4",
+      "title": "RS4 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs4-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.7431629446541934,
+        2.1742645762213373,
+        2.0
+      ],
+      "image": "images/rs4-right-curve-right-low.png",
+      "name": "rs4-right-curve-right-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.520238601868368,
+          "curve_segments": 28,
+          "resolved_geometry_count": 44,
+          "source_geometry_count": 16
+        },
+        "rise_m": 0.48068119720426,
+        "roughness_amplitude_m": 0.013199999999999998,
+        "run_m": 1.16622,
+        "slope_rad": 0.3909537524467298
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.100858648715422,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.155432034191825,
+            -0.7065736024579377,
+            0.189584467779135
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 100,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs4-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs4-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs4",
+      "title": "RS4 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs4-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.3370850696521916,
+        1.9163992199499003,
+        2.0
+      ],
+      "image": "images/rs5-left-curve-left-low.png",
+      "name": "rs5-left-curve-left-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.0725646396943813,
+          "curve_segments": 28,
+          "resolved_geometry_count": 31,
+          "source_geometry_count": 7
+        },
+        "step_count": 5,
+        "step_rise_m": 0.0729,
+        "step_tread_m": 0.13166999999999998,
+        "total_rise_m": 0.36450000000000005
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 3.6695988335474743,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            0.9510664403861655,
+            0.5796642369403295,
+            0.13225
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs5-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs5-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs5",
+      "title": "RS5 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs5-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.3370850696521916,
+        1.9163992199499003,
+        2.0
+      ],
+      "image": "images/rs5-right-curve-right-low.png",
+      "name": "rs5-right-curve-right-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.0725646396943813,
+          "curve_segments": 28,
+          "resolved_geometry_count": 31,
+          "source_geometry_count": 7
+        },
+        "step_count": 5,
+        "step_rise_m": 0.0729,
+        "step_tread_m": 0.13166999999999998,
+        "total_rise_m": 0.36450000000000005
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 3.6695988335474743,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            0.9510664403861655,
+            -0.5796642369403295,
+            0.13225
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs5-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs5-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs5",
+      "title": "RS5 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs5-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0738205387973117,
+        2.3848757959971207,
+        2.0
+      ],
+      "image": "images/rs6-left-curve-left-low.png",
+      "name": "rs6-left-curve-left-low",
+      "parameters": {
+        "amplitude_m": 0.07020000000000001,
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.8850099784545784,
+          "curve_segments": 28,
+          "resolved_geometry_count": 34,
+          "source_geometry_count": 20
+        },
+        "length_m": 1.58004,
+        "segments": 18
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.4485357473495455,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.322640976992643,
+            0.8088660000453515,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 90,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs6-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs6-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs6",
+      "title": "RS6 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs6-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0738205387973117,
+        2.3848757959971207,
+        2.0
+      ],
+      "image": "images/rs6-right-curve-right-low.png",
+      "name": "rs6-right-curve-right-low",
+      "parameters": {
+        "amplitude_m": 0.07020000000000001,
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.8850099784545784,
+          "curve_segments": 28,
+          "resolved_geometry_count": 34,
+          "source_geometry_count": 20
+        },
+        "length_m": 1.58004,
+        "segments": 18
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.4485357473495455,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.322640976992643,
+            -0.8088660000453515,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 90,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs6-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs6-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs6",
+      "title": "RS6 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs6-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0738205387973117,
+        2.3848757959971207,
+        2.0
+      ],
+      "image": "images/rs7-left-curve-left-low.png",
+      "name": "rs7-left-curve-left-low",
+      "parameters": {
+        "amplitude_m": 0.07020000000000001,
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.8850099784545784,
+          "curve_segments": 28,
+          "resolved_geometry_count": 34,
+          "source_geometry_count": 20
+        },
+        "length_m": 1.58004,
+        "segments": 18
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.4485357473495455,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.322640976992643,
+            0.8088660000453515,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 90,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs7-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs7-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs7",
+      "title": "RS7 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs7-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0738205387973117,
+        2.3848757959971207,
+        2.0
+      ],
+      "image": "images/rs7-right-curve-right-low.png",
+      "name": "rs7-right-curve-right-low",
+      "parameters": {
+        "amplitude_m": 0.07020000000000001,
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.8850099784545784,
+          "curve_segments": 28,
+          "resolved_geometry_count": 34,
+          "source_geometry_count": 20
+        },
+        "length_m": 1.58004,
+        "segments": 18
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.4485357473495455,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.322640976992643,
+            -0.8088660000453515,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 90,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs7-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs7-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs7",
+      "title": "RS7 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs7-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.8181520074851285,
+        2.2217755313214944,
+        2.0
+      ],
+      "image": "images/rs8-left-curve-left-low.png",
+      "name": "rs8-left-curve-left-low",
+      "parameters": {
+        "gap_count": 6,
+        "gap_m": 0.07832,
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.6028503011909225,
+          "curve_segments": 28,
+          "resolved_geometry_count": 31,
+          "source_geometry_count": 9
+        },
+        "platform_m": 0.11285999999999999
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.181790096733858,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.1928737305064065,
+            0.7304626832291339,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs8-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs8-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs8",
+      "title": "RS8 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs8-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.8181520074851285,
+        2.2217755313214944,
+        2.0
+      ],
+      "image": "images/rs8-right-curve-right-low.png",
+      "name": "rs8-right-curve-right-low",
+      "parameters": {
+        "gap_count": 6,
+        "gap_m": 0.07832,
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.6028503011909225,
+          "curve_segments": 28,
+          "resolved_geometry_count": 31,
+          "source_geometry_count": 9
+        },
+        "platform_m": 0.11285999999999999
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.181790096733858,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.1928737305064065,
+            -0.7304626832291339,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs8-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs8-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs8",
+      "title": "RS8 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs8-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0795629105416005,
+        2.3885105360416836,
+        2.0
+      ],
+      "image": "images/rs9-left-curve-left-low.png",
+      "name": "rs9-left-curve-left-low",
+      "parameters": {
+        "gap_m": 0.334818,
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.891337195459885,
+          "curve_segments": 28,
+          "resolved_geometry_count": 28,
+          "source_geometry_count": 4
+        },
+        "takeoff_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.454747172760822,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.3255086797340232,
+            0.810691854554291,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 84,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs9-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs9-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs9",
+      "title": "RS9 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs9-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0795629105416005,
+        2.3885105360416836,
+        2.0
+      ],
+      "image": "images/rs9-right-curve-right-low.png",
+      "name": "rs9-right-curve-right-low",
+      "parameters": {
+        "gap_m": 0.334818,
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.891337195459885,
+          "curve_segments": 28,
+          "resolved_geometry_count": 28,
+          "source_geometry_count": 4
+        },
+        "takeoff_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.454747172760822,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.3255086797340232,
+            -0.810691854554291,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 84,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs9-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs9-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs9",
+      "title": "RS9 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs9-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.4123764724496204,
+        1.963969564350754,
+        2.0
+      ],
+      "image": "images/rs10-left-curve-left-low.png",
+      "name": "rs10-left-curve-left-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.1554672252821567,
+          "curve_segments": 28,
+          "resolved_geometry_count": 29,
+          "source_geometry_count": 3
+        },
+        "platform_m": 0.7524,
+        "rise_m": 0.23220000000000002
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 3.7508689214982707,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            0.9886411366763121,
+            0.6036206642293594,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 85,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs10-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs10-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs10",
+      "title": "RS10 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs10-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        2.4123764724496204,
+        1.963969564350754,
+        2.0
+      ],
+      "image": "images/rs10-right-curve-right-low.png",
+      "name": "rs10-right-curve-right-low",
+      "parameters": {
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.1554672252821567,
+          "curve_segments": 28,
+          "resolved_geometry_count": 29,
+          "source_geometry_count": 3
+        },
+        "platform_m": 0.7524,
+        "rise_m": 0.23220000000000002
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 3.7508689214982707,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            0.9886411366763121,
+            -0.6036206642293594,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 85,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs10-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs10-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs10",
+      "title": "RS10 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs10-right-curve-right-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0738205387973117,
+        2.3848757959971207,
+        2.0
+      ],
+      "image": "images/rs11-left-curve-left-low.png",
+      "name": "rs11-left-curve-left-low",
+      "parameters": {
+        "capability_tier": "rigid_viscous",
+        "geometry_modifier": {
+          "camber_deg": -12.0,
+          "camber_direction": "left side low / right side high",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": 65.0,
+          "curve_direction": "left / anticlockwise",
+          "curve_radius_m": 2.8850099784545784,
+          "curve_segments": 28,
+          "resolved_geometry_count": 39,
+          "source_geometry_count": 14
+        },
+        "length_m": 1.58004,
+        "patch_m": 0.088
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 140.0,
+          "distance_m": 4.4485357473495455,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.322640976992643,
+            0.8088660000453515,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 95,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs11-left-curve-left-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs11-left-curve-left-low.xml",
+      "seed": 3101,
+      "status": "rendered",
+      "terrain": "rs11",
+      "title": "RS11 \u2014 anticlockwise curve, left side low",
+      "world": "worlds/rs11-left-curve-left-low.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        3.0738205387973117,
+        2.3848757959971207,
+        2.0
+      ],
+      "image": "images/rs11-right-curve-right-low.png",
+      "name": "rs11-right-curve-right-low",
+      "parameters": {
+        "capability_tier": "rigid_viscous",
+        "geometry_modifier": {
+          "camber_deg": 12.0,
+          "camber_direction": "left side high / right side low",
+          "collision_geometry_transformed": true,
+          "curve_angle_deg": -65.0,
+          "curve_direction": "right / clockwise",
+          "curve_radius_m": 2.8850099784545784,
+          "curve_segments": 28,
+          "resolved_geometry_count": 36,
+          "source_geometry_count": 14
+        },
+        "length_m": 1.58004,
+        "patch_m": 0.088
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 220.0,
+          "distance_m": 4.4485357473495455,
+          "elevation_deg": -42.0,
+          "lookat_m": [
+            1.322640976992643,
+            -0.8088660000453515,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 92,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/curvature_camber_gallery/images/rs11-right-curve-right-low.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs11-right-curve-right-low.xml",
+      "seed": 3102,
+      "status": "rendered",
+      "terrain": "rs11",
+      "title": "RS11 \u2014 clockwise curve, right side low",
+      "world": "worlds/rs11-right-curve-right-low.json"
+    }
+  ]
+}

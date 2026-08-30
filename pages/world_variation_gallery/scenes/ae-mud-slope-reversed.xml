@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="go2">
+  <compiler angle="radian" meshdir="/home/abdul/world models/benchmarking_automation/assets/cache/mujoco_menagerie/unitree_go2/assets" autolimits="true" />
+
+  <option cone="elliptic" impratio="100" timestep="0.002" />
+
+  <default>
+    <default class="go2">
+      <geom friction="0.6" margin="0.001" condim="1" />
+      <joint axis="0 1 0" damping="2" armature="0.01" frictionloss="0.2" />
+      <motor ctrlrange="-23.7 23.7" />
+      <default class="abduction">
+        <joint axis="1 0 0" range="-1.0472 1.0472" />
+      </default>
+      <default class="hip">
+        <default class="front_hip">
+          <joint range="-1.5708 3.4907" />
+        </default>
+        <default class="back_hip">
+          <joint range="-0.5236 4.5379" />
+        </default>
+      </default>
+      <default class="knee">
+        <joint range="-2.7227 -0.83776" />
+        <motor ctrlrange="-45.43 45.43" />
+      </default>
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" />
+        <default class="foot">
+          <geom size="0.022" pos="-0.002 0 -0.213" priority="1" solimp="0.015 1 0.022" condim="6" friction="0.8 0.02 0.01" />
+        </default>
+      </default>
+    </default>
+  </default>
+
+  <asset>
+    <material name="metal" rgba=".9 .95 .95 1" />
+    <material name="black" rgba="0 0 0 1" />
+    <material name="white" rgba="1 1 1 1" />
+    <material name="gray" rgba="0.671705 0.692426 0.774270 1" />
+
+    <mesh file="base_0.obj" />
+    <mesh file="base_1.obj" />
+    <mesh file="base_2.obj" />
+    <mesh file="base_3.obj" />
+    <mesh file="base_4.obj" />
+    <mesh file="hip_0.obj" />
+    <mesh file="hip_1.obj" />
+    <mesh file="thigh_0.obj" />
+    <mesh file="thigh_1.obj" />
+    <mesh file="thigh_mirror_0.obj" />
+    <mesh file="thigh_mirror_1.obj" />
+    <mesh file="calf_0.obj" />
+    <mesh file="calf_1.obj" />
+    <mesh file="calf_mirror_0.obj" />
+    <mesh file="calf_mirror_1.obj" />
+    <mesh file="foot.obj" />
+  </asset>
+
+  <worldbody>
+    <body name="base" pos="6.36718 0 0.27" childclass="go2">
+      <inertial pos="0.021112 0 -0.005366" quat="-0.000543471 0.713435 -0.00173769 0.700719" mass="6.921" diaginertia="0.107027 0.0980771 0.0244531" />
+      <freejoint />
+      <geom mesh="base_0" material="black" class="visual" />
+      <geom mesh="base_1" material="black" class="visual" />
+      <geom mesh="base_2" material="black" class="visual" />
+      <geom mesh="base_3" material="white" class="visual" />
+      <geom mesh="base_4" material="gray" class="visual" />
+      <geom size="0.1881 0.04675 0.057" type="box" class="collision" />
+      <geom size="0.05 0.045" pos="0.285 0 0.01" type="cylinder" class="collision" />
+      <geom size="0.047" pos="0.293 0 -0.06" class="collision" />
+      <site name="imu" pos="-0.02557 0 0.04232" />
+      <body name="FL_hip" pos="0.1934 0.0465 0">
+        <inertial pos="-0.0054 0.00194 -0.000105" quat="0.497014 0.499245 0.505462 0.498237" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="FL_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" />
+        <geom mesh="hip_1" material="gray" class="visual" />
+        <geom size="0.046 0.02" pos="0 0.08 0" quat="1 1 0 0" type="cylinder" class="collision" />
+        <body name="FL_thigh" pos="0 0.0955 0">
+          <inertial pos="-0.00374 -0.0223 -0.0327" quat="0.829533 0.0847635 -0.0200632 0.551623" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="FL_thigh_joint" class="front_hip" />
+          <geom mesh="thigh_0" material="metal" class="visual" />
+          <geom mesh="thigh_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="FL_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 -0.000622121 -0.141417" quat="0.710672 0.00154099 -0.00450087 0.703508" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="FL_calf_joint" class="knee" />
+            <geom mesh="calf_0" material="gray" class="visual" />
+            <geom mesh="calf_1" material="black" class="visual" />
+            <geom size="0.012 0.06" pos="0.008 0 -0.06" quat="0.994493 0 -0.104807 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="FL" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="FR_hip" pos="0.1934 -0.0465 0">
+        <inertial pos="-0.0054 -0.00194 -0.000105" quat="0.498237 0.505462 0.499245 0.497014" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="FR_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" quat="4.63268e-05 1 0 0" />
+        <geom mesh="hip_1" material="gray" class="visual" quat="4.63268e-05 1 0 0" />
+        <geom size="0.046 0.02" pos="0 -0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+        <body name="FR_thigh" pos="0 -0.0955 0">
+          <inertial pos="-0.00374 0.0223 -0.0327" quat="0.551623 -0.0200632 0.0847635 0.829533" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="FR_thigh_joint" class="front_hip" />
+          <geom mesh="thigh_mirror_0" material="metal" class="visual" />
+          <geom mesh="thigh_mirror_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="FR_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 0.000622121 -0.141417" quat="0.703508 -0.00450087 0.00154099 0.710672" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="FR_calf_joint" class="knee" />
+            <geom mesh="calf_mirror_0" material="gray" class="visual" />
+            <geom mesh="calf_mirror_1" material="black" class="visual" />
+            <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="FR" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip" pos="-0.1934 0.0465 0">
+        <inertial pos="0.0054 0.00194 -0.000105" quat="0.505462 0.498237 0.497014 0.499245" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="RL_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" quat="4.63268e-05 0 1 0" />
+        <geom mesh="hip_1" material="gray" class="visual" quat="4.63268e-05 0 1 0" />
+        <geom size="0.046 0.02" pos="0 0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+        <body name="RL_thigh" pos="0 0.0955 0">
+          <inertial pos="-0.00374 -0.0223 -0.0327" quat="0.829533 0.0847635 -0.0200632 0.551623" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="RL_thigh_joint" class="back_hip" />
+          <geom mesh="thigh_0" material="metal" class="visual" />
+          <geom mesh="thigh_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="RL_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 -0.000622121 -0.141417" quat="0.710672 0.00154099 -0.00450087 0.703508" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="RL_calf_joint" class="knee" />
+            <geom mesh="calf_0" material="gray" class="visual" />
+            <geom mesh="calf_1" material="black" class="visual" />
+            <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="RL" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip" pos="-0.1934 -0.0465 0">
+        <inertial pos="0.0054 -0.00194 -0.000105" quat="0.499245 0.497014 0.498237 0.505462" mass="0.678" diaginertia="0.00088403 0.000596003 0.000479967" />
+        <joint name="RR_hip_joint" class="abduction" />
+        <geom mesh="hip_0" material="metal" class="visual" quat="2.14617e-09 4.63268e-05 4.63268e-05 -1" />
+        <geom mesh="hip_1" material="gray" class="visual" quat="2.14617e-09 4.63268e-05 4.63268e-05 -1" />
+        <geom size="0.046 0.02" pos="0 -0.08 0" quat="0.707107 0.707107 0 0" type="cylinder" class="collision" />
+        <body name="RR_thigh" pos="0 -0.0955 0">
+          <inertial pos="-0.00374 0.0223 -0.0327" quat="0.551623 -0.0200632 0.0847635 0.829533" mass="1.152" diaginertia="0.00594973 0.00584149 0.000878787" />
+          <joint name="RR_thigh_joint" class="back_hip" />
+          <geom mesh="thigh_mirror_0" material="metal" class="visual" />
+          <geom mesh="thigh_mirror_1" material="gray" class="visual" />
+          <geom size="0.1065 0.01225 0.017" pos="0 0 -0.1065" quat="0.707107 0 0.707107 0" type="box" class="collision" />
+          <body name="RR_calf" pos="0 0 -0.213">
+            <inertial pos="0.00629595 0.000622121 -0.141417" quat="0.703508 -0.00450087 0.00154099 0.710672" mass="0.241352" diaginertia="0.0014901 0.00146356 5.31397e-05" />
+            <joint name="RR_calf_joint" class="knee" />
+            <geom mesh="calf_mirror_0" material="gray" class="visual" />
+            <geom mesh="calf_mirror_1" material="black" class="visual" />
+            <geom size="0.013 0.06" pos="0.01 0 -0.06" quat="0.995004 0 -0.0998334 0" type="cylinder" class="collision" />
+            <geom size="0.011 0.0325" pos="0.02 0 -0.148" quat="0.999688 0 0.0249974 0" type="cylinder" class="collision" />
+            <geom pos="0 0 -0.213" mesh="foot" class="visual" material="black" />
+            <geom name="RR" class="foot" />
+          </body>
+        </body>
+      </body>
+    </body>
+  <geom name="terrain_approach" type="box" pos="6.12265 0 -0.05" euler="0 0 3.14159265" size="0.47025 0.844 0.05" friction="0.8 0.008 0.0008" rgba="0.137255 0.419608 0.556863 1" contype="1" conaffinity="1" /><geom name="terrain_entry-platform-0" type="box" pos="5.6199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_entry-platform-1" type="box" pos="5.5199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_entry-platform-2" type="box" pos="5.4199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_entry-platform-3" type="box" pos="5.3199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_entry-platform-4" type="box" pos="5.2199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_purple-marsh-patch-000" type="box" pos="5.09441533 -0.108604376 -0.0397" euler="0 0 3.14159265" size="0.0579846731 0.460661919 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-001" type="box" pos="4.9751599 -0.0576231585 -0.0397" euler="0 0 3.14159265" size="0.0612707501 0.394182941 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-002" type="box" pos="4.8402883 0.102512286 -0.0397" euler="0 0 3.14159265" size="0.073600857 0.373141087 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-003" type="box" pos="4.69492175 0.140084651 -0.0397" euler="0 0 3.14159265" size="0.0717656868 0.433435445 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-004" type="box" pos="4.55582074 -0.139981376 -0.0397" euler="0 0 3.14159265" size="0.0673353216 0.359249713 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-005" type="box" pos="4.4079694 0.0716325668 -0.0397" euler="0 0 3.14159265" size="0.0805160222 0.430723045 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-006" type="box" pos="4.2437003 0.0451893239 -0.0397" euler="0 0 3.14159265" size="0.0837530821 0.352905833 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-007" type="box" pos="4.08198639 0.00460224292 -0.0397" euler="0 0 3.14159265" size="0.0779608231 0.431558355 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-008" type="box" pos="3.91726664 0.0408546695 -0.0397" euler="0 0 3.14159265" size="0.0867589325 0.378695056 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-009" type="box" pos="3.75502815 -0.014335691 -0.0397" euler="0 0 3.14159265" size="0.0754795498 0.447834634 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-010" type="box" pos="3.60846152 -0.146638361 -0.0397" euler="0 0 3.14159265" size="0.0710870837 0.366169453 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-011" type="box" pos="3.46174242 0.102810026 -0.0397" euler="0 0 3.14159265" size="0.0756320185 0.461789927 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-012" type="box" pos="3.32287583 -0.0218592631 -0.0397" euler="0 0 3.14159265" size="0.0632345729 0.382453759 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-013" type="box" pos="3.19533537 -0.0171821383 -0.0397" euler="0 0 3.14159265" size="0.0643058835 0.391119926 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-014" type="box" pos="3.08164093 -0.0660523874 -0.0397" euler="0 0 3.14159265" size="0.0493885525 0.487365992 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_purple-marsh-patch-015" type="box" pos="2.99232619 0.129350192 -0.0397" euler="0 0 3.14159265" size="0.0399261908 0.461785211 0.0297" friction="0.5 0.005 0.0005" rgba="0.470588 0.215686 0.666667 1" contype="1" conaffinity="1" solref="0.038 7.6" /><geom name="terrain_brown-slope" type="box" pos="2.1024 0 0.183733872" euler="0 -0.279253 3.14159265" size="0.884254602 0.5 0.06" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-000" type="box" pos="2.90766316 -0.0513713767 0.034198504" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0213704055" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-001" type="box" pos="2.81818947 -0.215205679 0.0574313894" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0189470939" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-002" type="box" pos="2.72871579 -0.0279357626 0.0811248505" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0169843579" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-003" type="box" pos="2.63924211 -0.107129612 0.108508456" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0187117665" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-004" type="box" pos="2.54976842 -0.0387538523 0.137716018" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0222631313" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-005" type="box" pos="2.46029474 -0.0307074898 0.149282451" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.00817336729" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-006" type="box" pos="2.37082105 0.195106496 0.188241321" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.02147604" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-007" type="box" pos="2.28134737 -0.0639684489 0.210850843" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0184293647" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-008" type="box" pos="2.19187368 -0.15742815 0.235600382" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0175227072" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-009" type="box" pos="2.1024 0.0299535367 0.251671821" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.00793794907" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-010" type="box" pos="2.01292632 0.2862898 0.277559704" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.00816963451" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-011" type="box" pos="1.92345263 0.188674438 0.317528425" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0224821588" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-012" type="box" pos="1.83397895 -0.135154421 0.339243029" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0185405656" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-013" type="box" pos="1.74450526 0.00442284177 0.355723369" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.00936470837" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-014" type="box" pos="1.65503158 -0.16012452 0.389826529" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0178116715" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-015" type="box" pos="1.56555789 0.170653069 0.40583651" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.00816545592" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-016" type="box" pos="1.47608421 -0.271253756 0.431472244" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.00814499237" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-017" type="box" pos="1.38661053 0.116417007 0.460765365" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0117819167" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_brown-slope-roughness-018" type="box" pos="1.29713684 -0.153227677 0.485558708" euler="0 -0.279253 3.14159265" size="0.0223684211 0.15 0.0109190631" friction="0.0752 0.000752 7.52e-05" rgba="0.529412 0.243137 0.0745098 1" contype="1" conaffinity="1" /><geom name="terrain_exit-platform-0" type="box" pos="1.2199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_exit-platform-1" type="box" pos="1.1199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_exit-platform-2" type="box" pos="1.0199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_exit-platform-3" type="box" pos="0.9199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_exit-platform-4" type="box" pos="0.8199 0 -0.05" euler="0 0 3.14159265" size="0.0325 0.35 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_exit" type="box" pos="0.3762 0 -0.05" euler="0 0 3.14159265" size="0.3762 0.844 0.05" friction="0.8 0.008 0.0008" rgba="0.137255 0.419608 0.556863 1" contype="1" conaffinity="1" /><geom name="terrain_upper-bypass" type="box" pos="3.2024 0.619 -0.05" euler="0 0 3.14159265" size="2.45 0.225 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /><geom name="terrain_lower-bypass" type="box" pos="3.2024 -0.619 -0.05" euler="0 0 3.14159265" size="2.45 0.225 0.05" friction="0.0752 0.000752 7.52e-05" rgba="1 0.901961 0 1" contype="1" conaffinity="1" /></worldbody>
+
+  <actuator>
+    <motor class="abduction" name="FL_hip" joint="FL_hip_joint" />
+    <motor class="hip" name="FL_thigh" joint="FL_thigh_joint" />
+    <motor class="knee" name="FL_calf" joint="FL_calf_joint" />
+    <motor class="abduction" name="FR_hip" joint="FR_hip_joint" />
+    <motor class="hip" name="FR_thigh" joint="FR_thigh_joint" />
+    <motor class="knee" name="FR_calf" joint="FR_calf_joint" />
+    <motor class="abduction" name="RL_hip" joint="RL_hip_joint" />
+    <motor class="hip" name="RL_thigh" joint="RL_thigh_joint" />
+    <motor class="knee" name="RL_calf" joint="RL_calf_joint" />
+    <motor class="abduction" name="RR_hip" joint="RR_hip_joint" />
+    <motor class="hip" name="RR_thigh" joint="RR_thigh_joint" />
+    <motor class="knee" name="RR_calf" joint="RR_calf_joint" />
+  </actuator>
+
+  <keyframe>
+    <key name="home" qpos="0 0 0.27 1 0 0 0 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8" ctrl="0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8" />
+  </keyframe>
+</mujoco>

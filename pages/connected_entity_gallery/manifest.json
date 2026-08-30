@@ -1,0 +1,1432 @@
+{
+  "config": "/home/abdul/world models/benchmarking_automation/configs/galleries/go2_connected_entities.yaml",
+  "contact_sheet": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/contact-sheet.png",
+  "failed_count": 0,
+  "rendered_count": 6,
+  "robot_asset": "/home/abdul/world models/benchmarking_automation/assets/cache/mujoco_menagerie/unitree_go2/go2.xml",
+  "robot_profile": "/home/abdul/world models/benchmarking_automation/assets/cache/go2_mjcf_profile.json",
+  "title": "Connected AE Entity Networks \u2014 Go2",
+  "variation_count": 6,
+  "variations": [
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.55,
+      "dimensions_m": [
+        8.26,
+        8.26,
+        3.0
+      ],
+      "image": "images/grid-2x2-repeat-mud-slope.png",
+      "name": "grid-2x2-repeat-mud-slope",
+      "parameters": {
+        "cell_overrides": {
+          "approach_m": 0.7,
+          "brown_roughness_amplitude_m": 0.025,
+          "brown_run_m": 1.0,
+          "brown_slope_rad": 0.20944,
+          "bypass_width_m": 0.35,
+          "central_width_m": 0.7,
+          "landing_m": 0.7,
+          "lane_gap_m": 0.04,
+          "purple_length_m": 1.3,
+          "purple_patch_m": 0.14,
+          "transition_length_m": 0.35
+        },
+        "connector_margin_m": 0.45,
+        "dimensions_m": [
+          8.26,
+          8.26,
+          3.0
+        ],
+        "junction_size_m": 1.48,
+        "pitch_m": 6.779999999999999
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 135.0,
+          "distance_m": 14.042,
+          "elevation_deg": -52.0,
+          "lookat_m": [
+            4.13,
+            4.13,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 197,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/images/grid-2x2-repeat-mud-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/grid-2x2-repeat-mud-slope.xml",
+      "seed": 2101,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "2\u00d72 junctions \u2014 repeated mud+slope entities",
+      "world": "worlds/grid-2x2-repeat-mud-slope.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        16.360159999999997,
+        8.920079999999999,
+        3.0
+      ],
+      "image": "images/grid-2x3-cycle-mixed.png",
+      "name": "grid-2x3-cycle-mixed",
+      "parameters": {
+        "cell_overrides": {
+          "approach_m": 0.65,
+          "bypass_width_m": 0.35,
+          "central_width_m": 0.7,
+          "landing_m": 0.65,
+          "lane_gap_m": 0.04,
+          "transition_length_m": 0.35
+        },
+        "connector_margin_m": 0.4,
+        "dimensions_m": [
+          16.360159999999997,
+          8.920079999999999,
+          3.0
+        ],
+        "junction_size_m": 1.48,
+        "pitch_m": 7.440079999999999
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 135.0,
+          "distance_m": 15.164135999999997,
+          "elevation_deg": -52.0,
+          "lookat_m": [
+            8.06722,
+            4.460039999999999,
+            0.18488011307843802
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 295,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/images/grid-2x3-cycle-mixed.png",
+        "width_px": 640
+      },
+      "scene": "scenes/grid-2x3-cycle-mixed.xml",
+      "seed": 2201,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "2\u00d73 junctions \u2014 seven different AE edges",
+      "world": "worlds/grid-2x3-cycle-mixed.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.65,
+      "dimensions_m": [
+        13.92,
+        13.92,
+        3.0
+      ],
+      "image": "images/grid-3x3-repeat-rough-stairs.png",
+      "name": "grid-3x3-repeat-rough-stairs",
+      "parameters": {
+        "cell_overrides": {
+          "approach_m": 0.65,
+          "brown_step_count": 4,
+          "brown_step_rise_m": 0.055,
+          "brown_step_tread_m": 0.16,
+          "bypass_width_m": 0.35,
+          "central_width_m": 0.7,
+          "landing_m": 0.65,
+          "lane_gap_m": 0.04,
+          "purple_length_m": 1.3,
+          "purple_roughness_amplitude_m": 0.035,
+          "transition_length_m": 0.35
+        },
+        "connector_margin_m": 0.4,
+        "dimensions_m": [
+          13.92,
+          13.92,
+          3.0
+        ],
+        "junction_size_m": 1.48,
+        "pitch_m": 6.22
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 135.0,
+          "distance_m": 23.663999999999998,
+          "elevation_deg": -52.0,
+          "lookat_m": [
+            6.96,
+            6.96,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 545,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/images/grid-3x3-repeat-rough-stairs.png",
+        "width_px": 640
+      },
+      "scene": "scenes/grid-3x3-repeat-rough-stairs.xml",
+      "seed": 2301,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "3\u00d73 junctions \u2014 repeated rough+stairs entities",
+      "world": "worlds/grid-3x3-repeat-rough-stairs.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.7,
+      "dimensions_m": [
+        16.66112,
+        16.66112,
+        3.0
+      ],
+      "image": "images/grid-3x3-random-mixed.png",
+      "name": "grid-3x3-random-mixed",
+      "parameters": {
+        "cell_overrides": {
+          "approach_m": 0.65,
+          "bypass_width_m": 0.35,
+          "central_width_m": 0.7,
+          "landing_m": 0.65,
+          "lane_gap_m": 0.04,
+          "transition_length_m": 0.35
+        },
+        "connector_margin_m": 0.4,
+        "dimensions_m": [
+          16.66112,
+          16.66112,
+          3.0
+        ],
+        "junction_size_m": 1.48,
+        "pitch_m": 7.590560000000001
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 135.0,
+          "distance_m": 28.323904000000006,
+          "elevation_deg": -52.0,
+          "lookat_m": [
+            8.330560000000002,
+            8.330560000000002,
+            0.22357309484184346
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 505,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/images/grid-3x3-random-mixed.png",
+        "width_px": 640
+      },
+      "scene": "scenes/grid-3x3-random-mixed.xml",
+      "seed": 2401,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "3\u00d73 junctions \u2014 random seeded AE network",
+      "world": "worlds/grid-3x3-random-mixed.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-03.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-03.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-03.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-03.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.72,
+      "dimensions_m": [
+        21.7972,
+        15.024799999999999,
+        3.0
+      ],
+      "image": "images/grid-3x4-repeat-gap-step.png",
+      "name": "grid-3x4-repeat-gap-step",
+      "parameters": {
+        "cell_overrides": {
+          "approach_m": 0.65,
+          "brown_platform_m": 0.8,
+          "brown_rise_m": 0.2,
+          "bypass_width_m": 0.35,
+          "central_width_m": 0.7,
+          "landing_m": 0.65,
+          "lane_gap_m": 0.04,
+          "purple_gap_m": 0.25,
+          "purple_takeoff_m": 0.65,
+          "transition_length_m": 0.35
+        },
+        "connector_margin_m": 0.42,
+        "dimensions_m": [
+          21.7972,
+          15.024799999999999,
+          3.0
+        ],
+        "junction_size_m": 1.48,
+        "pitch_m": 6.772399999999999
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 135.0,
+          "distance_m": 25.54216,
+          "elevation_deg": -52.0,
+          "lookat_m": [
+            10.8986,
+            7.5123999999999995,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 391,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/images/grid-3x4-repeat-gap-step.png",
+        "width_px": 640
+      },
+      "scene": "scenes/grid-3x4-repeat-gap-step.xml",
+      "seed": 2501,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "3\u00d74 junctions \u2014 repeated large-gap+step entities",
+      "world": "worlds/grid-3x4-repeat-gap-step.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-01-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-02-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-03-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-03-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-03-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-03-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-03-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "h-03-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-03.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-00-03.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-03.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-01-03.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-00.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-00.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-01.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-01.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-02.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-02.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-03.purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "v-02-03.brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.65,
+      "dimensions_m": [
+        22.995249999999995,
+        22.995249999999995,
+        3.0
+      ],
+      "image": "images/grid-4x4-cycle-network.png",
+      "name": "grid-4x4-cycle-network",
+      "parameters": {
+        "cell_overrides": {
+          "approach_m": 0.6,
+          "bypass_width_m": 0.32,
+          "central_width_m": 0.65,
+          "landing_m": 0.6,
+          "lane_gap_m": 0.035,
+          "transition_length_m": 0.3
+        },
+        "connector_margin_m": 0.38,
+        "dimensions_m": [
+          22.995249999999995,
+          22.995249999999995,
+          3.0
+        ],
+        "junction_size_m": 1.3599999999999999,
+        "pitch_m": 7.2117499999999986
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 135.0,
+          "distance_m": 39.09192499999999,
+          "elevation_deg": -60.0,
+          "lookat_m": [
+            11.530542499999997,
+            11.497624999999998,
+            0.20543364574434694
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 480,
+        "model": {
+          "bodies": 14,
+          "geometries": 915,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/connected_entity_gallery/images/grid-4x4-cycle-network.png",
+        "width_px": 640
+      },
+      "scene": "scenes/grid-4x4-cycle-network.xml",
+      "seed": 2601,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "4\u00d74 junctions \u2014 24-edge cyclic mixed network",
+      "world": "worlds/grid-4x4-cycle-network.json"
+    }
+  ]
+}

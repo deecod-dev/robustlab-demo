@@ -1,0 +1,371 @@
+{
+  "checkpoints": [
+    [
+      0.9404999999999999,
+      0.0,
+      0.0
+    ],
+    [
+      1.46718,
+      0.0,
+      0.18359999999999999
+    ]
+  ],
+  "clips": [
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    }
+  ],
+  "dimensions_m": [
+    2.2195799999999997,
+    1.0,
+    2.0
+  ],
+  "generator_version": "1.1",
+  "geometry": [
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.47024999999999995,
+          0.0,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "low_friction",
+      "name": "stair-00",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.006335,
+          0.0,
+          -0.027050000000000005
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "stair",
+      "shape": "box",
+      "size": [
+        0.13166999999999998,
+        1.0,
+        0.1459
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "low_friction",
+      "name": "stair-01",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.138005,
+          0.0,
+          -0.004100000000000006
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "stair",
+      "shape": "box",
+      "size": [
+        0.13166999999999998,
+        1.0,
+        0.1918
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "low_friction",
+      "name": "stair-02",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.2696749999999999,
+          0.0,
+          0.018849999999999992
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "stair",
+      "shape": "box",
+      "size": [
+        0.13166999999999998,
+        1.0,
+        0.2377
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "low_friction",
+      "name": "stair-03",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.4013449999999998,
+          0.0,
+          0.04179999999999999
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "stair",
+      "shape": "box",
+      "size": [
+        0.13166999999999998,
+        1.0,
+        0.28359999999999996
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "landing",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.8433799999999998,
+          0.0,
+          0.1336
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.1
+      ]
+    }
+  ],
+  "goal_pose": {
+    "position": [
+      2.0314799999999997,
+      0.0,
+      0.4536
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "materials": {
+    "challenge": {
+      "color": "#873e13",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.65,
+      "name": "challenge",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "compliant": {
+      "color": "#4b5d3a",
+      "compliance": 0.018000000000000002,
+      "damping": 3.6,
+      "dynamic_friction": 0.5,
+      "name": "compliant",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.6
+    },
+    "low_friction": {
+      "color": "#fff200",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.1472,
+      "name": "low_friction",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.184
+    },
+    "nominal": {
+      "color": "#236b8e",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.8,
+      "name": "nominal",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.9
+    },
+    "purple": {
+      "color": "#7837aa",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.65,
+      "name": "purple",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "rough_low": {
+      "color": "#ffe600",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.1472,
+      "name": "rough_low",
+      "restitution": 0.0,
+      "roughness": 0.6,
+      "static_friction": 0.184
+    }
+  },
+  "metadata": {
+    "difficulty": 0.2,
+    "overrides": {},
+    "source": "Robustness xTerra Plaksha.pdf"
+  },
+  "name": "RS5-d0.200-s23004",
+  "normalized_parameters": {
+    "difficulty": 0.2,
+    "rise_standing_heights": 0.16999999999999998,
+    "tread_foot_lengths": 2.9924999999999997
+  },
+  "regions": [
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        0.9404999999999999,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.0,
+        -0.5,
+        -0.5
+      ],
+      "name": "approach"
+    },
+    {
+      "kind": "stairs",
+      "mandatory": true,
+      "maximum": [
+        1.46718,
+        0.5,
+        2.1836
+      ],
+      "metadata": {},
+      "minimum": [
+        0.9404999999999999,
+        -0.5,
+        -0.5
+      ],
+      "name": "challenge"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        2.2195799999999997,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        1.46718,
+        -0.5,
+        -0.5
+      ],
+      "name": "goal"
+    }
+  ],
+  "resolved_parameters": {
+    "step_count": 4,
+    "step_rise_m": 0.045899999999999996,
+    "step_tread_m": 0.13166999999999998,
+    "total_rise_m": 0.18359999999999999
+  },
+  "robot_profile_sha256": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+  "routes": [
+    {
+      "name": "central",
+      "region_names": [
+        "approach",
+        "challenge",
+        "goal"
+      ],
+      "route_kind": "central",
+      "waypoints": [
+        [
+          0.22571999999999998,
+          0.0,
+          0.0
+        ],
+        [
+          0.9404999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          1.46718,
+          0.0,
+          0.18359999999999999
+        ],
+        [
+          2.2195799999999997,
+          0.0,
+          0.18359999999999999
+        ]
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "seed": 23004,
+  "spawn_pose": {
+    "position": [
+      0.22571999999999998,
+      0.0,
+      0.27
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "terrain_type": "rs5"
+}

@@ -1,0 +1,135 @@
+{
+  "edge_mask_shape": [
+    209,
+    201
+  ],
+  "evidence_scope": "external native policy on canonical Robustness Lab geometry",
+  "foresight_root": "/home/abdul/world models/foresight_go2_parkour",
+  "forwarded_arguments": [
+    "--headless",
+    "--enable_cameras",
+    "--device",
+    "cuda:0",
+    "--num_envs",
+    "1",
+    "--seed",
+    "101",
+    "--hide_debug_markers"
+  ],
+  "geometry_count": 115,
+  "goal_heights_grid_units": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "goals": [
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      -5.091971428571428,
+      0.0
+    ],
+    [
+      -3.1839428571428563,
+      -1.1102230246251565e-16
+    ],
+    [
+      -1.2759142857142853,
+      0.0
+    ],
+    [
+      -0.3219000000000021,
+      0.9540142857142878
+    ],
+    [
+      -0.3219000000000003,
+      2.862042857142858
+    ],
+    [
+      -0.3219000000000003,
+      4.770071428571429
+    ],
+    [
+      -0.3219000000000012,
+      6.678099999999999
+    ]
+  ],
+  "limitations": [
+    "single global Isaac terrain material in the current FoReSight importer",
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented"
+  ],
+  "material_fidelity": {
+    "capability_claim_eligible": false,
+    "face_tags": {
+      "challenge": [
+        52,
+        191,
+        50,
+        255
+      ],
+      "low_friction": [
+        127,
+        116,
+        77,
+        255
+      ],
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ],
+      "rough_low": [
+        38,
+        35,
+        32,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "challenge": 5,
+      "low_friction": 23,
+      "nominal": 20,
+      "rough_low": 67
+    },
+    "mode": "single_global_material",
+    "per_region_equivalent": false
+  },
+  "origin": [
+    8.344,
+    8.0221,
+    0.0
+  ],
+  "schema_version": "1.0",
+  "terrain_requirements": {
+    "num_goals": 8,
+    "route_length_m": 13.356200000000001,
+    "size": [
+      16.688,
+      16.0442
+    ],
+    "unshifted_bounds": [
+      [
+        -7.844,
+        -0.844,
+        -0.10000000000000002
+      ],
+      [
+        0.5220999999999996,
+        7.522099999999999,
+        0.1971
+      ]
+    ]
+  },
+  "triangle_count": 1380,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L3-grid-M-g025-b002.json",
+  "world_sha256": "6c36829d8a49837f0c3817d760e1a36129ded4ae9ab0e15754eacfd0696e5368"
+}

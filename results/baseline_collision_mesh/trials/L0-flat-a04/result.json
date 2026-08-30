@@ -1,0 +1,59 @@
+{
+  "bridge_manifest": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L0-flat-a04/native_bridge_manifest.json",
+  "claim_scope": "single external-policy integration run on canonical Robustness Lab geometry; not a robust success-rate estimate",
+  "episode_terminations": 7,
+  "geometry_count": 3,
+  "limitations": [
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented",
+    "per-material collision meshes are runtime-verified; effective friction still requires calibration"
+  ],
+  "material_binding_report": {
+    "materials": {
+      "nominal:0.9:0.8:0": {
+        "canonical_name": "nominal",
+        "collision_prim": "/World/ground/terrain/robustlab_nominal_39957a/mesh",
+        "dynamic_friction": 0.8,
+        "face_count": 44,
+        "restitution": 0.0,
+        "static_friction": 0.9
+      }
+    },
+    "method": "separate USD collision mesh per physics material",
+    "missing_material_faces": [],
+    "rs11_fidelity": "rigid friction patches only; viscous drag/deformation not applied",
+    "status": "verified",
+    "untagged_faces_assigned_to_nominal": 8
+  },
+  "material_fidelity": {
+    "capability_claim_eligible": true,
+    "face_tags": {
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "nominal": 3
+    },
+    "mode": "per_region_collision_meshes",
+    "per_region_equivalent": true,
+    "rs11_claim_eligible": null
+  },
+  "max_goal_index": 7,
+  "native_summary": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L0-flat-a04/summary.json",
+  "num_goals": 8,
+  "policy_checkpoint": "/home/abdul/world models/foresight_go2_parkour/logs/rsl_rl/unitree_go2_parkour/2026-08-08_14-55-43_baseline_teacher_seed1_scaled/model_6300.pt",
+  "schema_version": "1.0",
+  "seed": 25458,
+  "status": "completed",
+  "steps": 1000,
+  "success": true,
+  "task": "Isaac-Extreme-Parkour-Teacher-Unitree-Go2-Play-v0",
+  "video": null,
+  "video_sha256": null,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L0-flat.json",
+  "world_sha256": "73d3929e3dc151f316775f34005049a584d5231d60570c1b82bec5a3f6b729e7"
+}

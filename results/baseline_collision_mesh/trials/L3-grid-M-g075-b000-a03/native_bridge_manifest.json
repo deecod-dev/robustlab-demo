@@ -1,0 +1,167 @@
+{
+  "edge_mask_shape": [
+    209,
+    229
+  ],
+  "evidence_scope": "external native policy on canonical Robustness Lab geometry",
+  "foresight_root": "/home/abdul/world models/foresight_go2_parkour",
+  "forwarded_arguments": [
+    "--headless",
+    "--enable_cameras",
+    "--device",
+    "cuda:0",
+    "--num_envs",
+    "1",
+    "--seed",
+    "101",
+    "--hide_debug_markers"
+  ],
+  "geometry_count": 164,
+  "goal_heights_grid_units": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "goals": [
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      -5.048325,
+      0.0
+    ],
+    [
+      -3.0966500000000012,
+      -1.1102230246251565e-16
+    ],
+    [
+      -1.1449750000000023,
+      0.0
+    ],
+    [
+      0.8066999999999984,
+      0.0
+    ],
+    [
+      0.8066999999999966,
+      1.9516749999999972
+    ],
+    [
+      0.8066999999999984,
+      3.9033499999999974
+    ],
+    [
+      0.8066999999999984,
+      5.855024999999998
+    ],
+    [
+      0.8066999999999984,
+      7.806699999999998
+    ]
+  ],
+  "limitations": [
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented",
+    "per-material collision meshes are runtime-verified; effective friction still requires calibration"
+  ],
+  "material_binding_report": {
+    "materials": {
+      "low_friction:0.5:0.4:0": {
+        "canonical_name": "low_friction",
+        "collision_prim": "/World/ground/terrain/robustlab_low_friction_7f744d/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 480,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      },
+      "nominal:0.9:0.8:0": {
+        "canonical_name": "nominal",
+        "collision_prim": "/World/ground/terrain/robustlab_nominal_39957a/mesh",
+        "dynamic_friction": 0.8,
+        "face_count": 248,
+        "restitution": 0.0,
+        "static_friction": 0.9
+      },
+      "rough_low:0.5:0.4:0": {
+        "canonical_name": "rough_low",
+        "collision_prim": "/World/ground/terrain/robustlab_rough_low_262320/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 1248,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      }
+    },
+    "method": "separate USD collision mesh per physics material",
+    "missing_material_faces": [],
+    "rs11_fidelity": "rigid friction patches only; viscous drag/deformation not applied",
+    "status": "verified",
+    "untagged_faces_assigned_to_nominal": 8
+  },
+  "material_fidelity": {
+    "capability_claim_eligible": true,
+    "face_tags": {
+      "low_friction": [
+        127,
+        116,
+        77,
+        255
+      ],
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ],
+      "rough_low": [
+        38,
+        35,
+        32,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "low_friction": 40,
+      "nominal": 20,
+      "rough_low": 104
+    },
+    "mode": "per_region_collision_meshes",
+    "per_region_equivalent": true,
+    "rs11_claim_eligible": null
+  },
+  "origin": [
+    8.344,
+    9.1507,
+    0.0
+  ],
+  "schema_version": "1.0",
+  "terrain_requirements": {
+    "num_goals": 9,
+    "route_length_m": 15.613399999999997,
+    "size": [
+      16.688,
+      18.3014
+    ],
+    "unshifted_bounds": [
+      [
+        -7.844,
+        -0.844,
+        -0.1
+      ],
+      [
+        1.6506999999999983,
+        8.650699999999999,
+        0.08234557680578915
+      ]
+    ]
+  },
+  "triangle_count": 1968,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L3-grid-M-g075-b000.json",
+  "world_sha256": "0ed656e0f08fb2ec08d6fc996bbcc907cb365e022998115fe75ace557ded5d87"
+}

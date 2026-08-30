@@ -1,0 +1,114 @@
+{
+  "edge_mask_shape": [
+    201,
+    51
+  ],
+  "evidence_scope": "external native policy on canonical Robustness Lab geometry",
+  "foresight_root": "/home/abdul/world models/foresight_go2_parkour",
+  "forwarded_arguments": [
+    "--headless",
+    "--enable_cameras",
+    "--device",
+    "cuda:0",
+    "--num_envs",
+    "1",
+    "--seed",
+    "101",
+    "--hide_debug_markers"
+  ],
+  "geometry_count": 3,
+  "goal_heights_grid_units": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "goals": [
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      -6.602302857142857,
+      0.0
+    ],
+    [
+      -6.204605714285714,
+      0.0
+    ],
+    [
+      -5.806908571428572,
+      0.0
+    ],
+    [
+      -5.409211428571429,
+      0.0
+    ],
+    [
+      -5.011514285714286,
+      0.0
+    ],
+    [
+      -4.613817142857143,
+      0.0
+    ],
+    [
+      -4.592320000000001,
+      0.0
+    ]
+  ],
+  "limitations": [
+    "single global Isaac terrain material in the current FoReSight importer",
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented"
+  ],
+  "material_fidelity": {
+    "capability_claim_eligible": true,
+    "face_tags": {
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "nominal": 3
+    },
+    "mode": "single_global_material",
+    "per_region_equivalent": true
+  },
+  "origin": [
+    8.0,
+    2.0,
+    0.0
+  ],
+  "schema_version": "1.0",
+  "terrain_requirements": {
+    "num_goals": 8,
+    "route_length_m": 2.7838799999999995,
+    "size": [
+      16.0,
+      4.0
+    ],
+    "unshifted_bounds": [
+      [
+        -7.22572,
+        -0.5,
+        -0.1
+      ],
+      [
+        -4.4042200000000005,
+        0.5,
+        0.0
+      ]
+    ]
+  },
+  "triangle_count": 36,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L0-flat.json",
+  "world_sha256": "73d3929e3dc151f316775f34005049a584d5231d60570c1b82bec5a3f6b729e7"
+}

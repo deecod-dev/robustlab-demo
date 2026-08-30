@@ -1,0 +1,295 @@
+{
+  "checkpoints": [
+    [
+      0.9404999999999999,
+      0.0,
+      0.0
+    ],
+    [
+      1.6928999999999998,
+      0.0,
+      0.14040000000000002
+    ]
+  ],
+  "clips": [
+    {
+      "maximum": 4.0,
+      "minimum": 1.0,
+      "parameter": "track_width_m",
+      "requested": 0.457,
+      "resolved": 1.0
+    }
+  ],
+  "dimensions_m": [
+    2.4452999999999996,
+    1.0,
+    2.0
+  ],
+  "generator_version": "1.1",
+  "geometry": [
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "approach",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.9750499999999995,
+          0.0,
+          -0.05
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          3.141592653589793
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.9404999999999999,
+        1.0,
+        0.1
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "challenge",
+      "name": "high-rise",
+      "parameters": {},
+      "pose": {
+        "position": [
+          1.1285999999999996,
+          0.0,
+          0.02020000000000001
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          3.141592653589793
+        ]
+      },
+      "semantic": "high_rise",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.24040000000000003
+      ]
+    },
+    {
+      "dynamic": false,
+      "material": "nominal",
+      "name": "landing",
+      "parameters": {},
+      "pose": {
+        "position": [
+          0.37619999999999987,
+          0.0,
+          0.09040000000000002
+        ],
+        "rpy": [
+          0.0,
+          0.0,
+          3.141592653589793
+        ]
+      },
+      "semantic": "terrain",
+      "shape": "box",
+      "size": [
+        0.7524,
+        1.0,
+        0.1
+      ]
+    }
+  ],
+  "goal_pose": {
+    "position": [
+      0.18809999999999993,
+      0.0,
+      0.41040000000000004
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      3.141592653589793
+    ]
+  },
+  "materials": {
+    "challenge": {
+      "color": "#873e13",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.65,
+      "name": "challenge",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "compliant": {
+      "color": "#4b5d3a",
+      "compliance": 0.018000000000000002,
+      "damping": 3.6,
+      "dynamic_friction": 0.5,
+      "name": "compliant",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.6
+    },
+    "low_friction": {
+      "color": "#fff200",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.1472,
+      "name": "low_friction",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.184
+    },
+    "nominal": {
+      "color": "#236b8e",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.8,
+      "name": "nominal",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.9
+    },
+    "purple": {
+      "color": "#7837aa",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.65,
+      "name": "purple",
+      "restitution": 0.0,
+      "roughness": 0.0,
+      "static_friction": 0.75
+    },
+    "rough_low": {
+      "color": "#ffe600",
+      "compliance": 0.0,
+      "damping": 0.0,
+      "dynamic_friction": 0.1472,
+      "name": "rough_low",
+      "restitution": 0.0,
+      "roughness": 0.6,
+      "static_friction": 0.184
+    }
+  },
+  "metadata": {
+    "difficulty": 0.2,
+    "direction": "reverse",
+    "overrides": {},
+    "source": "Robustness xTerra Plaksha.pdf"
+  },
+  "name": "RS10-d0.200-s23009-reverse",
+  "normalized_parameters": {
+    "difficulty": 0.2,
+    "rise_standing_heights": 0.52
+  },
+  "regions": [
+    {
+      "kind": "approach",
+      "mandatory": false,
+      "maximum": [
+        2.4452999999999996,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        1.5047999999999997,
+        -0.5,
+        -0.5
+      ],
+      "name": "approach"
+    },
+    {
+      "kind": "high_rise",
+      "mandatory": true,
+      "maximum": [
+        1.5047999999999997,
+        0.5,
+        2.1404
+      ],
+      "metadata": {},
+      "minimum": [
+        0.7523999999999997,
+        -0.5,
+        -0.5
+      ],
+      "name": "challenge"
+    },
+    {
+      "kind": "goal",
+      "mandatory": true,
+      "maximum": [
+        0.7523999999999997,
+        0.5,
+        3.0
+      ],
+      "metadata": {},
+      "minimum": [
+        0.0,
+        -0.5,
+        -0.5
+      ],
+      "name": "goal"
+    }
+  ],
+  "resolved_parameters": {
+    "platform_m": 0.7524,
+    "reversed": true,
+    "rise_m": 0.14040000000000002
+  },
+  "robot_profile_sha256": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+  "routes": [
+    {
+      "name": "central",
+      "region_names": [
+        "goal",
+        "challenge",
+        "approach"
+      ],
+      "route_kind": "central",
+      "waypoints": [
+        [
+          0.0,
+          0.0,
+          0.14040000000000002
+        ],
+        [
+          0.7523999999999997,
+          0.0,
+          0.14040000000000002
+        ],
+        [
+          1.5047999999999997,
+          0.0,
+          0.0
+        ],
+        [
+          2.2195799999999997,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "schema_version": "1.0",
+  "seed": 23009,
+  "spawn_pose": {
+    "position": [
+      2.2195799999999997,
+      0.0,
+      0.27
+    ],
+    "rpy": [
+      0.0,
+      0.0,
+      3.141592653589793
+    ]
+  },
+  "terrain_type": "rs10"
+}

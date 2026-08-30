@@ -1,0 +1,104 @@
+{
+  "applied_stressors": [],
+  "assigned_world_index": 21,
+  "bridge_manifest": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L2-rs1-to-rs2-g050-a04/native_bridge_manifest.json",
+  "claim_scope": "single external-policy integration run on canonical Robustness Lab geometry; not a robust success-rate estimate",
+  "effective_seed_scope": "shared Isaac launch; repetitions are scheduled in separate launches",
+  "environment_index": 21,
+  "episode_terminations": 6,
+  "final_world_index": 21,
+  "geometry_count": 38,
+  "limitations": [
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented",
+    "per-material collision meshes are runtime-verified; effective friction still requires calibration"
+  ],
+  "material_binding_report": {
+    "materials": {
+      "challenge:0.5:0.4:0": {
+        "canonical_name": "challenge",
+        "collision_prim": "/World/ground/terrain/robustlab_challenge_34bf32/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 420,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      },
+      "low_friction:0.5:0.4:0": {
+        "canonical_name": "low_friction",
+        "collision_prim": "/World/ground/terrain/robustlab_low_friction_7f744d/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 2100,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      },
+      "nominal:0.9:0.8:0": {
+        "canonical_name": "nominal",
+        "collision_prim": "/World/ground/terrain/robustlab_nominal_39957a/mesh",
+        "dynamic_friction": 0.8,
+        "face_count": 776,
+        "restitution": 0.0,
+        "static_friction": 0.9
+      },
+      "rough_low:0.5:0.4:0": {
+        "canonical_name": "rough_low",
+        "collision_prim": "/World/ground/terrain/robustlab_rough_low_262320/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 7320,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      }
+    },
+    "method": "separate USD collision mesh per physics material",
+    "missing_material_faces": [],
+    "rs11_fidelity": "rigid friction patches only; viscous drag/deformation not applied",
+    "status": "verified",
+    "untagged_faces_assigned_to_nominal": 8
+  },
+  "material_fidelity": {
+    "capability_claim_eligible": true,
+    "face_tags": {
+      "low_friction": [
+        127,
+        116,
+        77,
+        255
+      ],
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ],
+      "rough_low": [
+        38,
+        35,
+        32,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "low_friction": 1,
+      "nominal": 2,
+      "rough_low": 35
+    },
+    "mode": "per_region_collision_meshes",
+    "per_region_equivalent": true,
+    "rs11_claim_eligible": null
+  },
+  "max_goal_index": 7,
+  "native_summary": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/trials/L2-rs1-to-rs2-g050-a04/summary.json",
+  "num_goals": 8,
+  "policy_checkpoint": "/home/abdul/world models/foresight_go2_parkour/logs/rsl_rl/unitree_go2_parkour/2026-08-08_14-55-43_baseline_teacher_seed1_scaled/model_6300.pt",
+  "requested_seed": 237348,
+  "schema_version": "1.0",
+  "seed": 233709,
+  "status": "completed",
+  "steps": 1000,
+  "success": true,
+  "task": "Isaac-Extreme-Parkour-Teacher-Unitree-Go2-Play-v0",
+  "video": null,
+  "video_sha256": null,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L2-rs1-to-rs2-g050.json",
+  "world_sha256": "3c6414bef22991b5ed2ae21be07c1a11d325b474577c8dfa846e57ab819e7611",
+  "world_switch_violations": 0
+}

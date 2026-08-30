@@ -1,0 +1,298 @@
+{
+  "benchmark_manifest": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/benchmark_manifest.json",
+  "condition_count": 14,
+  "condition_to_preview": {
+    "smoke-0000-calibration-wiring": "f0d878324076407319a8988e88bb63bc315d21ad4a71dfc9486077dcc129e242",
+    "smoke-0001-rs1-d0.5": "85b64b555a60a07d401fdb8e1a575f39bb676effef5d22e814caeeb64ac8e712",
+    "smoke-0002-rs2-d0.5": "805e26a4bc9c7682e09a022c63efe2d205c9635c0f66c81f7f13125e6e668ee0",
+    "smoke-0003-rs3-d0.5": "e7512dad8f407e878b0faa20995571340042ce7e101b990cd2cee4ca74941c16",
+    "smoke-0004-rs4-d0.5": "ca7fcdeea1af08cfcf4f8c0eddf5150185f86dd58f81d085a1112ce9b096a75c",
+    "smoke-0005-rs5-d0.5": "38b4cb52e1a9402fdc22499986b77f7a013bcaaf364a7e08a6fa38ca6e41f74f",
+    "smoke-0006-rs6-d0.5": "371a52ec940de7e9ed19d3a53110ba7694094e108040b1662a244b8cc32ff8ff",
+    "smoke-0007-rs7-d0.5": "ca1b781bbf4692f0056f8c2be59529b17f0d493c54f59c130b4c2ec3fde581d6",
+    "smoke-0008-rs8-d0.5": "42072e06a7cbcf2e921f12a20e22fb73ac95246c7ae21fbb19f1835ca8cdf627",
+    "smoke-0009-rs9-d0.5": "64549c08221481e83690e70961e4afe16fcfebf987d790d67ce6505884238de7",
+    "smoke-0010-rs10-d0.5": "25de92f220c060937496d0fe7e0999e152b2dae4ae175eea43b71624a7667811",
+    "smoke-0011-rs11-d0.5": "a6dbc6905d25def90503693ab792f03c691530c825394226d99466530b45bdc6",
+    "smoke-0012-ae-rs11-rs4": "26192ea422bc6c3778e6262685af090dd4c37c9d7e90141fa014c41b27eabda2",
+    "smoke-0013-grid-2x2": "13c212e5b60878d547f7635b40ae6f09ed0957b69085caac398c6c15ef804071"
+  },
+  "level_contact_sheets": {
+    "L0": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/contact-sheet-l0.png",
+    "L1": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/contact-sheet-l1.png",
+    "L2": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/contact-sheet-l2.png",
+    "L3": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/contact-sheet-l3.png"
+  },
+  "ordering": "level_then_condition",
+  "previews": [
+    {
+      "conditions": [
+        "smoke-0000-calibration-wiring"
+      ],
+      "levels": [
+        "L0"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/f0d878324076407319a8988e88bb63bc315d21ad4a71dfc9486077dcc129e242/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/f0d878324076407319a8988e88bb63bc315d21ad4a71dfc9486077dcc129e242/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/f0d878324076407319a8988e88bb63bc315d21ad4a71dfc9486077dcc129e242/perspective.png",
+      "preview_hash": "f0d878324076407319a8988e88bb63bc315d21ad4a71dfc9486077dcc129e242",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/f0d878324076407319a8988e88bb63bc315d21ad4a71dfc9486077dcc129e242/topdown.png",
+      "world_hashes": [
+        "cfa0bab579cfb297b19cff76089d6421c76b8b29f039545a2c2b4d8c6fc56326"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/cfa0bab579cfb297b19cff76089d6421c76b8b29f039545a2c2b4d8c6fc56326.json",
+      "world_name": "RS1-d0.200-s23000"
+    },
+    {
+      "conditions": [
+        "smoke-0001-rs1-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/85b64b555a60a07d401fdb8e1a575f39bb676effef5d22e814caeeb64ac8e712/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/85b64b555a60a07d401fdb8e1a575f39bb676effef5d22e814caeeb64ac8e712/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/85b64b555a60a07d401fdb8e1a575f39bb676effef5d22e814caeeb64ac8e712/perspective.png",
+      "preview_hash": "85b64b555a60a07d401fdb8e1a575f39bb676effef5d22e814caeeb64ac8e712",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/85b64b555a60a07d401fdb8e1a575f39bb676effef5d22e814caeeb64ac8e712/topdown.png",
+      "world_hashes": [
+        "7c5dcf70c997019af42cb1123145f3bfc704077dd31a03ec076d027f840a0e0b"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/7c5dcf70c997019af42cb1123145f3bfc704077dd31a03ec076d027f840a0e0b.json",
+      "world_name": "RS1-d0.500-s23000"
+    },
+    {
+      "conditions": [
+        "smoke-0002-rs2-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/805e26a4bc9c7682e09a022c63efe2d205c9635c0f66c81f7f13125e6e668ee0/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/805e26a4bc9c7682e09a022c63efe2d205c9635c0f66c81f7f13125e6e668ee0/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/805e26a4bc9c7682e09a022c63efe2d205c9635c0f66c81f7f13125e6e668ee0/perspective.png",
+      "preview_hash": "805e26a4bc9c7682e09a022c63efe2d205c9635c0f66c81f7f13125e6e668ee0",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/805e26a4bc9c7682e09a022c63efe2d205c9635c0f66c81f7f13125e6e668ee0/topdown.png",
+      "world_hashes": [
+        "57daac406c17bdd67eb4a99953c875cdcc7c8564474b7fd49f312dd1376dd7e1"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/57daac406c17bdd67eb4a99953c875cdcc7c8564474b7fd49f312dd1376dd7e1.json",
+      "world_name": "RS2-d0.500-s23001"
+    },
+    {
+      "conditions": [
+        "smoke-0003-rs3-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/e7512dad8f407e878b0faa20995571340042ce7e101b990cd2cee4ca74941c16/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/e7512dad8f407e878b0faa20995571340042ce7e101b990cd2cee4ca74941c16/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/e7512dad8f407e878b0faa20995571340042ce7e101b990cd2cee4ca74941c16/perspective.png",
+      "preview_hash": "e7512dad8f407e878b0faa20995571340042ce7e101b990cd2cee4ca74941c16",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/e7512dad8f407e878b0faa20995571340042ce7e101b990cd2cee4ca74941c16/topdown.png",
+      "world_hashes": [
+        "674d45cbe6b286ce6c250a5c8c9202239005c948904ad2724067ce68af8d8f1e"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/674d45cbe6b286ce6c250a5c8c9202239005c948904ad2724067ce68af8d8f1e.json",
+      "world_name": "RS3-d0.500-s23002"
+    },
+    {
+      "conditions": [
+        "smoke-0004-rs4-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca7fcdeea1af08cfcf4f8c0eddf5150185f86dd58f81d085a1112ce9b096a75c/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca7fcdeea1af08cfcf4f8c0eddf5150185f86dd58f81d085a1112ce9b096a75c/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca7fcdeea1af08cfcf4f8c0eddf5150185f86dd58f81d085a1112ce9b096a75c/perspective.png",
+      "preview_hash": "ca7fcdeea1af08cfcf4f8c0eddf5150185f86dd58f81d085a1112ce9b096a75c",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca7fcdeea1af08cfcf4f8c0eddf5150185f86dd58f81d085a1112ce9b096a75c/topdown.png",
+      "world_hashes": [
+        "9dd48d604b1e9d08adc5ad1c3a9468343200e38b874202b978721653446c06b5"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/9dd48d604b1e9d08adc5ad1c3a9468343200e38b874202b978721653446c06b5.json",
+      "world_name": "RS4-d0.500-s23003"
+    },
+    {
+      "conditions": [
+        "smoke-0005-rs5-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/38b4cb52e1a9402fdc22499986b77f7a013bcaaf364a7e08a6fa38ca6e41f74f/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/38b4cb52e1a9402fdc22499986b77f7a013bcaaf364a7e08a6fa38ca6e41f74f/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/38b4cb52e1a9402fdc22499986b77f7a013bcaaf364a7e08a6fa38ca6e41f74f/perspective.png",
+      "preview_hash": "38b4cb52e1a9402fdc22499986b77f7a013bcaaf364a7e08a6fa38ca6e41f74f",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/38b4cb52e1a9402fdc22499986b77f7a013bcaaf364a7e08a6fa38ca6e41f74f/topdown.png",
+      "world_hashes": [
+        "8918c21126bfd5c17ac688695cf85214ebefbfeb4e3f899ff920c7bbf7a9d6eb"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/8918c21126bfd5c17ac688695cf85214ebefbfeb4e3f899ff920c7bbf7a9d6eb.json",
+      "world_name": "RS5-d0.500-s23004"
+    },
+    {
+      "conditions": [
+        "smoke-0006-rs6-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/371a52ec940de7e9ed19d3a53110ba7694094e108040b1662a244b8cc32ff8ff/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/371a52ec940de7e9ed19d3a53110ba7694094e108040b1662a244b8cc32ff8ff/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/371a52ec940de7e9ed19d3a53110ba7694094e108040b1662a244b8cc32ff8ff/perspective.png",
+      "preview_hash": "371a52ec940de7e9ed19d3a53110ba7694094e108040b1662a244b8cc32ff8ff",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/371a52ec940de7e9ed19d3a53110ba7694094e108040b1662a244b8cc32ff8ff/topdown.png",
+      "world_hashes": [
+        "1d48a5b37b02a35b8e8228fe9c3d19f2aabd06c53de99cebc8286e523940ab42"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/1d48a5b37b02a35b8e8228fe9c3d19f2aabd06c53de99cebc8286e523940ab42.json",
+      "world_name": "RS6-d0.500-s23005"
+    },
+    {
+      "conditions": [
+        "smoke-0007-rs7-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca1b781bbf4692f0056f8c2be59529b17f0d493c54f59c130b4c2ec3fde581d6/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca1b781bbf4692f0056f8c2be59529b17f0d493c54f59c130b4c2ec3fde581d6/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca1b781bbf4692f0056f8c2be59529b17f0d493c54f59c130b4c2ec3fde581d6/perspective.png",
+      "preview_hash": "ca1b781bbf4692f0056f8c2be59529b17f0d493c54f59c130b4c2ec3fde581d6",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/ca1b781bbf4692f0056f8c2be59529b17f0d493c54f59c130b4c2ec3fde581d6/topdown.png",
+      "world_hashes": [
+        "3abcd99d2af8a8fa78c76b6e4ccd13f7b77467498a3a6818117f9d018357150c"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/3abcd99d2af8a8fa78c76b6e4ccd13f7b77467498a3a6818117f9d018357150c.json",
+      "world_name": "RS7-d0.500-s23006"
+    },
+    {
+      "conditions": [
+        "smoke-0008-rs8-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/42072e06a7cbcf2e921f12a20e22fb73ac95246c7ae21fbb19f1835ca8cdf627/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/42072e06a7cbcf2e921f12a20e22fb73ac95246c7ae21fbb19f1835ca8cdf627/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/42072e06a7cbcf2e921f12a20e22fb73ac95246c7ae21fbb19f1835ca8cdf627/perspective.png",
+      "preview_hash": "42072e06a7cbcf2e921f12a20e22fb73ac95246c7ae21fbb19f1835ca8cdf627",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/42072e06a7cbcf2e921f12a20e22fb73ac95246c7ae21fbb19f1835ca8cdf627/topdown.png",
+      "world_hashes": [
+        "f667bbe70fb8a0b98e2acbe34ee1c021ac0e3481a7e55820ecfb05a4e978246a"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/f667bbe70fb8a0b98e2acbe34ee1c021ac0e3481a7e55820ecfb05a4e978246a.json",
+      "world_name": "RS8-d0.500-s23007"
+    },
+    {
+      "conditions": [
+        "smoke-0009-rs9-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/64549c08221481e83690e70961e4afe16fcfebf987d790d67ce6505884238de7/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/64549c08221481e83690e70961e4afe16fcfebf987d790d67ce6505884238de7/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/64549c08221481e83690e70961e4afe16fcfebf987d790d67ce6505884238de7/perspective.png",
+      "preview_hash": "64549c08221481e83690e70961e4afe16fcfebf987d790d67ce6505884238de7",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/64549c08221481e83690e70961e4afe16fcfebf987d790d67ce6505884238de7/topdown.png",
+      "world_hashes": [
+        "0521419b79ce9639529eda06968179a4cffaf65adf300817697825cf2eaf6cf9"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/0521419b79ce9639529eda06968179a4cffaf65adf300817697825cf2eaf6cf9.json",
+      "world_name": "RS9-d0.500-s23008"
+    },
+    {
+      "conditions": [
+        "smoke-0010-rs10-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/25de92f220c060937496d0fe7e0999e152b2dae4ae175eea43b71624a7667811/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/25de92f220c060937496d0fe7e0999e152b2dae4ae175eea43b71624a7667811/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/25de92f220c060937496d0fe7e0999e152b2dae4ae175eea43b71624a7667811/perspective.png",
+      "preview_hash": "25de92f220c060937496d0fe7e0999e152b2dae4ae175eea43b71624a7667811",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/25de92f220c060937496d0fe7e0999e152b2dae4ae175eea43b71624a7667811/topdown.png",
+      "world_hashes": [
+        "243e677354662e52d67bf92b97bdf64029e88606195d0e4c5460fb4014565fe4"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/243e677354662e52d67bf92b97bdf64029e88606195d0e4c5460fb4014565fe4.json",
+      "world_name": "RS10-d0.500-s23009"
+    },
+    {
+      "conditions": [
+        "smoke-0011-rs11-d0.5"
+      ],
+      "levels": [
+        "L1"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/a6dbc6905d25def90503693ab792f03c691530c825394226d99466530b45bdc6/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/a6dbc6905d25def90503693ab792f03c691530c825394226d99466530b45bdc6/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/a6dbc6905d25def90503693ab792f03c691530c825394226d99466530b45bdc6/perspective.png",
+      "preview_hash": "a6dbc6905d25def90503693ab792f03c691530c825394226d99466530b45bdc6",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/a6dbc6905d25def90503693ab792f03c691530c825394226d99466530b45bdc6/topdown.png",
+      "world_hashes": [
+        "22bd52c287b8b3b7da23ee91d4bedefff28eb1d3c299b8fa0c48753374ab42eb"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/22bd52c287b8b3b7da23ee91d4bedefff28eb1d3c299b8fa0c48753374ab42eb.json",
+      "world_name": "RS11-d0.500-s23010"
+    },
+    {
+      "conditions": [
+        "smoke-0012-ae-rs11-rs4"
+      ],
+      "levels": [
+        "L2"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/26192ea422bc6c3778e6262685af090dd4c37c9d7e90141fa014c41b27eabda2/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/26192ea422bc6c3778e6262685af090dd4c37c9d7e90141fa014c41b27eabda2/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/26192ea422bc6c3778e6262685af090dd4c37c9d7e90141fa014c41b27eabda2/perspective.png",
+      "preview_hash": "26192ea422bc6c3778e6262685af090dd4c37c9d7e90141fa014c41b27eabda2",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/26192ea422bc6c3778e6262685af090dd4c37c9d7e90141fa014c41b27eabda2/topdown.png",
+      "world_hashes": [
+        "0213e1a2ca0ede7569c064dfab196a63a846681d0b91a9166b01d23cb8436dba"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/0213e1a2ca0ede7569c064dfab196a63a846681d0b91a9166b01d23cb8436dba.json",
+      "world_name": "AE-RS11-RS4-d0.500-s23020"
+    },
+    {
+      "conditions": [
+        "smoke-0013-grid-2x2"
+      ],
+      "levels": [
+        "L3"
+      ],
+      "mjcf": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/13c212e5b60878d547f7635b40ae6f09ed0957b69085caac398c6c15ef804071/scene.xml",
+      "obj": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/13c212e5b60878d547f7635b40ae6f09ed0957b69085caac398c6c15ef804071/world.obj",
+      "perspective_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/13c212e5b60878d547f7635b40ae6f09ed0957b69085caac398c6c15ef804071/perspective.png",
+      "preview_hash": "13c212e5b60878d547f7635b40ae6f09ed0957b69085caac398c6c15ef804071",
+      "section_pngs": [],
+      "topdown_png": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/previews/13c212e5b60878d547f7635b40ae6f09ed0957b69085caac398c6c15ef804071/topdown.png",
+      "world_hashes": [
+        "f345865a52d255417794b70ee98406fefadf61de0d9699201b1e47faed63e039"
+      ],
+      "world_json": "/home/abdul/world models/benchmarking_automation/runs/tiered_benchmark/smoke/worlds/f345865a52d255417794b70ee98406fefadf61de0d9699201b1e47faed63e039.json",
+      "world_name": "AEE-grid-2x2-cycle-d0.500-s23030"
+    }
+  ],
+  "schema_version": "1.1",
+  "unique_preview_count": 14,
+  "zero_missing_links": true
+}

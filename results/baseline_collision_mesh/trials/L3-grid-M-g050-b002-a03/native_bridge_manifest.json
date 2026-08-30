@@ -1,0 +1,182 @@
+{
+  "edge_mask_shape": [
+    209,
+    220
+  ],
+  "evidence_scope": "external native policy on canonical Robustness Lab geometry",
+  "foresight_root": "/home/abdul/world models/foresight_go2_parkour",
+  "forwarded_arguments": [
+    "--headless",
+    "--enable_cameras",
+    "--device",
+    "cuda:0",
+    "--num_envs",
+    "1",
+    "--seed",
+    "101",
+    "--hide_debug_markers"
+  ],
+  "geometry_count": 136,
+  "goal_heights_grid_units": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "goals": [
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      -5.142375000000001,
+      0.0
+    ],
+    [
+      -3.2847500000000007,
+      0.0
+    ],
+    [
+      -1.427125000000002,
+      0.0
+    ],
+    [
+      0.43049999999999766,
+      0.0
+    ],
+    [
+      0.43049999999999766,
+      1.8576249999999996
+    ],
+    [
+      0.43049999999999766,
+      3.715249999999999
+    ],
+    [
+      0.43049999999999766,
+      5.572874999999999
+    ],
+    [
+      0.43049999999999766,
+      7.430499999999998
+    ]
+  ],
+  "limitations": [
+    "box collision geometry only",
+    "RS11 compliant/deformable fidelity is not represented",
+    "per-material collision meshes are runtime-verified; effective friction still requires calibration"
+  ],
+  "material_binding_report": {
+    "materials": {
+      "challenge:0.5:0.4:0": {
+        "canonical_name": "challenge",
+        "collision_prim": "/World/ground/terrain/robustlab_challenge_34bf32/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 24,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      },
+      "low_friction:0.5:0.4:0": {
+        "canonical_name": "low_friction",
+        "collision_prim": "/World/ground/terrain/robustlab_low_friction_7f744d/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 516,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      },
+      "nominal:0.9:0.8:0": {
+        "canonical_name": "nominal",
+        "collision_prim": "/World/ground/terrain/robustlab_nominal_39957a/mesh",
+        "dynamic_friction": 0.8,
+        "face_count": 248,
+        "restitution": 0.0,
+        "static_friction": 0.9
+      },
+      "rough_low:0.5:0.4:0": {
+        "canonical_name": "rough_low",
+        "collision_prim": "/World/ground/terrain/robustlab_rough_low_262320/mesh",
+        "dynamic_friction": 0.4,
+        "face_count": 852,
+        "restitution": 0.0,
+        "static_friction": 0.5
+      }
+    },
+    "method": "separate USD collision mesh per physics material",
+    "missing_material_faces": [],
+    "rs11_fidelity": "rigid friction patches only; viscous drag/deformation not applied",
+    "status": "verified",
+    "untagged_faces_assigned_to_nominal": 8
+  },
+  "material_fidelity": {
+    "capability_claim_eligible": true,
+    "face_tags": {
+      "challenge": [
+        52,
+        191,
+        50,
+        255
+      ],
+      "low_friction": [
+        127,
+        116,
+        77,
+        255
+      ],
+      "nominal": [
+        57,
+        149,
+        122,
+        255
+      ],
+      "rough_low": [
+        38,
+        35,
+        32,
+        255
+      ]
+    },
+    "geometry_material_assignments": {
+      "challenge": 2,
+      "low_friction": 43,
+      "nominal": 20,
+      "rough_low": 71
+    },
+    "mode": "per_region_collision_meshes",
+    "per_region_equivalent": true,
+    "rs11_claim_eligible": null
+  },
+  "origin": [
+    8.344,
+    8.7745,
+    0.0
+  ],
+  "schema_version": "1.0",
+  "terrain_requirements": {
+    "num_goals": 9,
+    "route_length_m": 14.860999999999995,
+    "size": [
+      16.688,
+      17.549
+    ],
+    "unshifted_bounds": [
+      [
+        -7.844,
+        -0.844,
+        -0.11638155724715449
+      ],
+      [
+        1.2744999999999975,
+        8.274499999999998,
+        0.4071583636399905
+      ]
+    ]
+  },
+  "triangle_count": 1632,
+  "world": "/home/abdul/world models/benchmarking_automation/runs/paper_pilot/baseline_collision_mesh/worlds/L3-grid-M-g050-b002.json",
+  "world_sha256": "550f6bf1bd73fddaf978331f6cbdf0a0891b3e023e6c6f16a45cb04bfadf9dde"
+}

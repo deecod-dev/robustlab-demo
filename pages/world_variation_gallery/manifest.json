@@ -1,0 +1,1663 @@
+{
+  "config": "/home/abdul/world models/benchmarking_automation/configs/galleries/go2_world_variations.yaml",
+  "contact_sheet": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/contact-sheet.png",
+  "failed_count": 0,
+  "rendered_count": 24,
+  "robot_asset": "/home/abdul/world models/benchmarking_automation/assets/cache/mujoco_menagerie/unitree_go2/go2.xml",
+  "robot_profile": "/home/abdul/world models/benchmarking_automation/assets/cache/go2_mjcf_profile.json",
+  "title": "Go2 Robustness World Variation Catalogue",
+  "variation_count": 24,
+  "variations": [
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.3,
+      "dimensions_m": [
+        3.4928999999999997,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs1-low-friction.png",
+      "name": "rs1-low-friction",
+      "parameters": {
+        "friction": 0.1328,
+        "length_m": 1.8
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 2.724462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.7464499999999998,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 59,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs1-low-friction.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs1-low-friction.xml",
+      "seed": 101,
+      "status": "rendered",
+      "terrain": "rs1",
+      "title": "RS1 \u2014 Low-friction transition",
+      "world": "worlds/rs1-low-friction.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.8,
+      "dimensions_m": [
+        4.092899999999999,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs2-rough-flat.png",
+      "name": "rs2-rough-flat",
+      "parameters": {
+        "length_m": 2.4,
+        "roughness_amplitude_m": 0.06
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.1924619999999995,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.0464499999999997,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 95,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs2-rough-flat.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs2-rough-flat.xml",
+      "seed": 202,
+      "status": "rendered",
+      "terrain": "rs2",
+      "title": "RS2 \u2014 Strong roughness on low friction",
+      "world": "worlds/rs2-rough-flat.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.3,
+      "dimensions_m": [
+        3.6929,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs3-gentle-slope.png",
+      "name": "rs3-gentle-slope",
+      "parameters": {
+        "rise_m": 0.35265411566934546,
+        "run_m": 2.0,
+        "slope_rad": 0.174533
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 2.880462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.84645,
+            0.0,
+            0.12632705783467274
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 59,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs3-gentle-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs3-gentle-slope.xml",
+      "seed": 303,
+      "status": "rendered",
+      "terrain": "rs3",
+      "title": "RS3 \u2014 Gentle 10\u00b0 low-friction slope",
+      "world": "worlds/rs3-gentle-slope.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.9,
+      "dimensions_m": [
+        3.4928999999999997,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs3-steep-slope.png",
+      "name": "rs3-steep-slope",
+      "parameters": {
+        "rise_m": 1.039231023105479,
+        "run_m": 1.8,
+        "slope_rad": 0.523599
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.417693069316438,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.7464499999999998,
+            0.0,
+            0.46961551155273956
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 59,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs3-steep-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs3-steep-slope.xml",
+      "seed": 304,
+      "status": "rendered",
+      "terrain": "rs3",
+      "title": "RS3 \u2014 Steep 30\u00b0 low-friction slope",
+      "world": "worlds/rs3-steep-slope.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.85,
+      "dimensions_m": [
+        3.9928999999999997,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs4-rough-slope.png",
+      "name": "rs4-rough-slope",
+      "parameters": {
+        "rise_m": 0.8371319284770085,
+        "roughness_amplitude_m": 0.06,
+        "run_m": 2.3,
+        "slope_rad": 0.349066
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.114462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.9964499999999998,
+            0.0,
+            0.379933104604939
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 85,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs4-rough-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs4-rough-slope.xml",
+      "seed": 404,
+      "status": "rendered",
+      "terrain": "rs4",
+      "title": "RS4 \u2014 Large rough 20\u00b0 slope",
+      "world": "worlds/rs4-rough-slope.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.65,
+      "dimensions_m": [
+        2.5928999999999998,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs5-stairs.png",
+      "name": "rs5-stairs",
+      "parameters": {
+        "step_count": 5,
+        "step_rise_m": 0.08,
+        "step_tread_m": 0.18,
+        "total_rise_m": 0.4
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 2.022462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.2964499999999999,
+            0.0,
+            0.15
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 63,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs5-stairs.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs5-stairs.xml",
+      "seed": 505,
+      "status": "rendered",
+      "terrain": "rs5",
+      "title": "RS5 \u2014 Five low-friction stairs",
+      "world": "worlds/rs5-stairs.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.75,
+      "dimensions_m": [
+        4.6929,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs6-wave.png",
+      "name": "rs6-wave",
+      "parameters": {
+        "amplitude_m": 0.24,
+        "length_m": 3.0,
+        "segments": 24
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.660462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.34645,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 82,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs6-wave.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs6-wave.xml",
+      "seed": 606,
+      "status": "rendered",
+      "terrain": "rs6",
+      "title": "RS6 \u2014 Repeated up/down waveform",
+      "world": "worlds/rs6-wave.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.8,
+      "dimensions_m": [
+        4.8929,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs7-curved-slope.png",
+      "name": "rs7-curved-slope",
+      "parameters": {
+        "amplitude_m": 0.34,
+        "length_m": 3.2,
+        "segments": 24
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.816462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.44645,
+            0.0,
+            0.1192728132167739
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 82,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs7-curved-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs7-curved-slope.xml",
+      "seed": 707,
+      "status": "rendered",
+      "terrain": "rs7",
+      "title": "RS7 \u2014 Broad curved slope",
+      "world": "worlds/rs7-curved-slope.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.7,
+      "dimensions_m": [
+        3.3629,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs8-small-gaps.png",
+      "name": "rs8-small-gaps",
+      "parameters": {
+        "gap_count": 7,
+        "gap_m": 0.09,
+        "platform_m": 0.13
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 2.623062,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.68145,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 66,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs8-small-gaps.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs8-small-gaps.xml",
+      "seed": 808,
+      "status": "rendered",
+      "terrain": "rs8",
+      "title": "RS8 \u2014 Seven repeated foothold gaps",
+      "world": "worlds/rs8-small-gaps.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.7,
+      "dimensions_m": [
+        3.6452999999999998,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs9-large-gap.png",
+      "name": "rs9-large-gap",
+      "parameters": {
+        "gap_m": 0.35,
+        "takeoff_m": 0.85
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 2.843334,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.8226499999999999,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 60,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs9-large-gap.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs9-large-gap.xml",
+      "seed": 909,
+      "status": "rendered",
+      "terrain": "rs9",
+      "title": "RS9 \u2014 Large gap crossing",
+      "world": "worlds/rs9-large-gap.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.75,
+      "dimensions_m": [
+        2.8929,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs10-high-step.png",
+      "name": "rs10-high-step",
+      "parameters": {
+        "platform_m": 1.2,
+        "rise_m": 0.28
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 2.256462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            1.4464499999999998,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 59,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs10-high-step.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs10-high-step.xml",
+      "seed": 1010,
+      "status": "rendered",
+      "terrain": "rs10",
+      "title": "RS10 \u2014 High-rise step-up",
+      "world": "worlds/rs10-high-step.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.8,
+      "dimensions_m": [
+        4.6929,
+        1.0,
+        2.0
+      ],
+      "image": "images/rs11-mud.png",
+      "name": "rs11-mud",
+      "parameters": {
+        "capability_tier": "rigid_viscous",
+        "length_m": 3.0,
+        "patch_m": 0.22
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.660462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.34645,
+            0.032780566969285996,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 68,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/rs11-mud.png",
+        "width_px": 640
+      },
+      "scene": "scenes/rs11-mud.xml",
+      "seed": 1111,
+      "status": "rendered",
+      "terrain": "rs11",
+      "title": "RS11 \u2014 Extended compliant mud/marsh",
+      "world": "worlds/rs11-mud.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.35,
+      "dimensions_m": [
+        4.450000000000001,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-mud-slope-compact.png",
+      "name": "ae-mud-slope-compact",
+      "parameters": {
+        "approach_m": 0.8,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.75,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.35,
+              "run_body_lengths": 2.3923444976076556,
+              "slope_deg": 12.000028061219961
+            },
+            "resolved": {
+              "rise_m": 0.19130136620245772,
+              "roughness_amplitude_m": 0.02,
+              "run_m": 0.9,
+              "slope_rad": 0.20944
+            },
+            "terrain": "rs4"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.35,
+              "length_body_lengths": 3.189792663476874
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 1.2,
+              "patch_m": 0.12
+            },
+            "terrain": "rs11"
+          }
+        },
+        "total_length_m": 4.450000000000001,
+        "transition_length_m": 0.4
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 3.471000000000001,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.2250000000000005,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-mud-slope-compact.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-mud-slope-compact.xml",
+      "seed": 1201,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Compact mud then rough slope",
+      "world": "worlds/ae-mud-slope-compact.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.6,
+      "dimensions_m": [
+        5.439159999999999,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-mud-slope-standard.png",
+      "name": "ae-mud-slope-standard",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.6,
+              "run_body_lengths": 3.1,
+              "slope_deg": 22.4
+            },
+            "resolved": {
+              "rise_m": 0.48068119720426,
+              "roughness_amplitude_m": 0.013199999999999998,
+              "run_m": 1.16622,
+              "slope_rad": 0.3909537524467298
+            },
+            "terrain": "rs4"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.6,
+              "length_body_lengths": 4.2
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 1.58004,
+              "patch_m": 0.088
+            },
+            "terrain": "rs11"
+          }
+        },
+        "total_length_m": 5.439159999999999,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 4.242544799999999,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.7195799999999997,
+            0.0,
+            0.18476827631699227
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 97,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-mud-slope-standard.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-mud-slope-standard.xml",
+      "seed": 1202,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Standard mud then rough slope",
+      "world": "worlds/ae-mud-slope-standard.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.8,
+      "dimensions_m": [
+        9.405000000000001,
+        2.5599999999999996,
+        3.0
+      ],
+      "image": "images/ae-mud-slope-large.png",
+      "name": "ae-mud-slope-large",
+      "parameters": {
+        "approach_m": 1.5048,
+        "bypass_width_m": 0.6,
+        "central_width_m": 1.2,
+        "landing_m": 1.1286,
+        "lane_gap_m": 0.08,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.8,
+              "run_body_lengths": 6.000000000000001,
+              "slope_deg": 20.000008571513593
+            },
+            "resolved": {
+              "rise_m": 0.8215539951992624,
+              "roughness_amplitude_m": 0.06,
+              "run_m": 2.2572,
+              "slope_rad": 0.349066
+            },
+            "terrain": "rs4"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.8,
+              "length_body_lengths": 8.0
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 3.0096,
+              "patch_m": 0.25
+            },
+            "terrain": "rs11"
+          }
+        },
+        "total_length_m": 9.405000000000001,
+        "transition_length_m": 0.7524
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 7.3359,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            4.7025,
+            0.0,
+            0.3818318636750782
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 104,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-mud-slope-large.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-mud-slope-large.xml",
+      "seed": 1203,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Large 25-body-length mud and slope course",
+      "world": "worlds/ae-mud-slope-large.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.7,
+      "dimensions_m": [
+        6.5929,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-slope-mud-swapped.png",
+      "name": "ae-slope-mud-swapped",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.7,
+              "length_body_lengths": 5.84795321637427
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 2.2,
+              "patch_m": 0.18
+            },
+            "terrain": "rs11"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.7,
+              "run_body_lengths": 4.518872939925572,
+              "slope_deg": 16.000018316366777
+            },
+            "resolved": {
+              "rise_m": 0.4874677439322337,
+              "roughness_amplitude_m": 0.045,
+              "run_m": 1.7,
+              "slope_rad": 0.279253
+            },
+            "terrain": "rs4"
+          }
+        },
+        "total_length_m": 6.5929,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 5.142462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.29645,
+            0.0,
+            0.20074851262366877
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 99,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-slope-mud-swapped.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-slope-mud-swapped.xml",
+      "seed": 1301,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Rough slope then mud (order swapped)",
+      "world": "worlds/ae-slope-mud-swapped.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.7,
+      "dimensions_m": [
+        6.5929,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-mud-slope-reversed.png",
+      "name": "ae-mud-slope-reversed",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": true,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.7,
+              "run_body_lengths": 4.518872939925572,
+              "slope_deg": 16.000018316366777
+            },
+            "resolved": {
+              "rise_m": 0.4874677439322337,
+              "roughness_amplitude_m": 0.045,
+              "run_m": 1.7,
+              "slope_rad": 0.279253
+            },
+            "terrain": "rs4"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.7,
+              "length_body_lengths": 5.84795321637427
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 2.2,
+              "patch_m": 0.088
+            },
+            "terrain": "rs11"
+          }
+        },
+        "total_length_m": 6.5929,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 5.142462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.29645,
+            0.0,
+            0.1982388857770409
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 106,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-mud-slope-reversed.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-mud-slope-reversed.xml",
+      "seed": 1302,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Mud and rough slope, reversed traversal",
+      "world": "worlds/ae-mud-slope-reversed.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.7,
+      "dimensions_m": [
+        5.5929,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-rough-stairs.png",
+      "name": "ae-rough-stairs",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.7,
+              "rise_standing_heights": 0.27777777777777773,
+              "tread_foot_lengths": 4.090909090909091
+            },
+            "resolved": {
+              "step_count": 5,
+              "step_rise_m": 0.075,
+              "step_tread_m": 0.18,
+              "total_rise_m": 0.375
+            },
+            "terrain": "rs5"
+          },
+          "purple": {
+            "normalized": {
+              "amplitude_foot_lengths": 1.1363636363636365,
+              "difficulty": 0.7,
+              "length_body_lengths": 5.31632110579479
+            },
+            "resolved": {
+              "length_m": 2.0,
+              "roughness_amplitude_m": 0.05
+            },
+            "terrain": "rs2"
+          }
+        },
+        "total_length_m": 5.5929,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 4.362462000000001,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            2.79645,
+            0.0,
+            0.13749999999999998
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 106,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-rough-stairs.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-rough-stairs.xml",
+      "seed": 1401,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Rough flat surface then stairs",
+      "world": "worlds/ae-rough-stairs.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.75,
+      "dimensions_m": [
+        7.2653,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-wave-gap.png",
+      "name": "ae-wave-gap",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.75,
+              "gap_body_lengths": 0.8506113769271665
+            },
+            "resolved": {
+              "gap_m": 0.32,
+              "takeoff_m": 0.8
+            },
+            "terrain": "rs9"
+          },
+          "purple": {
+            "normalized": {
+              "amplitude_standing_heights": 0.8148148148148148,
+              "difficulty": 0.75,
+              "length_body_lengths": 7.177033492822967
+            },
+            "resolved": {
+              "amplitude_m": 0.22,
+              "length_m": 2.7,
+              "segments": 20
+            },
+            "terrain": "rs6"
+          }
+        },
+        "total_length_m": 7.2653,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 5.666934,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.63265,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 92,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-wave-gap.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-wave-gap.xml",
+      "seed": 1402,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Waveform then large gap",
+      "world": "worlds/ae-wave-gap.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.75,
+      "dimensions_m": [
+        6.4929,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-curve-step.png",
+      "name": "ae-curve-step",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.75,
+              "rise_standing_heights": 0.9259259259259258
+            },
+            "resolved": {
+              "platform_m": 1.0,
+              "rise_m": 0.25
+            },
+            "terrain": "rs10"
+          },
+          "purple": {
+            "normalized": {
+              "amplitude_standing_heights": 1.111111111111111,
+              "difficulty": 0.75,
+              "length_body_lengths": 7.442849548112706
+            },
+            "resolved": {
+              "amplitude_m": 0.3,
+              "length_m": 2.8,
+              "segments": 22
+            },
+            "terrain": "rs7"
+          }
+        },
+        "total_length_m": 6.4929,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 5.064462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.24645,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 93,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-curve-step.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-curve-step.xml",
+      "seed": 1403,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Curved slope then high step",
+      "world": "worlds/ae-curve-step.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.75,
+      "dimensions_m": [
+        6.092899999999999,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-double-rough-slope.png",
+      "name": "ae-double-rough-slope",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.75,
+              "run_body_lengths": 5.05050505050505,
+              "slope_deg": 21.999975051197243
+            },
+            "resolved": {
+              "rise_m": 0.7676488667017195,
+              "roughness_amplitude_m": 0.055,
+              "run_m": 1.9,
+              "slope_rad": 0.383972
+            },
+            "terrain": "rs4"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.75,
+              "run_body_lengths": 3.9872408293460926,
+              "slope_deg": 13.999994540903614
+            },
+            "resolved": {
+              "rise_m": 0.3739918524614958,
+              "roughness_amplitude_m": 0.035,
+              "run_m": 1.5,
+              "slope_rad": 0.244346
+            },
+            "terrain": "rs4"
+          }
+        },
+        "total_length_m": 6.092899999999999,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 4.7524619999999995,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.0464499999999997,
+            0.0,
+            0.3412405220875899
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 110,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-double-rough-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-double-rough-slope.xml",
+      "seed": 1404,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Two independently seeded rough slopes",
+      "world": "worlds/ae-double-rough-slope.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.8,
+      "dimensions_m": [
+        7.2928999999999995,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-double-mud.png",
+      "name": "ae-double-mud",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.8,
+              "length_body_lengths": 7.442849548112706
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 2.8,
+              "patch_m": 0.3
+            },
+            "terrain": "rs11"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.8,
+              "length_body_lengths": 4.784688995215311
+            },
+            "resolved": {
+              "capability_tier": "rigid_viscous",
+              "length_m": 1.8,
+              "patch_m": 0.12
+            },
+            "terrain": "rs11"
+          }
+        },
+        "total_length_m": 7.2928999999999995,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 5.6884619999999995,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.6464499999999997,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 87,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-double-mud.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-double-mud.xml",
+      "seed": 1405,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Two mud fields with different patch scales",
+      "world": "worlds/ae-double-mud.json"
+    },
+    {
+      "clips": [
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "purple.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        },
+        {
+          "maximum": 4.0,
+          "minimum": 1.0,
+          "parameter": "brown.track_width_m",
+          "requested": 0.457,
+          "resolved": 1.0
+        }
+      ],
+      "difficulty": 0.85,
+      "dimensions_m": [
+        6.8929,
+        1.688,
+        3.0
+      ],
+      "image": "images/ae-friction-slope.png",
+      "name": "ae-friction-slope",
+      "parameters": {
+        "approach_m": 0.9404999999999999,
+        "bypass_width_m": 0.45,
+        "central_width_m": 0.7,
+        "landing_m": 0.7524,
+        "lane_gap_m": 0.044,
+        "reversed": false,
+        "slots": {
+          "brown": {
+            "normalized": {
+              "difficulty": 0.85,
+              "run_body_lengths": 5.31632110579479,
+              "slope_deg": 20.000008571513593
+            },
+            "resolved": {
+              "rise_m": 0.7279408073713117,
+              "run_m": 2.0,
+              "slope_rad": 0.349066
+            },
+            "terrain": "rs3"
+          },
+          "purple": {
+            "normalized": {
+              "difficulty": 0.85,
+              "length_body_lengths": 5.84795321637427
+            },
+            "resolved": {
+              "friction": 0.05360000000000001,
+              "length_m": 2.2
+            },
+            "terrain": "rs1"
+          }
+        },
+        "total_length_m": 6.8929,
+        "transition_length_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 5.376462,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            3.44645,
+            0.0,
+            0.13198520184282792
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 72,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/ae-friction-slope.png",
+        "width_px": 640
+      },
+      "scene": "scenes/ae-friction-slope.xml",
+      "seed": 1406,
+      "status": "rendered",
+      "terrain": "ae",
+      "title": "AE \u2014 Low-friction flat then low-friction slope",
+      "world": "worlds/ae-friction-slope.json"
+    },
+    {
+      "clips": [],
+      "difficulty": 0.65,
+      "dimensions_m": [
+        23.53879,
+        1.688,
+        3.0
+      ],
+      "image": "images/aee-long-mixed.png",
+      "name": "aee-long-mixed",
+      "parameters": {
+        "dimensions_m": [
+          23.53879,
+          1.688,
+          3.0
+        ],
+        "gap_m": 0.5
+      },
+      "render": {
+        "camera": {
+          "azimuth_deg": 138.0,
+          "distance_m": 14.594049799999999,
+          "elevation_deg": -30.0,
+          "lookat_m": [
+            11.769395,
+            0.0,
+            0.1
+          ]
+        },
+        "gl_backend": "osmesa",
+        "height_px": 360,
+        "model": {
+          "bodies": 14,
+          "geometries": 228,
+          "meshes": 16
+        },
+        "output": "/home/abdul/world models/benchmarking_automation/reports/world_variation_gallery/images/aee-long-mixed.png",
+        "width_px": 640
+      },
+      "scene": "scenes/aee-long-mixed.xml",
+      "seed": 1501,
+      "status": "rendered",
+      "terrain": "aee",
+      "title": "AEE \u2014 Four-cell long-horizon mixed course",
+      "world": "worlds/aee-long-mixed.json"
+    }
+  ]
+}
